@@ -4029,6 +4029,116 @@ LB.alborz = (g) => {
   g.traverse((o) => { if (o.material) o.material.fog = false; });
 };
 
+// ---------- Havana ----------
+LB.capitolio = (g) => {
+  // El Capitolio: the long white stone capitol with a tall dome on a drum of columns, and a wide stair up to the portico
+  const stone = lam(0xe8e2d2), shade = lam(0xb8b0a0), dome = lam(0xd8d0c0), gold = lam(0xc8a040), dark = lam(0x4a4440);
+  g.add(mesh(new THREE.BoxGeometry(190, 0.6, 80), lam(0xc8c4b8), 0, 0.3, 0));
+  g.add(mesh(new THREE.BoxGeometry(180, 22, 34), stone, 0, 11, -14));
+  for (let x = -84; x <= 84; x += 6) if (Math.abs(x) > 20) g.add(mesh(new THREE.BoxGeometry(2.4, 10, 0.3), dark, x, 13, 3.2));
+  g.add(mesh(new THREE.BoxGeometry(180.4, 1.2, 34.4), shade, 0, 22.6, -14));
+  // the portico: twelve columns under a pediment, and the stair
+  for (let x = -18; x <= 18; x += 3.3) g.add(mesh(CYL(1, 1.1, 16, 10), stone, x, 14, 6));
+  g.add(mesh(new THREE.BoxGeometry(42, 3, 10), stone, 0, 23.5, 6));
+  const ped = mesh(new THREE.CylinderGeometry(22, 22, 3, 3, 1), stone, 0, 26.5, 6); ped.rotation.set(Math.PI / 2, 0, Math.PI / 2); ped.scale.set(0.35, 1, 1); g.add(ped);
+  for (let k = 0; k < 6; k++) g.add(mesh(new THREE.BoxGeometry(34 - k * 2, 1, 2.2), shade, 0, 0.5 + k, 13 + k * -1.8 + 8));
+  // the drum and the dome, with a lantern on top
+  g.add(mesh(CYL(16, 16, 14, 24), stone, 0, 29, -14));
+  for (let k = 0; k < 20; k++) { const a = k / 20 * Math.PI * 2; g.add(mesh(CYL(0.7, 0.7, 12, 6), shade, Math.sin(a) * 16.6, 29, -14 + Math.cos(a) * 16.6)); }
+  g.add(mesh(CYL(15, 16, 4, 24), shade, 0, 38, -14));
+  g.add(domeMesh(15, dome, 0, 40, -14, 1.7));
+  g.add(mesh(CYL(3, 3, 6, 10), stone, 0, 68, -14)); g.add(domeMesh(3, dome, 0, 71, -14, 1.2)); g.add(mesh(CYL(0.4, 0.4, 4, 6), gold, 0, 76, -14));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.cathedral = (g) => {
+  // the Cathedral of Havana: a wavy baroque front of coral stone between two uneven bell towers, on its cobbled square
+  const coral = lam(0xc8b490), shade = lam(0x9a8a6a), dark = lam(0x3a342c), cobble = lam(0xa89c88);
+  g.add(mesh(new THREE.BoxGeometry(70, 0.5, 50), cobble, 0, 0.25, 10));
+  g.add(mesh(new THREE.BoxGeometry(30, 22, 20), coral, 0, 11, -10));
+  for (let k = 0; k < 5; k++) { const x = -12 + k * 6, h = 4 + Math.sin(k / 4 * Math.PI) * 5; g.add(mesh(CYL(2.6, 2.6, h, 12, 1, false, 0, Math.PI), coral, x, 22 + h / 2, 0)); }
+  for (const x of [-6, 6]) for (const y of [3, 12]) g.add(mesh(CYL(0.7, 0.8, 8, 8), shade, x, y + 4, 0.4));
+  archSlot(g, dark, 0, 0, 0.1, 4, 6); for (const x of [-10, 10]) archSlot(g, dark, x, 0, 0.1, 3, 5); archSlot(g, dark, 0, 13, 0.1, 3, 4);
+  for (const [x, h] of [[-19, 34], [19, 30]]) {
+    g.add(mesh(new THREE.BoxGeometry(8, h, 8), coral, x, h / 2, -6));
+    g.add(mesh(new THREE.BoxGeometry(6, 6, 6), coral, x, h + 3, -6)); archSlot(g, dark, x, h, -2.9, 2.4, 3.6);
+    g.add(domeMesh(3, shade, x, h + 6, -6, 1.2));
+  }
+  for (const x of [-30, 30]) g.add(mesh(new THREE.BoxGeometry(16, 10, 6), lam(0xe8c86a), x, 5, 30));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.morro = (g) => {
+  // El Morro: the old stone castle on the rocks at the harbour mouth, its sloping walls and the white lighthouse
+  const stone = lam(0xc8b48c), dark = lam(0x8a7a5a), rock = lam(0x6a6258), white = lam(0xf4f2ea), red = lam(0xa83a2a);
+  g.add(mesh(new THREE.CylinderGeometry(110, 130, 10, 9), rock, 0, 1, -20));
+  const wall = mesh(new THREE.CylinderGeometry(70, 82, 22, 5), stone, 0, 16, -20); wall.rotation.y = 0.3; g.add(wall);
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 40), dark, -10, 31, -26));
+  for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; g.add(mesh(new THREE.BoxGeometry(5, 3, 3), stone, Math.sin(a) * 74, 28.5, -20 + Math.cos(a) * 74)); }
+  // the lighthouse on the point
+  g.add(mesh(CYL(4, 5, 34, 12), white, 46, 44, 18)); g.add(mesh(CYL(5.5, 5.5, 2, 12), dark, 46, 62, 18));
+  g.add(mesh(CYL(3, 3, 5, 12), lam(0xfff2c0, { emissive: 0x806020 }), 46, 65.5, 18)); g.add(domeMesh(3.2, red, 46, 68, 18, 1));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hotelNacional = (g) => {
+  // the Hotel Nacional: cream walls with two square towers and red tile roofs, on its hill above the Malecón, palms in front
+  const cream = lam(0xf0e2c0), red = lam(0xb05a3a), dark = lam(0x4a4440), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(130, 3, 80), grass, 0, 1.5, -10));
+  g.add(mesh(new THREE.BoxGeometry(80, 30, 18), cream, 0, 18, -20));
+  for (const x of [-40, 40]) g.add(mesh(new THREE.BoxGeometry(16, 30, 40), cream, x, 18, -10));
+  for (let y = 7; y < 32; y += 4) for (let x = -34; x <= 34; x += 4) g.add(mesh(new THREE.BoxGeometry(1.6, 2.4, 0.3), dark, x, y, -10.8));
+  for (const x of [-14, 14]) { g.add(mesh(new THREE.BoxGeometry(12, 46, 12), cream, x, 26, -22)); const r = mesh(new THREE.ConeGeometry(9.5, 6, 4), red, x, 52, -22); r.rotation.y = Math.PI / 4; g.add(r); }
+  for (const x of [-40, 40]) { const r = mesh(new THREE.ConeGeometry(14, 6, 4), red, x, 36, -10); r.rotation.y = Math.PI / 4; r.scale.z = 2; g.add(r); }
+  for (const x of [-30, -15, 0, 15, 30]) palmTree(g, x, 22, 14);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.habanaLibre = (g) => {
+  // the Habana Libre: the 1950s hotel tower, a tall slab over a low block with a tiled mural, and Coppelia ice cream park next door
+  const white = lam(0xe8e8e2), blue = lam(0x5a8ab0), mural = lam(0xe89a40), dark = lam(0x4a5058);
+  const m = windowMaterial(C.look.windows, true); m.color.set(0xd8dce0);
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 40), white, 0, 5, -10));
+  g.add(mesh(new THREE.BoxGeometry(50, 4, 0.3), mural, 0, 6, 10.2));
+  g.add(mesh(new THREE.BoxGeometry(34, 110, 18), m, 0, 65, -16));
+  for (let y = 14; y < 120; y += 4) g.add(mesh(new THREE.BoxGeometry(34.2, 0.6, 18.2), blue, 0, y, -16));
+  g.add(mesh(new THREE.BoxGeometry(20, 8, 14), dark, 0, 124, -16));
+  // Coppelia: the round concrete ice cream hall on its stalk, like a flying saucer in the trees
+  g.add(mesh(CYL(3, 4, 8, 10), white, 50, 4, 14)); g.add(mesh(CYL(16, 12, 3, 20), white, 50, 9.5, 14));
+  for (const [x, z] of [[34, 30], [66, 28], [70, 0]]) g.add(mesh(new THREE.SphereGeometry(5, 8, 6), lam(0x3f6b2f), x, 6, z));
+};
+LB.plazaRevolucion = (g) => {
+  // the Plaza de la Revolución: the tall grey star-shaped tower of the José Martí memorial and the big steel face of Che on a ministry wall
+  const stone = lam(0xc8c4b8), grey = lam(0x9a968c), wall = lam(0xd8d4ca), steel = lam(0x2a2a2a), plaza = lam(0x8a8a86);
+  g.add(mesh(new THREE.BoxGeometry(240, 0.5, 200), plaza, 0, 0.25, -30));
+  g.add(mesh(new THREE.BoxGeometry(40, 6, 40), stone, 0, 3, -60));
+  for (let k = 0; k < 5; k++) { const a = k / 5 * Math.PI * 2, f = mesh(new THREE.BoxGeometry(5, 110, 10), stone, Math.sin(a) * 3, 61, -60 + Math.cos(a) * 3); f.rotation.y = a; g.add(f); }
+  g.add(mesh(CYL(5, 5, 110, 10), grey, 0, 61, -60)); g.add(mesh(CYL(4, 5, 8, 10), stone, 0, 120, -60));
+  g.add(mesh(new THREE.BoxGeometry(10, 8, 4), lam(0xf4f2ea), 0, 9, -36));
+  // the ministry with the outline of Che in steel lines
+  g.add(mesh(new THREE.BoxGeometry(70, 30, 20), wall, 80, 15, -30));
+  const face = new THREE.Group(); face.position.set(80, 15, -19.6); face.scale.setScalar(1.6); g.add(face);
+  for (const [x, y, w, h] of [[-6, 6, 14, 1], [-8, 5, 1, 6], [6, 3, 1, 8], [-2, -1, 1, 4], [2, -1, 1, 4], [-4, -6, 8, 1], [0, 9, 18, 1.2], [-9, 9, 1, 6]]) face.add(mesh(new THREE.BoxGeometry(w, h, 0.3), steel, x, y, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.focsa = (g) => {
+  // the FOCSA building: the 1950s apartment tower in white concrete, two wings in a wide V, the tallest in Cuba for decades
+  const m = windowMaterial(C.look.windows, false); m.color.set(0xeceae4);
+  for (const s of [-1, 1]) { const w = mesh(new THREE.BoxGeometry(46, 120, 14), m, s * 18, 60, -10); w.rotation.y = s * 0.45; g.add(w); }
+  g.add(mesh(new THREE.BoxGeometry(18, 124, 18), m, 0, 62, -22));
+  g.add(mesh(new THREE.BoxGeometry(14, 10, 14), lam(0xd8d4cc), 0, 129, -22));
+  g.add(mesh(new THREE.BoxGeometry(80, 8, 30), lam(0xd8d4cc), 0, 4, -6));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.universidad = (g) => {
+  // the University of Havana: the great stair up the hill to a columned hall, the bronze Alma Mater seated at the top
+  const stone = lam(0xe8e2d2), shade = lam(0xb8b0a0), bronze = lam(0x6a5a3a), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(100, 12, 60), grass, 0, 6, -36));
+  for (let k = 0; k < 14; k++) g.add(mesh(new THREE.BoxGeometry(34, 0.86, 2.2), k % 2 ? stone : shade, 0, 0.43 + k * 0.86, 10 - k * 2));
+  g.add(mesh(new THREE.BoxGeometry(56, 16, 18), stone, 0, 20, -30));
+  for (let x = -12; x <= 12; x += 3) g.add(mesh(CYL(0.9, 1, 13, 10), stone, x, 18.5, -20));
+  const ped = mesh(new THREE.CylinderGeometry(16, 16, 3, 3, 1), stone, 0, 27, -20); ped.rotation.set(Math.PI / 2, 0, Math.PI / 2); ped.scale.set(0.35, 1, 1); g.add(ped);
+  g.add(mesh(new THREE.BoxGeometry(4, 2.4, 4), shade, 0, 13, -16)); g.add(mesh(new THREE.BoxGeometry(2.4, 4, 2.4), bronze, 0, 16, -16)); g.add(mesh(new THREE.SphereGeometry(0.9, 8, 6), bronze, 0, 18.6, -16));
+  for (const x of [-40, 40]) palmTree(g, x, -10, 14);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
 function buildLandmarks() {
   for (const lm of LMS) {
     const g = new THREE.Group(); g.name = 'lm:' + lm.build;

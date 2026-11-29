@@ -78,6 +78,14 @@ const POSTCARD = (() => {
       glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
       tile: ['#2f6fb0', '#8ac0e0', '#2f8a9a'], yellow: '#e0c070', brick: ['#c8a478', '#a86a48'], wood: '#9a7a56', red: '#da0000',
       rock: ['#8a8078', '#6a625a'], snow: '#f4f6f8', water: '#5aa0c0'
+    },
+    havana: {
+      sky: ['#4f8ac8', '#78a8d8', '#a8c8e0', '#d8dcd0', '#f0dcb0'], sun: '#fff4d0', cloud: '#f6f4ee',
+      far: ['#c0b8a8', '#a8a090'], ground: ['#c0b8a0', '#a8a088'], road: '#505156', line: '#f2f2ee',
+      stone: ['#f2eee2', '#e2dac8', '#c8c0b0', '#968a74'], shade: '#9a8a6a', dark: '#3a342c', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f9a3a', '#3f7a2a'], white: '#ffffff', black: '#161616',
+      coral: ['#c8b490', '#a8946e'], cream: '#f0e2c0', tile: '#b05a3a', sea: ['#1f6a9a', '#2f8ab8'], foam: '#e0f4f8',
+      pastel: ['#e8c86a', '#7ec0c8', '#e89a8a', '#b8d89a', '#d8b8e0'], car: ['#e83e8c', '#1fa2d9', '#f2c400'], red: '#cf142b', steel: '#2a2a2a'
     }
   };
   // locked cards: higher-contrast dusk slate sky + dark silhouette + crisp corner padlock badge
@@ -968,6 +976,77 @@ const POSTCARD = (() => {
         if (!K.lock) for (const [x, y] of [[10, 22], [32, 16], [56, 18], [80, 24]]) K.poly(P.snow, [x - 4, y + 4, x + 4, y + 4, x, y]);
         K.poly(P.rock[1], [70, 44, 86, 8, 96, 30, 96, 44]); if (!K.lock) K.poly(P.snow, [82, 14, 90, 14, 86, 8]);
         K.skyline(GY, 137, 12); K.ground();
+      }
+    ],
+    havana: [
+      // 0 El Capitolio: the white capitol with its tall dome over the portico, an old American car in front
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(80, 8, 14); K.ground();
+        K.rect(P.stone[1], 4, 32, 88, 14); K.rect(P.stone[2], 4, 31, 88, 1); for (let x = 7; x < 90; x += 4) if (Math.abs(x - 48) > 9) K.rect(P.dark, x, 36, 1, 6);
+        for (let x = 40; x <= 56; x += 2) K.rect(P.stone[0], x, 34, 1, 12); K.poly(P.stone[0], [38, 34, 58, 34, 48, 29]);
+        K.rect(P.stone[1], 40, 22, 16, 8); for (let x = 41; x < 56; x += 2) K.rect(P.stone[2], x, 23, 1, 6);
+        K.oval(P.stone[0], 48, 22, 8, 13, 'top'); K.rect(P.stone[1], 46.5, 6, 3, 4); K.rect(P.shade, 47.5, 3, 1, 3);
+        K.rect(P.stone[2], 30, 46, 36, 4);
+        K.rect(P.car[0], 66, 48, 16, 4); K.rect(P.stone[0], 70, 46, 7, 2); K.oval(P.black, 69, 52, 2, 2); K.oval(P.black, 79, 52, 2, 2); K.rect(P.stone[0], 81, 49, 2, 1);
+      },
+      // 1 the Cathedral: the wavy coral stone front between two bell towers
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(82, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.coral[0], 34, 22, 28, 28); for (let k = 0; k < 5; k++) K.oval(P.coral[0], 37 + k * 5.5, 22, 2.8, 2 + Math.sin(k / 4 * Math.PI) * 5, 'top');
+        for (const x of [40, 56]) { K.rect(P.coral[1], x, 26, 1, 24); }
+        K.rect(P.dark, 46, 40, 4, 10); K.oval(P.dark, 48, 40, 2, 2, 'top'); K.rect(P.dark, 47, 28, 2, 4);
+        for (const [x, top] of [[24, 10], [62, 14]]) { K.rect(P.coral[0], x, top, 10, 50 - top); K.rect(P.dark, x + 3, top + 3, 4, 5); K.oval(P.coral[1], x + 5, top, 4, 4, 'top'); }
+        for (const [x, c] of [[2, 0], [80, 2]]) K.rect(P.pastel[c], x, 34, 14, 16);
+      },
+      // 2 El Morro: the castle on the rocks at the harbour mouth, and its lighthouse
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(24, 10, 16);
+        if (!K.lock) { K.rect(P.sea[0], 0, 36, W, H - 36); K.rect(P.sea[1], 0, 42, W, 1); K.rect(P.sea[1], 0, 50, W, 1); K.checker(P.foam, 0, 56, W, 1); }
+        else K.ground(P.sea[0], P.sea[1], 36);
+        K.poly('#6a6258', [8, 44, 20, 34, 84, 34, 92, 44]);
+        K.poly(P.coral[0], [18, 34, 24, 24, 76, 24, 80, 34]); K.rect(P.coral[1], 30, 18, 30, 6);
+        for (let x = 25; x < 76; x += 6) K.rect(P.coral[0], x, 22, 3, 2);
+        K.rect(P.white, 68, 4, 4, 20); K.rect(P.dark, 67, 4, 6, 1); K.rect('#fff2c0', 69, 1, 2, 3); K.px(P.red, 69.5, 0);
+      },
+      // 3 Hotel Nacional: cream walls, two towers with red tile roofs, palms in front
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.cream, 14, 26, 68, 22); K.wins(P.dark, 18, 29, 60, 17, 2, 3);
+        for (const x of [36, 54]) { K.rect(P.cream, x, 12, 8, 36); K.poly(P.tile, [x - 1, 12, x + 9, 12, x + 4, 7]); K.wins(P.dark, x + 2, 15, 4, 30, 2, 3); }
+        for (const x of [14, 70]) K.poly(P.tile, [x - 1, 26, x + 13, 26, x + 6, 22]);
+        for (const x of [10, 28, 64, 86]) K.palm(x, GY + 1, 16);
+      },
+      // 4 Habana Libre: the tall 1950s hotel slab and the round Coppelia ice cream hall
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(70, 9, 16); K.skyline(GY, 151, 8); K.ground();
+        K.rect(P.stone[1], 30, 4, 18, 40); for (let y = 6; y < 44; y += 3) K.rect(P.glass[2], 30, y, 18, 1);
+        K.rect(P.stone[0], 22, 38, 34, 12); K.rect('#e89a40', 24, 41, 30, 3);
+        K.rect(P.stone[0], 70, 40, 3, 10); K.oval(P.stone[0], 71.5, 40, 12, 2.5); K.oval(P.green[1], 60, 46, 4, 4); K.oval(P.green[1], 84, 46, 4, 4);
+      },
+      // 5 Plaza de la Revolución: the star-shaped Martí tower and the steel face of Che on the ministry
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[2], 20, 6, 6, 40); K.rect(P.stone[1], 18, 8, 2, 38); K.rect(P.stone[1], 26, 8, 2, 38); K.rect(P.stone[3], 21, 2, 4, 4);
+        K.rect(P.stone[2], 12, 44, 22, 6);
+        K.rect(P.stone[1], 44, 18, 48, 30);
+        K.line(P.steel, 56, 22, 80, 22); K.line(P.steel, 56, 22, 56, 32); K.line(P.steel, 80, 22, 78, 36); K.line(P.steel, 60, 40, 74, 40);
+        K.line(P.steel, 62, 28, 66, 28); K.line(P.steel, 70, 28, 74, 28); K.line(P.steel, 67, 30, 67, 35); K.line(P.steel, 58, 34, 62, 40); K.line(P.steel, 78, 36, 74, 40);
+      },
+      // 6 FOCSA: the white 1950s apartment tower with its two wings
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(26, 10, 16); K.skyline(GY, 157, 10); K.ground();
+        K.poly(P.stone[0], [30, 50, 30, 10, 46, 6, 46, 50]); K.poly(P.stone[1], [46, 50, 46, 6, 62, 10, 62, 50]);
+        K.wins(P.win, 32, 12, 12, 36, 2, 3); K.wins(P.win, 48, 12, 12, 36, 2, 3);
+        K.rect(P.stone[2], 42, 2, 8, 4); K.rect(P.stone[2], 24, 44, 46, 6);
+      },
+      // 7 the University: the wide stair up to the columned hall and the Alma Mater
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[1], 24, 14, 48, 14); K.poly(P.stone[0], [34, 18, 62, 18, 48, 12]);
+        for (let x = 36; x <= 60; x += 3) K.rect(P.stone[0], x, 18, 1, 10);
+        for (let k = 0; k < 11; k++) K.rect(k % 2 ? P.stone[0] : P.stone[2], 30 - k, 28 + k * 2, 36 + k * 2, 2);
+        K.rect('#6a5a3a', 47, 22, 2, 4); K.px('#6a5a3a', 47.5, 21);
+        for (const x of [12, 84]) K.palm(x, GY + 1, 18);
       }
     ]
   };

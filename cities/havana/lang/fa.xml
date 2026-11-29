@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- havana: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">رگبار استوایی</string>
+    <string key="card.tag">دور ۱۵ کیلومتری</string>
+    <string key="card.name">دور هاوانا</string>
+    <string key="card.text">کاپیتولیو، کلیسای جامع، قلعه‌ی مورو بالای بندر، مالکون کنار دریا، هتل ناسیونال و میدان انقلاب. از راست برانید، با یک ماشین دهه‌ی پنجاه.</string>
+    <string key="card.alt">یک ماشین صورتی دهه‌ی پنجاه در مالکون، کنار دریا</string>
+    <string key="text.radio0">رادیو سون</string>
+    <string key="text.radio1">پیانوی مالکون</string>
+    <string key="text.radio2">رپارتو اف‌ام</string>
+    <string key="page.title">دور هاوانا</string>
+    <string key="page.name">دور هاوانا</string>
+    <string key="page.eyebrow">Havana · هاوانا</string>
+    <string key="page.alt">رانندگی در خیابان‌های هاوانا</string>
+    <string key="page.blurb">از میدان کلیسای جامع در هاوانای قدیم در مالکون، با قلعه‌ی مورو آن طرف بندر و موج‌ها روی دیوار دریا، کنار هتل ناسیونال و هاوانا لیبره تا ودادو، دور میدان انقلاب، و برگشت از سنترو تا گنبد کاپیتولیو. در کوبا از راست رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی هاوانا می‌گذرد. در کوبا از راست می‌رانند، پس لاین کند سمت راست است. بوق که بزنی ماشین جلویی کنار می‌رود.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی هاوانا انتخاب کن، از کلیسای جامع تا مالکون و میدان انقلاب، و به آخرش برس.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.rateTop">ترمندو! قهرمان رانندگی!</string>
+    <string key="text.rateBad">بد نیست، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! یواش</string>
+    <string key="text.loadCity">در حال ساختن هاوانا...</string>
+    <string key="text.currency">پزو</string>
+    <string key="text.walkFalafel">ساندویچ کوبایی! یک تنه بخشیده شد</string>
+    <string key="text.walkLemon">آب نیشکر! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">قهوه‌ی کوبایی! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="text.kidsRickshaw">کوکوتاکسی</string>
+    <string key="car.0.name">شورولت بل‌ایر</string>
+    <string key="car.0.sub">کلاسیک ۱۹۵۷</string>
+    <string key="car.0.pros">بزرگ و باشکوه، ماشین‌ها برایش کنار می‌روند</string>
+    <string key="car.0.cons">دراز و در پیچ‌ها کند</string>
+    <string key="car.1.name">آلمندرون</string>
+    <string key="car.1.sub">تاکسی خطی</string>
+    <string key="car.1.pros">پنج مسافر، و ضربه‌ها را تحمل می‌کند</string>
+    <string key="car.1.cons">قدیمی و نه چندان سریع</string>
+    <string key="car.2.name">کوکوتاکسی</string>
+    <string key="car.2.sub">سه‌چرخه‌ی زرد</string>
+    <string key="car.2.pros">از هر جایی رد می‌شود، امتیاز بیشتر برای لایی کشیدن</string>
+    <string key="car.2.cons">کند است و در پیچ تند کج می‌شود</string>
+    <string key="car.3.name">لادا ۲۱۰۷</string>
+    <string key="car.3.sub">سدان شوروی</string>
+    <string key="car.3.pros">مثل تانک، ضربه‌ها را تحمل می‌کند</string>
+    <string key="car.3.cons">کند و سنگین</string>
+    <string key="car.4.name">گواگوا</string>
+    <string key="car.4.sub">اتوبوس شهری</string>
+    <string key="car.4.pros">صندلی‌های زیاد یعنی کرایه‌ی بیشتر</string>
+    <string key="car.4.cons">دراز و بلند و در لایی کشیدن کند</string>
+    <string key="place.0">کاپیتولیو</string>
+    <string key="place.1">کلیسای جامع هاوانا</string>
+    <string key="place.2">قلعه‌ی مورو</string>
+    <string key="place.3">هتل ناسیونال</string>
+    <string key="place.4">هاوانا لیبره</string>
+    <string key="place.5">میدان انقلاب</string>
+    <string key="place.6">برج فوکسا</string>
+    <string key="place.7">دانشگاه هاوانا</string>
+    <string key="text.mabrook">تبریک! +100</string>
+    <string key="tour.7.body">نقطه‌ی سفید شما هستید و نقطه‌های سبز جاهای دیدنی‌اند. مقصدتان بزرگ‌تر دیده می‌شود.</string>
+    <string key="page.T_R3S">دوربین بالای 90 کیلومتر بر ساعت عکس می‌گیرد. سرعت‌گیر و تصادف به ماشین آسیب می‌زند.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">جرثقیل خبر کنید</string>
+    <string key="text.bumpOk">آرام از سرعت‌گیر رد شدی</string>
+    <string key="text.fuelLow">بنزین دارد تمام می‌شود! از لاین راست وارد پمپ بنزین بعدی شو</string>
+    <string key="car.5.name">ماشین فرمول یک</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">سریع‌ترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">ظریف است، هر تصادف دردسر دارد</string>
+  </city>
+</language>

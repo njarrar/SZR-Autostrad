@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- havana: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">গ্রীষ্মমণ্ডলের বৃষ্টি</string>
+    <string key="card.tag">১৫ কিমি চক্কর</string>
+    <string key="card.name">হাভানা চক্কর</string>
+    <string key="card.text">ক্যাপিটোলিও, ক্যাথিড্রাল, বন্দরের মুখে এল মোরো, সমুদ্রের ধারে মালেকন, হোটেল নাসিওনাল আর বিপ্লব চত্বর। ডান দিক দিয়ে চালান, পঞ্চাশের দশকের গাড়িতে।</string>
+    <string key="card.alt">মালেকনে পঞ্চাশের দশকের গোলাপি গাড়ি, পাশে সমুদ্র</string>
+    <string key="text.radio0">রেডিও সন</string>
+    <string key="text.radio1">মালেকন পিয়ানো</string>
+    <string key="text.radio2">রেপার্তো এফএম</string>
+    <string key="page.title">হাভানা চক্কর</string>
+    <string key="page.name">হাভানা চক্কর</string>
+    <string key="page.eyebrow">Havana · হাভানা</string>
+    <string key="page.alt">হাভানার রাস্তায় গাড়ি চালানো</string>
+    <string key="page.blurb">পুরনো হাভানার ক্যাথিড্রাল চত্বর থেকে মালেকন ধরে, বন্দরের ওপারে এল মোরো আর সমুদ্র-দেয়ালে ঢেউ, হোটেল নাসিওনাল আর হাভানা লিব্রে পেরিয়ে ভেদাদো, বিপ্লব চত্বর ঘুরে, সেন্ত্রো হয়ে ক্যাপিটোলিওর গম্বুজে ফেরা। কিউবায় গাড়ি চলে ডান দিকে।</string>
+    <string key="page.T_MAPNOTE">রাস্তাটা মোটামুটি হাভানার আসল জায়গাগুলো ধরে গেছে। কিউবায় ডান দিকে চলে, তাই ধীর লেন ডানে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">হাভানার দর্শনীয় জায়গাগুলোর মধ্যে একটা যাত্রা বেছে নিন, ক্যাথিড্রাল থেকে মালেকন বা বিপ্লব চত্বর, শেষ পর্যন্ত পৌঁছান।</string>
+    <string key="text.bumpSign">স্পিড ব্রেকার</string>
+    <string key="text.rateTop">ত্রেমেন্দো! ড্রাইভিং চ্যাম্পিয়ন!</string>
+    <string key="text.rateBad">চলে, তবে আরও অনুশীলন লাগবে</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.loadCity">হাভানা তৈরি হচ্ছে...</string>
+    <string key="text.currency">পেসো</string>
+    <string key="text.walkFalafel">কিউবান স্যান্ডউইচ! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">আখের রস! এখন দ্রুত হাঁটছেন</string>
+    <string key="text.walkCoffee">কিউবান কফি! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">বাস</string>
+    <string key="text.kidsRickshaw">কোকো ট্যাক্সি</string>
+    <string key="car.0.name">শেভ্রলে বেল এয়ার</string>
+    <string key="car.0.sub">১৯৫৭ সালের ক্লাসিক</string>
+    <string key="car.0.pros">বড় আর জমকালো, ট্রাফিক পথ ছেড়ে দেয়</string>
+    <string key="car.0.cons">লম্বা, মোড় নিতে ধীর</string>
+    <string key="car.1.name">আলমেন্দ্রন</string>
+    <string key="car.1.sub">শেয়ার ট্যাক্সি</string>
+    <string key="car.1.pros">পাঁচ যাত্রী, ধাক্কাও সয়ে নেয়</string>
+    <string key="car.1.cons">পুরনো, দ্রুত নয়</string>
+    <string key="car.2.name">কোকো ট্যাক্সি</string>
+    <string key="car.2.sub">হলুদ তিন চাকার</string>
+    <string key="car.2.pros">যেকোনো ফাঁক দিয়ে বেরোয়, কাছ ঘেঁষে পার হলে বাড়তি পয়েন্ট</string>
+    <string key="car.2.cons">ধীর, জোরে মোড় নিলে কাত হয়</string>
+    <string key="car.3.name">লাডা ২১০৭</string>
+    <string key="car.3.sub">সোভিয়েত সেডান</string>
+    <string key="car.3.pros">ট্যাংকের মতো শক্ত, ধাক্কা সয়ে নেয়</string>
+    <string key="car.3.cons">ধীর আর ভারী</string>
+    <string key="car.4.name">গুয়াগুয়া</string>
+    <string key="car.4.sub">শহরের বাস</string>
+    <string key="car.4.pros">অনেক আসন মানে বেশি ভাড়া</string>
+    <string key="car.4.cons">লম্বা, উঁচু, লেন বদলাতে ধীর</string>
+    <string key="place.0">ক্যাপিটোলিও</string>
+    <string key="place.1">হাভানা ক্যাথিড্রাল</string>
+    <string key="place.2">এল মোরো</string>
+    <string key="place.3">হোটেল নাসিওনাল</string>
+    <string key="place.4">হাভানা লিব্রে</string>
+    <string key="place.5">বিপ্লব চত্বর</string>
+    <string key="place.6">ফোকসা</string>
+    <string key="place.7">হাভানা বিশ্ববিদ্যালয়</string>
+    <string key="text.mabrook">অভিনন্দন! +100</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি, সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় করে দেখায়।</string>
+    <string key="page.T_R3S">ঘণ্টায় 90 কিমির বেশি হলে ক্যামেরা ছবি তোলে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রেকার ডাকুন</string>
+    <string key="text.bumpOk">ব্রেকার আস্তে পার হলেন</string>
+    <string key="text.fuelLow">তেল প্রায় শেষ! সামনের পাম্পে ডান লেন দিয়ে ঢুকুন</string>
+    <string key="car.5.name">ফর্মুলা ওয়ান গাড়ি</string>
+    <string key="car.5.sub">রেসিং গাড়ি</string>
+    <string key="car.5.pros">গেমের সবচেয়ে দ্রুত গাড়ি, রাস্তা আঠার মতো ধরে রাখে</string>
+    <string key="car.5.cons">নাজুক, প্রতিটা ধাক্কায় ক্ষতি</string>
+  </city>
+</language>
