@@ -25,6 +25,9 @@ const LANG = (() => {
   return l;
 })();
 const S = LANGS[LANG].s;
+// in right-to-left text a "+150" would show as "150+": isolate it left to right
+const ISO = (t) => '\u2066' + t + '\u2069';
+if (LANGS[LANG].dir === 'rtl') for (const k of Object.keys(S)) if (typeof S[k] === 'string' && !S[k].includes('<')) S[k] = S[k].replace(/\+\d[\d,.]*/g, ISO);
 const strings = (prefix) => Object.fromEntries(Object.entries(S).filter(([k]) => k.startsWith(prefix)).map(([k, v]) => [k.slice(prefix.length), v]));
 const T = strings('text.');
 C.currency = T.currency;
@@ -5912,8 +5915,8 @@ function finishTrip(reason) {
     [T.rTime, fmtTime(game.time)], [T.rDist, (game.dist / 1000).toFixed(1) + ' ' + T.km], [T.rAvg, fmt(game.time > 0 ? game.dist / game.time * 3.6 : 0) + ' ' + T.kmh],
     [T.rWeave, fmt(game.weaves)], [T.rRadar, fmt(game.radar)], [T.rCrash, fmt(game.crashes)], [T.rFines, fmt(game.fines) + ' ' + C.currency]
   ];
-  if (game.fares > 0) rows.push([T.rFares || T.rExtra, '+' + fmt(game.fares * (C.fareMul || 1)) + ' ' + C.currency]);
-  if (game.extraPts || cleanBonus) rows.push([T.rExtra, '+' + fmt(game.extraPts + cleanBonus)]);
+  if (game.fares > 0) rows.push([T.rFares || T.rExtra, ISO('+' + fmt(game.fares * (C.fareMul || 1))) + ' ' + C.currency]);
+  if (game.extraPts || cleanBonus) rows.push([T.rExtra, ISO('+' + fmt(game.extraPts + cleanBonus))]);
   if (C.tollsAt) rows.push([T.tollName, fmt(game.tolls) + ' ' + C.currency]);
   $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b dir="auto">${v}</b></div>`).join('');
   $('#rScore').textContent = fmt(score);
@@ -6206,7 +6209,7 @@ function step(dt) {
           player.dmg = Math.max(0, player.dmg - 25);
           if (!game.tour) game.extraPts += 100;
           toast(T.refuel, 'good');
-          spawnFxText(P.x, P.y + 2.3, P.z, T.refuel + ' +100', '#38bdf8');
+          spawnFxText(P.x, P.y + 2.3, P.z, T.refuel, '#38bdf8');
           SND.cue('refuel'); vibrate([20, 30, 20]);
         }
       }
@@ -7102,6 +7105,7 @@ $('#teMenu').onclick = () => { game.tour = false; toMenu(); };
 function goBack() {
   const open = (sel) => { const el = $(sel); return !!el && !el.hidden; };
   if (!radioMenu.hidden) radioMenuOpen(false);
+  else if (document.querySelector('.langpop')) document.querySelectorAll('.langpop').forEach((p) => p.remove());
   else if (open('#settings')) $('#setClose').click();
   else if (open('#booklet')) showScreen('#menu');
   else if (open('#welcome')) $('#wSkip').click();

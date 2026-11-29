@@ -32,7 +32,8 @@ header { display: flex; flex-direction: column; gap: 8px; }
 .langpop { position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 20; display: flex; flex-direction: column; min-width: 150px; padding: 6px; gap: 2px; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
 .langpop button { border: 0; background: transparent; color: var(--ink); border-radius: 9px; padding: 9px 12px; font: 600 15px var(--body); text-align: start; cursor: pointer; }
 .langpop button.sel { background: var(--bg); }
-:lang(bn) :is(h1, h2, .play), :lang(hi) :is(h1, h2, .play) { font-weight: 700; }
+:lang(bn) :is(h1, h2, h3, .play), :lang(hi) :is(h1, h2, h3, .play) { font-weight: 700; }
+:lang(bn) .city h3, :lang(hi) .city h3 { line-height: 1.35; }
 .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
 h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 9vw, 92px); line-height: 1; margin: 0; text-wrap: balance; }
 header p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
