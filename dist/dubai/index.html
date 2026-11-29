@@ -958,7 +958,7 @@ body.kids #pause #btnQuit::before { content: '🏠 '; }
     <div class="panel" role="tabpanel" data-panel="lng" hidden>
       <div class="langs" id="langList"></div>
     </div>
-    <button class="ver" type="button" data-full="v2.37 · 2026-11-29 19:46 UTC">v2.37</button>
+    <button class="ver" type="button" data-full="v2.37 · 2026-11-29 19:57 UTC">v2.37</button>
   </div>
 </div>
 
@@ -1980,6 +1980,44 @@ const POSTCARD = (() => {
       glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f9a3a', '#3f7a2a'], white: '#ffffff', black: '#161616',
       coral: ['#c8b490', '#a8946e'], cream: '#f0e2c0', tile: '#b05a3a', sea: ['#1f6a9a', '#2f8ab8'], foam: '#e0f4f8',
       pastel: ['#e8c86a', '#7ec0c8', '#e89a8a', '#b8d89a', '#d8b8e0'], car: ['#e83e8c', '#1fa2d9', '#f2c400'], red: '#cf142b', steel: '#2a2a2a'
+    },
+    paris: {
+      sky: ['#6f90b8', '#8ea8c8', '#b0c2d6', '#d4d8d8', '#e8dcc8'], sun: '#fff2d0', cloud: '#f4f2ee',
+      far: ['#b4b0a8', '#9e9a92'], ground: ['#b8b0a0', '#a49c8c'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#f0e8d4', '#e0d4b8', '#c8b898', '#968a74'], shade: '#8a8478', dark: '#2e2e36', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
+      zinc: ['#6a7480', '#545c68'], iron: ['#6a4a32', '#4e3624'], gold: '#d8b040', water: '#4a7a8a', foam: '#d8eef2', red: '#c8102e', blue: '#1f3f8a'
+    },
+    madrid: {
+      sky: ['#4f86c8', '#74a2d6', '#a0c0e0', '#d4d8d0', '#ecdcb8'], sun: '#fff4d0', cloud: '#f6f4ee',
+      far: ['#c0b4a0', '#aa9e8a'], ground: ['#c8b494', '#b4a080'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#f4eee0', '#e6dcc6', '#cfc2a4', '#968a74'], shade: '#8a7a5a', dark: '#2e2a26', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
+      slate: '#5d6670', brick: ['#a8583c', '#8a4430'], water: '#3f7fa0', foam: '#d8f0f4', red: '#c8102e', yellow: '#f2c400', taxi: '#f4f4f0'
+    },
+    milan: {
+      sky: ['#7a96b4', '#98acc4', '#b8c4d0', '#d6d8d4', '#e4ddcc'], sun: '#fff2d6', cloud: '#f2f0ec',
+      far: ['#b4b0a8', '#a09c94'], ground: ['#a8b48c', '#94a078'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#f6f2ea', '#e6ded0', '#cfc4b0', '#968a74'], shade: '#8a8478', dark: '#2a2a2e', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
+      brick: ['#a8483a', '#8a382c'], leaf: ['#4f7a32', '#6f9a3e'], gold: '#d8a830', water: '#3f6a7a', foam: '#d8eef2', red: '#d40000', orange: '#f28a1d',
+      houses: ['#e8c87a', '#d98a5a', '#f0dcb0', '#c9784a']
+    },
+    losangeles: {
+      sky: ['#5a92cc', '#7eaad8', '#a8c4e0', '#dcd8c8', '#f0d8b0'], sun: '#fff4d0', cloud: '#f6f4ee',
+      far: ['#c4b8a4', '#aea290'], ground: ['#c8b890', '#b4a47c'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#f4efe4', '#e4dac6', '#cfc2a8', '#968a74'], shade: '#8a7a64', dark: '#2a2622', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#6f9a3e', '#4f7a2e'], white: '#ffffff', black: '#161616',
+      wood: '#6a5440', hill: ['#a89060', '#8a7a4a'], steel: ['#dfe4e8', '#b8c0c8'], sea: ['#2f6a9a', '#3f8ab8'], foam: '#e0f4f8',
+      red: '#b3261e', yellow: '#f2c12e', pink: '#e8a0b0', tile: '#b05a3a', lights: ['#ff4fa0', '#4fc8ff', '#f2c400', '#7ad84f']
+    },
+    newyork: {
+      sky: ['#6a8cb4', '#88a4c4', '#a8bccf', '#ccd2d6', '#e0dad0'], sun: '#fff2d6', cloud: '#f2f0ec',
+      far: ['#a8acb4', '#9298a2'], ground: ['#a4a49c', '#909088'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#ece6d8', '#d8cfbc', '#c0b49c', '#8a7e68'], shade: '#6a6460', dark: '#22242a', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
+      brick: ['#9a5a40', '#7a4430'], copper: ['#6fae9a', '#4f8e7a'], steel: ['#c8ccd2', '#9aa0a8'], water: ['#3a5a72', '#4a6e88'], foam: '#d8e8f0',
+      taxi: '#f5c518', red: '#b22234', blue: '#3c3b6e', copperDark: '#3f6e60', lights: ['#ff3f6a', '#3fc8ff', '#f2c400', '#9aff5f', '#ff8a2a']
     }
   };
   // locked cards: higher-contrast dusk slate sky + dark silhouette + crisp corner padlock badge
@@ -2941,6 +2979,432 @@ const POSTCARD = (() => {
         for (let k = 0; k < 11; k++) K.rect(k % 2 ? P.stone[0] : P.stone[2], 30 - k, 28 + k * 2, 36 + k * 2, 2);
         K.rect('#6a5a3a', 47, 22, 2, 4); K.px('#6a5a3a', 47.5, 21);
         for (const x of [12, 84]) K.palm(x, GY + 1, 18);
+      }
+    ],
+    paris: [
+      // 0 the Louvre: the glass pyramid in the courtyard, the old palace wings behind
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(78, 9, 16); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[1], 0, 26, W, 22); K.wins(P.win, 2, 30, W - 4, 14, 3, 5); K.rect(P.zinc[0], 0, 22, W, 4);
+        for (const x of [6, 44, 82]) { K.rect(P.stone[0], x, 18, 10, 30); K.poly(P.zinc[1], [x - 1, 18, x + 11, 18, x + 5, 13]); K.wins(P.win, x + 2, 22, 7, 22, 3, 5); }
+        K.poly(P.glass[1], [26, 50, 70, 50, 48, 26]); K.poly(P.glass[2], [48, 26, 70, 50, 52, 50]);
+        for (let k = 1; k < 6; k++) { const y = 26 + k * 4; K.line(P.glass[3], 48 - k * 3.7, y, 48 + k * 3.7, y); }
+        K.line(P.white, 48, 26, 48, 50);
+      },
+      // 1 the Arc de Triomphe: the great arch on its roundabout with the flag inside
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(82, 10, 4); K.skyline(GY, 211, 6); K.road(54);
+        K.rect(P.stone[1], 26, 12, 44, 40); K.rect(P.stone[0], 24, 8, 48, 6); K.rect(P.stone[2], 24, 14, 48, 1);
+        K.rect(P.sky[2], 40, 26, 16, 26); K.oval(P.sky[2], 48, 26, 8, 8, 'top');
+        K.rect(P.stone[2], 30, 30, 6, 10); K.rect(P.stone[2], 60, 30, 6, 10);
+        if (!K.lock) { K.rect(P.blue, 45, 34, 2, 6); K.rect(P.white, 47, 34, 2, 6); K.rect(P.red, 49, 34, 2, 6); }
+      },
+      // 2 La Défense: the hollow cube of the Grande Arche among glass towers
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(20, 10, 14); K.ground(P.stone[2], P.stone[3]);
+        glassTower(K, P.glass[0], 4, 8, 12, 42); glassTower(K, P.glass[1], 78, 4, 14, 46); glassTower(K, P.glass[2], 66, 20, 10, 30);
+        K.rect(P.white, 26, 12, 40, 36); K.rect(P.sky[3], 32, 18, 28, 30); K.rect(P.stone[1], 60, 12, 6, 36);
+        K.poly(P.cloud, [36, 26, 56, 26, 52, 22, 40, 22]); K.rect(P.stone[2], 20, 46, 52, 4);
+      },
+      // 3 the Eiffel Tower: iron lattice legs, two decks and the tip, over the Champ de Mars
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(18, 12, 16); K.cloud(80, 18, 12); K.ground(P.green[0], P.green[1]);
+        K.poly(P.iron[0], [26, 50, 34, 50, 44, 26, 52, 26, 62, 50, 70, 50, 54, 22, 42, 22]);
+        K.oval(P.sky[3], 48, 50, 12, 10, 'top');
+        K.rect(P.iron[1], 34, 32, 28, 2); K.rect(P.iron[1], 41, 20, 14, 2);
+        K.poly(P.iron[0], [42, 20, 54, 20, 50, 4, 46, 4]); K.rect(P.iron[1], 45, 6, 6, 1); K.rect(P.iron[0], 47.5, 0, 1, 4);
+        for (let y = 24; y < 48; y += 4) { K.line(P.iron[1], 32 + (48 - y) * 0.15, y, 44, y + 2); K.line(P.iron[1], 64 - (48 - y) * 0.15, y, 52, y + 2); }
+        for (let y = 8; y < 20; y += 3) K.line(P.iron[1], 45, y, 51, y + 2);
+      },
+      // 4 Les Invalides: the gold dome over the long front, and the lawn
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[1], 2, 36, 92, 14); K.wins(P.win, 4, 39, 88, 8, 3, 4); K.rect(P.zinc[0], 2, 33, 92, 3);
+        K.rect(P.stone[0], 36, 26, 24, 24); for (let x = 38; x < 60; x += 3) K.rect(P.stone[2], x, 30, 1, 18);
+        K.rect(P.stone[0], 40, 18, 16, 8); K.oval(P.gold, 48, 18, 9, 10, 'top'); for (const x of [42, 46, 50, 54]) K.rect(P.iron[1], x, 9, 1, 9);
+        K.rect(P.gold, 47, 3, 2, 6); K.px(P.gold, 47.5, 1);
+      },
+      // 5 the Montparnasse tower: one dark slab over the roofs of the left bank
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(70, 9, 16); K.ground();
+        for (let x = 0; x < W; x += 12) { K.rect(P.stone[x % 24 ? 1 : 0], x, 38, 11, 12); K.rect(P.zinc[0], x, 35, 11, 3); K.wins(P.win, x + 2, 40, 8, 8, 3, 4); }
+        K.oval(P.dark, 48, 8, 12, 4); K.rect(P.dark, 36, 8, 24, 42); K.rect('#3a3e48', 54, 8, 6, 42);
+        K.wins(P.glass[2], 38, 10, 15, 38, 2, 2);
+      },
+      // 6 Notre-Dame: the twin towers of the west front, the rose window, and the river
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(82, 10, 12);
+        if (!K.lock) { K.rect(P.water, 0, 50, W, H - 50); K.checker(P.foam, 0, 54, W, 1); } else K.ground(null, null, 50);
+        K.rect(P.stone[2], 0, 46, W, 4);
+        K.rect(P.stone[1], 28, 14, 40, 32); K.rect(P.stone[0], 28, 8, 14, 38); K.rect(P.stone[0], 54, 8, 14, 38);
+        for (const x of [30, 34, 38, 56, 60, 64]) K.rect(P.dark, x, 12, 2, 8);
+        K.oval(P.blue, 48, 26, 5, 5); K.oval(P.stone[2], 48, 26, 2, 2);
+        for (const x of [32, 44, 58]) { K.rect(P.dark, x, 36, 6, 10); K.oval(P.dark, x + 3, 36, 3, 3, 'top'); }
+        K.rect(P.stone[2], 28, 30, 40, 2); K.line(P.zinc[0], 78, 28, 80, 4);
+      },
+      // 7 Bastille: the green column with the golden spirit on top, and the glass opera house
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 12, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.glass[1], 54, 26, 40, 24); K.rect(P.glass[2], 54, 26, 40, 2); for (let x = 56; x < 94; x += 4) K.rect(P.glass[3], x, 28, 1, 22);
+        K.rect(P.stone[1], 38, 44, 20, 6); K.rect(P.stone[0], 41, 40, 14, 4);
+        K.rect('#2f5a3a', 46, 10, 4, 30); for (let y = 14; y < 40; y += 6) K.rect('#3f7a4a', 46, y, 4, 1);
+        K.rect(P.gold, 45, 8, 6, 2); K.rect(P.gold, 47, 3, 2, 5); K.line(P.gold, 45, 4, 51, 2);
+      },
+      // 8 Sacré-Cœur: the white domes on top of the Montmartre hill
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(18, 9, 14); K.ground(P.green[0], P.green[1]);
+        K.poly(P.green[1], [0, 50, 20, 40, 76, 40, 96, 50]); K.poly(P.green[0], [10, 50, 30, 44, 66, 44, 86, 50]);
+        K.rect(P.white, 30, 26, 36, 14); K.oval(P.white, 48, 22, 9, 12, 'top'); K.rect(P.white, 46, 4, 4, 6); K.px(P.white, 47.5, 2);
+        for (const x of [34, 62]) K.oval(P.white, x, 26, 4, 5, 'top');
+        K.rect(P.white, 66, 12, 6, 28); K.oval(P.white, 69, 12, 3, 4, 'top');
+        for (const x of [36, 44, 52]) { K.rect(P.shade, x, 32, 4, 8); K.oval(P.shade, x + 2, 32, 2, 2, 'top'); }
+      },
+      // 9 the Opéra Garnier: the gold statues, the green dome and the arched front
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[1], 14, 26, 68, 24); K.rect(P.stone[0], 14, 22, 68, 4);
+        for (let x = 18; x < 80; x += 8) { K.rect(P.dark, x, 40, 5, 10); K.oval(P.dark, x + 2.5, 40, 2.5, 2.5, 'top'); K.rect(P.stone[2], x + 6, 28, 1, 12); }
+        K.rect(P.gold, 14, 20, 4, 4); K.rect(P.gold, 78, 20, 4, 4);
+        K.oval('#4f9a7a', 48, 22, 16, 10, 'top'); K.rect(P.gold, 47, 8, 2, 4);
+        K.poly('#4f9a7a', [58, 22, 74, 22, 66, 14]);
+      }
+    ],
+    madrid: [
+      // 0 the Royal Palace: the long white palace with its columns and the statues on the roof line
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(82, 9, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[0], 4, 22, 88, 28); K.rect(P.stone[2], 4, 36, 88, 1);
+        K.wins(P.win, 7, 25, 82, 22, 4, 5); for (let x = 6; x < 92; x += 4) K.rect(P.stone[1], x, 22, 1, 14);
+        for (let x = 5; x < 92; x += 4) K.rect(P.stone[1], x, 19, 2, 3);
+        K.rect(P.stone[1], 38, 14, 20, 8); K.rect(P.stone[0], 44, 11, 8, 3);
+        K.rect(P.dark, 44, 42, 8, 8);
+      },
+      // 1 Puerta del Sol: the old post office clock tower, the bear and tree statue, the Tío Pepe sign
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(20, 10, 14); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.brick[0], 22, 26, 52, 24); K.wins(P.stone[0], 25, 29, 46, 18, 4, 5);
+        K.rect(P.stone[0], 42, 14, 12, 12); K.oval(P.white, 48, 19, 3, 3); K.px(P.dark, 48, 18); K.rect(P.stone[1], 44, 9, 8, 5); K.rect(P.slate, 47, 4, 2, 5);
+        if (!K.lock) { K.rect(P.red, 76, 16, 18, 4); K.rect(P.yellow, 80, 14, 10, 2); }
+        K.rect(P.stone[3], 10, 44, 6, 6); K.oval(P.green[1], 13, 38, 5, 6); K.oval(P.iron || '#5a3a24', 13, 42, 3, 2);
+      },
+      // 2 Cibeles: the goddess on her lion chariot in the fountain, the white palace behind
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.white, 10, 18, 76, 26); K.wins(P.win, 13, 22, 70, 18, 3, 4);
+        K.rect(P.white, 42, 4, 12, 18); K.poly(P.slate, [41, 4, 55, 4, 48, 0]); for (const x of [10, 78]) { K.rect(P.white, x, 10, 8, 12); K.poly(P.slate, [x - 1, 10, x + 9, 10, x + 4, 6]); }
+        K.oval(P.stone[2], 48, 50, 22, 4.5); K.oval(P.water, 48, 49.5, 20, 3.5); K.checker(P.foam, 32, 48, 32, 2);
+        K.rect(P.stone[1], 42, 40, 12, 8); K.rect(P.shade, 39, 43, 4, 5); K.rect(P.shade, 53, 43, 4, 5); K.rect(P.stone[0], 46, 34, 4, 6);
+      },
+      // 3 the Puerta de Alcalá: the granite gate with three arches on the green roundabout
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(76, 10, 16); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[1], 12, 24, 72, 26); K.rect(P.stone[2], 12, 22, 72, 2);
+        for (const x of [32, 44, 56]) { K.rect(P.sky[2], x, 34, 8, 16); K.oval(P.sky[2], x + 4, 34, 4, 4, 'top'); }
+        for (const x of [16, 72]) K.rect(P.sky[2], x, 38, 7, 12);
+        K.rect(P.stone[0], 34, 14, 28, 8); K.poly(P.stone[0], [32, 14, 64, 14, 48, 9]); for (const x of [14, 80]) K.rect(P.stone[2], x, 18, 3, 4);
+        for (let x = 27; x < 70; x += 12) K.rect(P.stone[2], x, 26, 2, 22);
+        if (!K.lock) for (const x of [6, 88]) K.oval(P.red, x, 50, 4, 2);
+      },
+      // 4 El Retiro: the lake, the rowing boats and the column of King Alfonso
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(80, 10, 4); K.ground(P.green[0], P.green[1]);
+        for (const x of [4, 14, 76, 88]) K.oval(P.green[1], x, 28, 7, 10);
+        K.rect(P.stone[1], 20, 22, 56, 14); for (let x = 22; x < 74; x += 4) K.rect(P.stone[0], x, 24, 2, 12);
+        K.rect(P.stone[0], 44, 8, 8, 14); K.rect(P.stone[2], 46, 4, 4, 4); K.rect(P.dark, 47, 0, 2, 4);
+        if (!K.lock) { K.rect(P.water, 0, 38, W, 12); K.checker(P.foam, 0, 44, W, 1); for (const x of [20, 46, 70]) { K.rect(P.blue || '#1f4e9c', x, 41, 7, 2); K.px(P.dark, x + 3, 40); } }
+      },
+      // 5 Atocha: the glass and iron train shed over the brick front, with palm trees inside
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(22, 9, 14); K.ground(P.stone[2], P.stone[3]);
+        K.oval(P.glass[2], 48, 34, 36, 18, 'top'); K.oval(P.glass[1], 48, 34, 33, 15, 'top'); for (let x = 18; x < 80; x += 6) K.line(P.dark, x, 34, 48 + (x - 48) * 0.4, 18);
+        K.rect(P.brick[0], 10, 34, 76, 16); for (const x of [10, 80]) K.rect(P.brick[1], x, 22, 6, 28);
+        for (let x = 16; x < 80; x += 8) { K.rect(P.dark, x, 40, 5, 10); K.oval(P.dark, x + 2.5, 40, 2.5, 2.5, 'top'); }
+        K.rect(P.stone[0], 40, 34, 16, 4); K.oval(P.white, 48, 30, 3, 3);
+        K.palm(30, 34, 10); K.palm(66, 34, 10);
+      },
+      // 6 Cuatro Torres: the four tall towers of the business park
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(80, 10, 14); K.skyline(GY, 221, 6); K.ground();
+        glassTower(K, P.glass[0], 12, 6, 12, 44, P.stone[0]); K.rect(P.sky[2], 15, 9, 6, 3);
+        glassTower(K, P.stone[1], 32, 2, 12, 48); glassTower(K, P.glass[2], 52, 4, 12, 46, P.dark);
+        glassTower(K, P.glass[1], 72, 0, 12, 50); K.rect(P.glass[3], 72, 0, 12, 1);
+      },
+      // 7 Plaza de Castilla: the two towers leaning toward each other and the gold obelisk between them
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(48, 6, 3); K.ground(P.stone[2], P.stone[3]);
+        K.poly(P.glass[1], [12, 50, 30, 50, 44, 10, 26, 10]); K.poly(P.glass[2], [84, 50, 66, 50, 52, 10, 70, 10]);
+        for (let y = 14; y < 50; y += 4) { const d = (50 - y) * 0.35; K.line(P.glass[3], 14 + d, y, 28 + d, y); K.line(P.glass[3], 68 - d, y, 82 - d, y); }
+        if (!K.lock) { K.rect(P.red, 26, 8, 18, 2); K.rect(P.red, 52, 8, 18, 2); }
+        K.poly(P.gold || P.yellow, [47, 50, 49, 50, 48.5, 12, 47.5, 12]); K.oval(P.stone[1], 48, 50, 6, 2);
+      },
+      // 8 the Bernabéu: the stadium in its new skin of silver steel bands
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(18, 10, 16); K.road(54);
+        K.rect(P.stone[0], 6, 22, 84, 30); K.oval(P.stone[0], 6, 37, 6, 15); K.oval(P.stone[0], 90, 37, 6, 15);
+        for (let y = 24; y < 52; y += 3) K.rect(P.glass[3], 2, y, 92, 1);
+        K.rect(P.stone[1], 6, 18, 84, 4); K.rect(P.white, 40, 26, 16, 6);
+        if (!K.lock) { K.oval(P.yellow, 44, 29, 2, 2); K.rect('#1f3f8a', 49, 27, 5, 4); }
+      },
+      // 9 Plaza de España: the stepped Edificio España, the tall Torre de Madrid and the Cervantes monument
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 9, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.brick[0], 10, 18, 34, 32); K.rect(P.brick[0], 16, 10, 22, 8); K.rect(P.brick[0], 22, 4, 10, 6);
+        K.wins(P.stone[0], 12, 20, 30, 28, 3, 3); K.wins(P.stone[0], 18, 11, 18, 6, 3, 3);
+        K.rect(P.stone[1], 58, 2, 18, 48); K.wins(P.win, 60, 4, 14, 44, 2, 3); K.rect(P.stone[0], 62, 0, 10, 2);
+        K.rect(P.stone[2], 42, 40, 14, 10); K.rect(P.stone[1], 46, 30, 6, 10); K.rect('#5a4a2c', 47, 26, 4, 4);
+      }
+    ],
+    milan: [
+      // 0 the Duomo: the white marble front and its forest of spires, with the gold Madonnina on top
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(18, 10, 14); K.ground(P.stone[2], P.stone[3]);
+        K.poly(P.stone[0], [14, 50, 14, 26, 48, 14, 82, 26, 82, 50]); K.rect(P.stone[1], 14, 44, 68, 6);
+        for (let x = 14; x <= 82; x += 6) { K.rect(P.stone[0], x - 1, 18 + Math.abs(x - 48) * 0.25, 2, 32); K.px(P.stone[0], x - 0.5, 15 + Math.abs(x - 48) * 0.25); }
+        for (const x of [24, 40, 56, 72]) { K.rect(P.dark, x - 2, 38, 4, 12); K.oval(P.dark, x, 38, 2, 2, 'top'); }
+        K.oval(P.glass[2], 48, 28, 3, 4);
+        K.rect(P.stone[0], 46, 4, 4, 12); K.poly(P.stone[0], [45, 4, 51, 4, 48, 0]); K.rect(P.gold, 47, 0, 2, 2);
+      },
+      // 1 La Scala: the plain opera front with its porch, and the glass roof of the Galleria beside it
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(82, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[1], 60, 24, 36, 26); K.oval(P.glass[1], 76, 24, 10, 8, 'top'); K.wins(P.win, 62, 28, 32, 18, 3, 4);
+        K.rect(P.stone[1], 8, 20, 50, 30); K.wins(P.win, 11, 23, 44, 12, 4, 4);
+        K.rect(P.stone[0], 18, 36, 30, 14); for (let x = 20; x < 48; x += 4) K.rect(P.stone[2], x, 38, 1, 12);
+        K.poly(P.stone[0], [16, 36, 50, 36, 33, 30]); K.rect(P.stone[2], 8, 18, 50, 2);
+      },
+      // 2 the Sforza Castle: red brick walls, round corner towers and the tall Filarete gate tower
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(76, 10, 14); K.ground(P.green[0], P.green[1]);
+        K.rect(P.brick[0], 6, 30, 84, 20); for (let x = 6; x < 90; x += 4) K.rect(P.brick[0], x, 28, 2, 2);
+        for (const x of [6, 90]) { K.oval(P.brick[1], x, 34, 8, 4); K.rect(P.brick[1], x - 8, 34, 16, 16); }
+        K.rect(P.brick[1], 40, 8, 16, 42); K.rect(P.brick[0], 42, 2, 12, 6); K.rect(P.stone[0], 46, 0, 4, 2);
+        K.rect(P.dark, 44, 40, 8, 10); K.oval(P.dark, 48, 40, 4, 3, 'top'); K.oval(P.white, 48, 18, 3, 3);
+      },
+      // 3 the Arco della Pace: the white triumphal arch topped by the bronze chariot and six horses
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[0], 20, 18, 56, 32); K.rect(P.stone[1], 20, 16, 56, 3);
+        K.rect(P.sky[2], 40, 26, 16, 24); K.oval(P.sky[2], 48, 26, 8, 6, 'top');
+        for (const x of [26, 62]) { K.rect(P.sky[2], x, 34, 8, 16); K.oval(P.sky[2], x + 4, 34, 4, 3, 'top'); }
+        for (const x of [24, 36, 58, 70]) K.rect(P.stone[2], x, 20, 2, 30);
+        K.rect('#4a4a3a', 38, 10, 20, 6); for (const x of [36, 42, 52, 58]) K.rect('#4a4a3a', x, 12, 3, 4); K.rect('#4a4a3a', 46, 6, 4, 4);
+      },
+      // 4 CityLife: the twisting tower, the straight one and the curved one over the park
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(70, 8, 14); K.ground(P.green[0], P.green[1]);
+        glassTower(K, P.glass[1], 10, 6, 12, 44); K.rect(P.stone[0], 10, 4, 12, 2);
+        for (let y = 2; y < 50; y += 2) { const o = Math.sin(y / 8) * 2; K.rect(P.glass[0], 42 + o, y, 12, 2); K.rect(P.glass[2], 52 + o, y, 2, 2); }
+        K.poly(P.glass[1], [70, 50, 82, 50, 86, 30, 88, 6, 78, 6, 74, 30]); K.line(P.glass[3], 80, 8, 76, 48);
+        K.oval(P.green[1], 30, 48, 6, 4); K.oval(P.green[1], 64, 48, 6, 4);
+      },
+      // 5 San Siro: the round towers of ramps at the corners and the red roof beams
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 9, 4); K.road(54);
+        K.rect(P.stone[2], 6, 22, 84, 30); for (let x = 8; x < 90; x += 3) K.line(P.stone[3], x, 22, x + 3, 52);
+        for (const x of [4, 32, 60, 86]) { K.rect(P.stone[1], x, 16, 8, 36); for (let y = 18; y < 52; y += 4) K.rect(P.stone[3], x, y, 8, 1); }
+        if (!K.lock) K.rect(P.red, 2, 12, 92, 4); else K.rect(P.dark, 2, 12, 92, 4);
+      },
+      // 6 the Navigli: the canal between the old coloured houses, a bridge and moored boats
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(48, 8, 18); K.ground(P.stone[2], P.stone[3]);
+        for (let i = 0; i < 6; i++) { const x = i * 16, s = 1 - Math.abs(i - 2.5) * 0.06; K.rect(P.houses[i % 4], x, 22 + i % 2 * 3, 15, 28); K.wins(P.dark, x + 2, 26 + i % 2 * 3, 12, 18, 3, 4); K.rect(P.brick[1], x, 20 + i % 2 * 3, 15, 2); }
+        if (!K.lock) { K.poly(P.water, [30, 64, 66, 64, 52, 46, 44, 46]); K.checker(P.foam, 38, 56, 20, 1); }
+        K.poly(P.stone[1], [36, 46, 60, 46, 58, 42, 38, 42]); K.rect(P.dark, 26, 56, 8, 2); K.rect(P.dark, 62, 56, 8, 2);
+      },
+      // 7 Fondazione Prada: the white tower, the low halls and the gold Haunted House
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[1], 4, 34, 88, 16); K.rect(P.stone[2], 4, 33, 88, 1);
+        K.rect(P.white, 62, 4, 16, 46); for (let y = 6; y < 48; y += 7) K.rect(P.glass[2], 62, y, 16, 2); K.rect(P.white, 56, 20, 6, 8);
+        K.rect(P.gold, 24, 24, 16, 26); K.poly(P.gold, [22, 24, 42, 24, 32, 16]); K.checker('#b88a20', 24, 26, 16, 24);
+      },
+      // 8 the Central Station: the huge stone front with its arches and the iron train sheds behind
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(80, 9, 14); K.ground(P.stone[2], P.stone[3]);
+        for (let k = 0; k < 5; k++) { const x = 10 + k * 16; K.oval(P.glass[2], x + 8, 22, 8, 8, 'top'); K.oval(P.shade, x + 8, 22, 7, 6, 'top'); }
+        K.rect(P.stone[1], 4, 22, 88, 28); K.rect(P.stone[0], 4, 20, 88, 3);
+        for (let x = 14; x < 84; x += 14) { K.rect(P.dark, x, 34, 8, 16); K.oval(P.dark, x + 4, 34, 4, 4, 'top'); }
+        K.rect(P.stone[2], 4, 30, 88, 1); for (const x of [6, 84]) K.rect(P.stone[0], x, 12, 6, 10);
+      },
+      // 9 Porta Nuova: the two Bosco Verticale towers full of trees, and the UniCredit tower with its spire
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(20, 9, 14); K.ground();
+        K.rect(P.glass[1], 62, 10, 20, 40); K.rect(P.glass[2], 76, 14, 6, 36); K.rect(P.white, 71, 0, 1, 10); K.px(P.red, 71, 0);
+        for (const [x, top] of [[10, 6], [36, 18]]) {
+          K.rect(P.stone[2], x, top, 18, 50 - top);
+          for (let y = top + 1; y < 50; y += 3) for (let i = 0; i < 18; i += 3) K.oval(P.leaf[(i + y) % 2], x + i + 1, y, 2, 1.5);
+        }
+      }
+    ],
+    losangeles: [
+      // 0 Walt Disney Concert Hall: curling sails of shining steel, palms in front
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 9, 4); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[2], 10, 36, 76, 14);
+        K.poly(P.steel[0], [12, 40, 18, 18, 34, 22, 36, 40]); K.poly(P.steel[1], [30, 40, 36, 10, 52, 8, 50, 40]);
+        K.poly(P.steel[0], [46, 40, 56, 14, 72, 20, 66, 40]); K.poly(P.steel[1], [62, 40, 74, 24, 86, 30, 84, 40]);
+        K.line(P.white, 36, 10, 46, 9); K.line(P.white, 56, 14, 66, 17);
+        K.palm(6, GY + 1, 16); K.palm(90, GY + 1, 16);
+      },
+      // 1 Capitol Records: the round tower like a stack of records, with the needle on top
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(24, 10, 14); K.ground();
+        K.poly(P.hill[0], [0, 30, 20, 20, 40, 28, 40, 50, 0, 50]);
+        K.rect(P.white, 34, 44, 28, 6);
+        for (let y = 14; y < 44; y += 3) { K.rect(P.white, 38, y, 20, 1); K.rect(P.dark, 39, y + 1, 18, 2); }
+        K.rect(P.white, 44, 10, 8, 4); K.rect(P.white, 47.5, 0, 1, 10); if (!K.lock) K.px(P.red, 47.5, 0);
+        K.palm(20, GY + 1, 14); K.palm(76, GY + 1, 18);
+      },
+      // 2 the Chinese Theatre: the green pagoda roof between two red columns, stars on the pavement
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.stone[1], P.stone[2]);
+        K.rect(P.stone[0], 14, 30, 68, 20); K.rect(P.dark, 38, 36, 20, 14);
+        for (const x of [36, 58]) K.rect(P.red, x, 22, 3, 28);
+        K.poly('#2f6a4a', [24, 26, 72, 26, 62, 14, 34, 14]); K.poly('#2f6a4a', [36, 14, 60, 14, 48, 4]); K.rect(P.red, 30, 26, 36, 2);
+        if (!K.lock) for (const x of [10, 24, 72, 86]) { K.rect(P.pink, x - 2, 54, 5, 2); K.px(P.yellow, x, 55); }
+      },
+      // 3 the Hollywood Sign: the white letters across the brown hill
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(82, 8, 14);
+        K.poly(P.hill[1], [0, 50, 0, 30, 14, 22, 30, 12, 50, 8, 70, 14, 86, 18, 96, 24, 96, 50]); K.poly(P.hill[0], [0, 50, 0, 38, 30, 30, 60, 32, 96, 36, 96, 50]);
+        const L = [[1, 1, 1], [1, 0, 1]]; let x = 14;
+        for (let k = 0; k < 9; k++) { K.rect(P.white, x, 18 - k * 0.4, 6, 9); K.rect(P.hill[1], x + 2, 20 - k * 0.4, 2, k % 3 === 0 ? 3 : 2); x += 8; }
+        K.ground(P.green[0], P.green[1]); K.palm(8, GY + 1, 14); K.palm(88, GY + 1, 14);
+      },
+      // 4 Beverly Hills: the palm lined drive and a white villa with a red tile roof
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(80, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.white, 26, 30, 44, 16); K.poly(P.tile, [22, 30, 74, 30, 66, 22, 30, 22]); K.wins(P.dark, 30, 34, 36, 8, 4, 4);
+        K.rect(P.dark, 44, 38, 8, 8);
+        for (let x = 4; x < W; x += 12) K.palm(x, GY - 2, 26);
+        if (!K.lock) { K.rect(P.stone[0], 0, 50, W, 4); K.rect('#7ac8e0', 74, 44, 16, 4); }
+      },
+      // 5 the Santa Monica Pier: the Ferris wheel and the roller coaster over the beach
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 12, 5);
+        if (!K.lock) { K.rect(P.sea[0], 0, 34, W, 16); K.checker(P.foam, 0, 46, W, 1); K.rect(P.stone[0], 0, 50, W, H - 50); } else K.ground(null, null, 34);
+        K.rect(P.wood, 0, 34, W, 2); for (let x = 2; x < W; x += 6) K.rect(P.wood, x, 36, 1, 10);
+        K.ring(P.yellow, 30, 18, 14); K.ring(P.red, 30, 18, 10); for (let a = 0; a < 8; a++) K.line(P.white, 30, 18, 30 + Math.cos(a * 0.785) * 14, 18 + Math.sin(a * 0.785) * 14);
+        K.line(P.white, 26, 34, 30, 18); K.line(P.white, 34, 34, 30, 18);
+        for (let x = 52; x < 92; x++) K.px(P.steel[1], x, 22 + Math.sin(x / 4) * 6); for (let x = 54; x < 92; x += 4) K.rect(P.steel[1], x, 24 + Math.sin(x / 4) * 6, 1, 10);
+      },
+      // 6 LAX: the white Theme Building with its crossed arches like a flying saucer
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(76, 8, 14); K.ground(P.stone[2], P.stone[3]);
+        K.oval(P.white, 48, 26, 22, 3); K.oval(P.glass[2], 48, 27, 6, 4);
+        K.line(P.white, 14, 50, 48, 20); K.line(P.white, 82, 50, 48, 20); K.line(P.white, 15, 50, 49, 20); K.line(P.white, 81, 50, 47, 20);
+        K.line(P.white, 26, 50, 48, 22); K.line(P.white, 70, 50, 48, 22);
+        K.rect(P.white, 46, 30, 4, 20);
+        if (!K.lock) { K.rect(P.white, 70, 8, 14, 2); K.rect(P.white, 75, 6, 2, 6); }
+      },
+      // 7 SoFi Stadium: the huge glass canopy roof floating over the bowl
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(84, 9, 4); K.road(54);
+        K.rect(P.stone[2], 10, 36, 76, 14); K.oval(P.dark, 48, 36, 30, 6);
+        K.poly(P.glass[3], [2, 34, 94, 30, 88, 24, 8, 26]); K.poly(P.white, [2, 34, 94, 30, 94, 32, 2, 36]);
+        for (const x of [8, 30, 66, 88]) K.rect(P.white, x, 30, 1, 20);
+      },
+      // 8 the LA Coliseum: the arches of the peristyle, the Olympic torch and the two statues
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(18, 9, 14); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[1], 4, 26, 88, 24); K.rect(P.stone[0], 4, 22, 88, 4);
+        for (let x = 8; x < 90; x += 8) { K.rect(P.dark, x, 32, 5, 18); K.oval(P.dark, x + 2.5, 32, 2.5, 3, 'top'); }
+        K.rect(P.stone[0], 40, 10, 16, 14); K.rect(P.dark, 44, 14, 8, 10); K.rect('#5a4a2c', 46, 6, 4, 4); if (!K.lock) K.oval('#ff8a2a', 48, 4, 2, 2);
+      },
+      // 9 downtown: the round crown of the US Bank Tower among the glass towers
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground();
+        glassTower(K, P.glass[1], 4, 14, 14, 36); glassTower(K, P.glass[2], 74, 8, 14, 42, P.dark);
+        K.rect(P.glass[0], 54, 4, 14, 46); K.poly(P.glass[0], [54, 4, 68, 4, 61, 0]);
+        K.rect(P.stone[1], 32, 6, 18, 44); for (let y = 8; y < 50; y += 3) K.rect(P.win, 33, y, 16, 1);
+        K.rect(P.glass[3], 30, 2, 22, 4); K.rect(P.stone[0], 32, 0, 18, 2);
+      }
+    ],
+    newyork: [
+      // 0 One World Trade Center: the tall glass tower with its faceted sides and the spire
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(80, 10, 14); K.skyline(GY, 307, 12); K.ground();
+        K.poly(P.glass[1], [36, 50, 60, 50, 54, 8, 42, 8]); K.poly(P.glass[2], [48, 50, 60, 50, 54, 8, 48, 8]);
+        K.line(P.glass[3], 36, 50, 54, 8); K.line(P.glass[3], 60, 50, 42, 8); K.rect(P.dark, 36, 44, 24, 6);
+        K.rect(P.steel[0], 47.5, 0, 1, 8);
+      },
+      // 1 Hudson Yards: the copper honeycomb of the Vessel and the glass towers behind
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.stone[2], P.stone[3]);
+        glassTower(K, P.glass[1], 10, 2, 16, 48); glassTower(K, P.glass[0], 64, 6, 16, 44); K.poly(P.glass[2], [80, 6, 84, 6, 84, 20, 80, 20]);
+        K.poly('#b8653a', [30, 50, 66, 50, 74, 22, 22, 22]);
+        for (let y = 24; y < 50; y += 5) for (let x = 24 + (y % 2) * 4; x < 72; x += 8) K.poly('#7a3a1e', [x, y + 2, x + 3, y, x + 6, y + 2, x + 3, y + 4]);
+      },
+      // 2 Central Park: the lake and the trees, and the tall thin towers of Billionaires' Row behind
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(50, 8, 16); K.ground(P.green[0], P.green[1]);
+        for (const [x, h] of [[12, 48], [28, 40], [62, 46], [80, 36]]) { K.rect(P.glass[2], x, 50 - h, 6, h); K.rect(P.glass[3], x, 50 - h, 1, h); }
+        for (let x = 0; x < W; x += 7) K.oval(P.green[(x / 7) % 2 | 0], x, 38, 5, 5);
+        if (!K.lock) { K.oval(P.water[1], 48, 50, 26, 5); K.checker(P.foam, 30, 49, 36, 1); }
+        K.rect(P.stone[1], 2, 44, 18, 2);
+      },
+      // 3 Times Square: bright screens on every building, a yellow cab in the street
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.road(52);
+        K.rect(P.stone[2], 0, 4, 26, 48); K.rect(P.stone[3], 70, 0, 26, 52); K.poly(P.stone[1], [36, 52, 60, 52, 58, 2, 38, 2]);
+        const L = P.lights; let k = 0;
+        for (const [x, w] of [[2, 22], [72, 22]]) for (let y = 10; y < 46; y += 8) { K.rect(L[k++ % L.length], x, y, w, 5); }
+        for (let y = 8; y < 46; y += 7) K.rect(L[k++ % L.length], 39, y, 18, 4);
+        if (!K.lock) { K.rect(P.taxi, 30, 54, 14, 4); K.rect(P.dark, 33, 53, 8, 1); K.oval(P.black, 33, 58, 1.5, 1.5); K.oval(P.black, 41, 58, 1.5, 1.5); }
+      },
+      // 4 the Empire State Building: the stepped Art Deco tower and its mast
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(82, 10, 4); K.skyline(GY, 311, 10); K.ground();
+        K.rect(P.stone[1], 30, 38, 36, 12); K.rect(P.stone[1], 36, 20, 24, 20); K.rect(P.stone[1], 40, 10, 16, 12); K.rect(P.stone[1], 43, 6, 10, 4);
+        for (let x = 38; x < 58; x += 3) K.rect(P.stone[3], x, 20, 1, 20); for (let x = 42; x < 56; x += 3) K.rect(P.stone[3], x, 10, 1, 10);
+        K.rect(P.stone[0], 46, 2, 4, 4); K.rect(P.steel[0], 47.5, 0, 1, 2);
+      },
+      // 5 the Chrysler Building: the steel crown of stacked arches with triangle windows, and its spire
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(20, 10, 14); K.skyline(GY, 313, 10); K.ground();
+        K.rect(P.stone[1], 36, 22, 24, 28); K.wins(P.win, 38, 24, 20, 24, 2, 2);
+        for (let k = 0; k < 4; k++) { const w = 22 - k * 5, y = 22 - k * 4; K.oval(P.steel[0], 48, y, w / 2, 4, 'top'); for (let x = 48 - w / 2 + 2; x < 48 + w / 2 - 1; x += 3) K.px(P.dark, x, y - 1); }
+        K.poly(P.steel[0], [46, 8, 50, 8, 48, 0]);
+      },
+      // 6 the United Nations: the tall green glass slab by the river and the low dome hall
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4);
+        if (!K.lock) { K.rect(P.water[0], 0, 46, W, H - 46); K.checker(P.foam, 0, 52, W, 1); } else K.ground(null, null, 46);
+        K.rect(P.stone[1], 0, 42, W, 4);
+        K.rect('#4f8a7a', 40, 4, 22, 38); K.wins('#6fae9a', 42, 6, 18, 34, 1, 2); K.rect(P.white, 38, 4, 2, 38); K.rect(P.white, 62, 4, 2, 38);
+        K.rect(P.white, 8, 34, 28, 8); K.oval(P.stone[0], 22, 34, 4, 2, 'top');
+        if (!K.lock) for (let x = 66; x < 94; x += 4) { K.rect(P.white, x, 30, 1, 12); K.rect(P.lights[x % 5], x + 1, 30, 2, 2); }
+      },
+      // 7 the Brooklyn Bridge: the stone towers with their pointed arches and the web of cables
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(70, 8, 14);
+        if (!K.lock) { K.rect(P.water[0], 0, 40, W, H - 40); K.checker(P.foam, 0, 50, W, 1); } else K.ground(null, null, 40);
+        K.skyline(40, 317, 10);
+        K.rect(P.stone[1], 0, 32, W, 3);
+        for (const x of [20, 64]) { K.rect(P.stone[2], x, 6, 14, 34); for (const dx of [2, 8]) { K.rect(P.sky[2], x + dx, 12, 4, 14); K.poly(P.sky[2], [x + dx, 12, x + dx + 4, 12, x + dx + 2, 9]); } }
+        // the main cables sag between the towers and run down to the shore on each side
+        const cab = (x) => x < 27 ? 6 + (27 - x) * 0.85 : x <= 71 ? 6 + 18 * (1 - Math.pow((x - 49) / 22, 2)) : 6 + (x - 71) * 0.85;
+        for (let x = 0; x < W; x++) { K.px(P.dark, x, Math.min(31, cab(x))); if (x % 3 === 0 && cab(x) < 31) K.rect(P.shade, x, cab(x) + 1, 1, 31 - cab(x)); }
+      },
+      // 8 Wall Street: the Stock Exchange columns behind the big flag, and the Charging Bull
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.skyline(GY, 319, 14); K.ground(P.stone[2], P.stone[3]);
+        K.rect(P.stone[0], 18, 14, 60, 36); K.poly(P.stone[0], [16, 14, 80, 14, 48, 6]);
+        if (!K.lock) { for (let k = 0; k < 7; k++) K.rect(k % 2 ? P.white : P.red, 26, 18 + k * 3, 44, 3); K.rect(P.blue, 26, 18, 18, 12); K.wins(P.white, 27, 19, 16, 10, 2, 2); }
+        for (let x = 22; x < 78; x += 6) K.rect(P.stone[1], x, 16, 2, 2);
+        K.rect(P.stone[1], 14, 46, 68, 4);
+        K.rect('#6a4a2a', 70, 52, 14, 5); K.rect('#6a4a2a', 82, 50, 4, 4); K.line('#6a4a2a', 85, 50, 88, 48);
+      },
+      // 9 the Statue of Liberty: the copper green lady with her torch on the star shaped fort
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(80, 10, 4); K.cloud(22, 12, 14);
+        if (!K.lock) { K.rect(P.water[1], 0, 44, W, H - 44); K.checker(P.foam, 0, 52, W, 1); } else K.ground(null, null, 44);
+        K.poly(P.green[1], [20, 48, 76, 48, 66, 42, 30, 42]);
+        K.poly(P.stone[1], [36, 42, 60, 42, 56, 36, 40, 36]); K.rect(P.stone[0], 41, 26, 14, 10);
+        K.poly(P.copper[0], [44, 26, 52, 26, 50, 10, 46, 10]); K.oval(P.copper[0], 48, 9, 2, 2);
+        for (let k = -2; k <= 2; k++) K.line(P.copper[1], 48, 7, 48 + k * 2, 4);
+        K.line(P.copper[0], 50, 12, 53, 2); K.line(P.copper[0], 51, 12, 54, 2); K.rect(P.copper[1], 52, 1, 3, 2); if (!K.lock) K.oval('#f2c400', 53.5, 0, 1.5, 1.5);
+        K.rect(P.copper[1], 44, 14, 2, 4);
       }
     ]
   };
@@ -6854,7 +7318,14 @@ LB.boscoVerticale = (g) => {
   const con = wStoneWin(0x8a8f96), leaf = [0x4f7a32, 0x6f9a3e, 0x3f6a2a, 0x8aa65a];
   for (const [x, h] of [[-50, 111], [-10, 76]]) {
     g.add(mesh(new THREE.BoxGeometry(26, h, 26), con, x, h / 2, -20));
-    for (let y = 6; y < h; y += 4) for (const [dx, dz] of [[-14, -8], [14, 6], [-6, 14], [8, -14], [-14, 8], [14, -6]]) if ((y + dx) % 3) g.add(mesh(new THREE.SphereGeometry(2.2, 6, 5), lam(leaf[(y + dz + 40) % 4]), x + dx, y, -20 + dz));
+    // a ring of tree crowns on every balcony floor, on all four faces, drawn as one instanced mesh
+    const spots = [];
+    for (let y = 5, f = 0; y < h; y += 3.5, f++) for (const a of [-9, -3, 3, 9]) for (const [dx, dz] of [[a, 14], [a, -14], [14, a], [-14, a]]) if ((f + a + dx) % 4) spots.push([x + dx, y, -20 + dz, leaf[(f + a + 40) % 4]]);
+    const crowns = new THREE.InstancedMesh(new THREE.SphereGeometry(2.6, 6, 5), lam(0xffffff, { emissive: 0x16240c }), spots.length);
+    const m4 = new THREE.Matrix4(), col = new THREE.Color();
+    spots.forEach(([px, py, pz, c], i) => { crowns.setMatrixAt(i, m4.makeTranslation(px, py, pz)); crowns.setColorAt(i, col.setHex(c)); });
+    if (crowns.computeBoundingSphere) crowns.computeBoundingSphere();
+    g.add(crowns);
   }
   const uni = new THREE.Group(); uni.position.set(70, 0, -40); g.add(uni);
   for (let k = 0; k < 3; k++) { const t = mesh(CYL(26 - k * 3, 26 - k * 3, 150 - k * 30, 24, 1, false, 0, Math.PI), wGlass(0x9ab8cf), k * 10, (150 - k * 30) / 2, 0); t.rotation.y = -0.6; uni.add(t); }

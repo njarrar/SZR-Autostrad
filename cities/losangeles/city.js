@@ -1,5 +1,5 @@
 window.CITY = {
-  id: 'losangeles', order: 303, region: 'americas', seed: 83, hills: true, lanes: 4, limit: 100, tolerance: 10,
+  id: 'losangeles', order: 303, region: 'americas', seed: 83, hills: false, lanes: 4, limit: 100, tolerance: 10,
   // the USA drives on the right, and its road signs are in English
   signs: 'en',
   // California speeding tickets in dollars with the court fees: [km/h over, $]; a crash is fined as reckless driving

@@ -1,6 +1,6 @@
 # SZR Autostrad
 
-Ten 3D driving games that run in the browser, set on real roads in three Arab cities, two African ones, four in South Asia and Iran, and one in the Caribbean:
+Fifteen 3D driving games that run in the browser, set on real roads in three Arab cities, two African ones, four in South Asia and Iran, three in Europe and three in the Americas:
 
 - **لفّة عمّان (Amman Loop):** a 22 km loop over the hills of Amman, past Abdali, the King Abdullah I Mosque, the Citadel, the Raghadan flagpole, the Roman Theatre, Rainbow Street, Abdoun Bridge, the 7th Circle and Mecca Mall.
 - **لفّة دبي (Dubai Loop):** a 47 km loop at sunset, down Sheikh Zayed Road past the Dubai Frame, the Museum of the Future, Emirates Towers, Burj Khalifa and Mall of the Emirates to the Marina and Ain Dubai, then back along Jumeirah past Burj Al Arab and Jumeirah Mosque.
@@ -12,10 +12,15 @@ Ten 3D driving games that run in the browser, set on real roads in three Arab ci
 - **Dhaka Loop:** a 22 km loop, from Lalbagh Fort and the Pink Palace in Old Dhaka past the white lily of Shapla Chattar and Baitul Mukarram, along Hatirjheel lake to Gulshan, round Louis Kahn's Parliament on its lake, and back by Curzon Hall and the Shaheed Minar.
 - **Tehran Loop:** a 28 km loop under the Alborz mountains, from the Azadi Tower past the City Theatre and the Bagh-e Melli gate to Golestan Palace and the Grand Bazaar, north under the Tabiat Bridge, and west past the Milad Tower.
 - **Havana Loop:** a 15 km loop in a 1950s car, from the Cathedral square along the Malecón with El Morro across the harbour, past the Hotel Nacional, the Habana Libre and FOCSA, round the Plaza de la Revolución, and back to El Capitolio.
+- **Paris Loop:** a 29 km loop, from the Louvre up the Champs-Élysées to the Arc de Triomphe, out to the Grande Arche at La Défense, back along the Seine to the Eiffel Tower and Les Invalides, past the Montparnasse tower to Notre-Dame and Bastille, then up to Sacré-Cœur and down to the Opéra.
+- **Madrid Loop:** a 24 km loop in the summer heat, from the Royal Palace through Puerta del Sol to Cibeles and the Puerta de Alcalá, past the Retiro to Atocha, out to the Cuatro Torres and the leaning towers of Plaza de Castilla, then down the Castellana past the Bernabéu to Plaza de España.
+- **Milan Loop:** a 22 km loop, from the Duomo past La Scala to the Sforza Castle and the Arco della Pace, out to CityLife and San Siro, down to the Navigli canals and Fondazione Prada, then past the Central Station to the tree towers of Porta Nuova.
+- **LA Freeway Loop:** a 61 km loop on wide freeways, from Disney Hall downtown up to Hollywood, the Chinese Theatre and the sign on the hill, through Beverly Hills to the Santa Monica Pier, down the coast to LAX and SoFi Stadium, and back past the Coliseum to the US Bank Tower.
+- **New York Loop:** a 21 km loop round Manhattan, from One World Trade up the West Side to Hudson Yards and Central Park, through Times Square past the Empire State and Chrysler buildings to the UN, then down the East River to the Brooklyn Bridge, Wall Street and the Statue of Liberty.
 
-Each city has its own look. Amman has white and beige stone houses stacked up the hills on both sides of the road, with balconies, black and white water tanks, solar heaters and dishes on the roofs, and steel bars left on top for the next floor. Dubai has a wall of glass towers along Sheikh Zayed Road that mirror the sunset sky, the Metro running beside the road on its raised track with gold stations and a moving train, and green lawns and palms along the road. Riyadh has low mud colored Najdi walls with pointed tops in the old town, glass and stone towers along King Fahd Road with the blue Metro line on its raised track beside it, walled beige villas with palms, and the mud brick lanes of Diriyah. Nairobi has red tin roofs, purple jacaranda trees, flat topped acacias and loud matatus with art down their sides. Johannesburg has rows of small Soweto houses with tin roofs, glass towers in Sandton, white minibus taxis and flat yellow mine dumps. Karachi has painted trucks and minibuses with chains and bright panels, and rickshaws everywhere. Mumbai has black and yellow autos and taxis, red BEST double deckers and Art Deco blocks along the sea. Dhaka has green CNG rickshaws in their steel cages and packed brick lanes in the old town. Tehran has yellow taxis, blue Zamyad pickups and the snowy Alborz wall behind the city. Havana has old American cars in every colour, yellow coco taxis and pastel houses along the Malecón.
+Each city has its own look. Amman has white and beige stone houses stacked up the hills on both sides of the road, with balconies, black and white water tanks, solar heaters and dishes on the roofs, and steel bars left on top for the next floor. Dubai has a wall of glass towers along Sheikh Zayed Road that mirror the sunset sky, the Metro running beside the road on its raised track with gold stations and a moving train, and green lawns and palms along the road. Riyadh has low mud colored Najdi walls with pointed tops in the old town, glass and stone towers along King Fahd Road with the blue Metro line on its raised track beside it, walled beige villas with palms, and the mud brick lanes of Diriyah. Nairobi has red tin roofs, purple jacaranda trees, flat topped acacias and loud matatus with art down their sides. Johannesburg has rows of small Soweto houses with tin roofs, glass towers in Sandton, white minibus taxis and flat yellow mine dumps. Karachi has painted trucks and minibuses with chains and bright panels, and rickshaws everywhere. Mumbai has black and yellow autos and taxis, red BEST double deckers and Art Deco blocks along the sea. Dhaka has green CNG rickshaws in their steel cages and packed brick lanes in the old town. Tehran has yellow taxis, blue Zamyad pickups and the snowy Alborz wall behind the city. Havana has old American cars in every colour, yellow coco taxis and pastel houses along the Malecón. Paris has cream stone blocks under grey zinc roofs with dormers and chimneys, and black taxis. Madrid has white taxis with a red stripe and blue EMT buses. Milan has Fiats, red Ferraris and orange ATM buses. Los Angeles has palms, black SUVs and wide freeways. New York has yellow cabs, brick and stone towers and the Hudson along the West Side.
 
-In Nairobi, Johannesburg, Karachi, Mumbai and Dhaka you drive on the left, so the slow lane, the stops and the fuel stations are on the left too. Road signs in the new cities are in the local language over English: Urdu in Karachi, Hindi in Mumbai, Bengali in Dhaka, Persian in Tehran and Spanish in Havana.
+In Nairobi, Johannesburg, Karachi, Mumbai and Dhaka you drive on the left, so the slow lane, the stops and the fuel stations are on the left too. Road signs in the new cities are in the local language over English: Urdu in Karachi, Hindi in Mumbai, Bengali in Dhaka, Persian in Tehran, and Spanish in Havana and Madrid. Paris, Milan, Los Angeles and New York have English signs, with Paris and Milan places under their own names, such as Tour Eiffel and Castello Sforzesco.
 
 The cars have shiny paint that reflects the sky, rounded bodies, wheel arches and five spoke wheels.
 
@@ -59,6 +64,11 @@ The page lets you pick a city. Each game also has its own address:
 - Dhaka: https://njarrar.github.io/SZR-Autostrad/dhaka/
 - Tehran: https://njarrar.github.io/SZR-Autostrad/tehran/
 - Havana: https://njarrar.github.io/SZR-Autostrad/havana/
+- Paris: https://njarrar.github.io/SZR-Autostrad/paris/
+- Madrid: https://njarrar.github.io/SZR-Autostrad/madrid/
+- Milan: https://njarrar.github.io/SZR-Autostrad/milan/
+- Los Angeles: https://njarrar.github.io/SZR-Autostrad/losangeles/
+- New York: https://njarrar.github.io/SZR-Autostrad/newyork/
 
 They work on a computer or a phone, upright or sideways.
 
@@ -336,6 +346,11 @@ If damage reaches 100% the car breaks down and the trip ends. In free drive, the
 ### 2.37 (November 2026)
 
 - **Five new cities.** Karachi, Mumbai, Dhaka, Tehran and Havana, each with its own landmarks, cars, radio stations, street phrases, fines in local money, number plates and pixel postcards. Karachi, Mumbai and Dhaka drive on the left.
+- **Five more cities.** Paris, Madrid, Milan, Los Angeles and New York, with ten landmarks each, local cars, radio stations, phrases, fines in euros or dollars, number plates and pixel postcards. All five drive on the right.
+- **Paris roofs.** A zone can set `mansard: true` to give its buildings grey zinc roofs with dormers and chimneys, coloured by `look.mansard`.
+- **Local names on signs.** A landmark's `sign` in `city.js` puts its own name on the road signs, for cities whose language the game doesn't carry, such as Tour Eiffel in Paris.
+- **More music.** Musette, house, rumba, pop, boom bap and swing rhythms, Dorian and blues scales, and an accordion lead.
+- **Taxi badges.** A taxi's side stripe takes its colour from `extra.badge`, like Madrid's red stripe.
 - **New cars.** The auto rickshaw (`kind: 'rickshaw'`, with `extra.cage` for Dhaka's CNG bars) and the 1950s American car (`kind: 'classic'`). Buses can be double deckers (`extra.deck`) and buses and trucks can carry painted panels (`extra.art`).
 - **Local road signs.** `signs` in `city.js` takes any language code, so signs show that language over English, in one line for English and Spanish.
 - **New music.** Raga scales (Yaman, Bhairav, Kafi) and the Persian Shur, keherwa, bhangra, qawwali, 6/8, son and dembow rhythms, and sitar, santur, harmonium and trumpet leads.

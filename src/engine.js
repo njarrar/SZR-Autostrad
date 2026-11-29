@@ -3892,7 +3892,14 @@ LB.boscoVerticale = (g) => {
   const con = wStoneWin(0x8a8f96), leaf = [0x4f7a32, 0x6f9a3e, 0x3f6a2a, 0x8aa65a];
   for (const [x, h] of [[-50, 111], [-10, 76]]) {
     g.add(mesh(new THREE.BoxGeometry(26, h, 26), con, x, h / 2, -20));
-    for (let y = 6; y < h; y += 4) for (const [dx, dz] of [[-14, -8], [14, 6], [-6, 14], [8, -14], [-14, 8], [14, -6]]) if ((y + dx) % 3) g.add(mesh(new THREE.SphereGeometry(2.2, 6, 5), lam(leaf[(y + dz + 40) % 4]), x + dx, y, -20 + dz));
+    // a ring of tree crowns on every balcony floor, on all four faces, drawn as one instanced mesh
+    const spots = [];
+    for (let y = 5, f = 0; y < h; y += 3.5, f++) for (const a of [-9, -3, 3, 9]) for (const [dx, dz] of [[a, 14], [a, -14], [14, a], [-14, a]]) if ((f + a + dx) % 4) spots.push([x + dx, y, -20 + dz, leaf[(f + a + 40) % 4]]);
+    const crowns = new THREE.InstancedMesh(new THREE.SphereGeometry(2.6, 6, 5), lam(0xffffff, { emissive: 0x16240c }), spots.length);
+    const m4 = new THREE.Matrix4(), col = new THREE.Color();
+    spots.forEach(([px, py, pz, c], i) => { crowns.setMatrixAt(i, m4.makeTranslation(px, py, pz)); crowns.setColorAt(i, col.setHex(c)); });
+    if (crowns.computeBoundingSphere) crowns.computeBoundingSphere();
+    g.add(crowns);
   }
   const uni = new THREE.Group(); uni.position.set(70, 0, -40); g.add(uni);
   for (let k = 0; k < 3; k++) { const t = mesh(CYL(26 - k * 3, 26 - k * 3, 150 - k * 30, 24, 1, false, 0, Math.PI), wGlass(0x9ab8cf), k * 10, (150 - k * 30) / 2, 0); t.rotation.y = -0.6; uni.add(t); }
