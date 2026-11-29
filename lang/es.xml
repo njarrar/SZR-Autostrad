@@ -307,11 +307,21 @@
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
-    <string key="h1">Maneja por las calles de Amán, Dubái, Riad, Nairobi y Johannesburgo</string>
-    <string key="intro">Cinco juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y adelanta carros sin chocar ni dejar que te agarre una cámara.</string>
+    <string key="h1">Maneja por calles reales de ciudades de todo el mundo</string>
+    <string key="intro">Juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y adelanta carros sin chocar ni dejar que te agarre una cámara.</string>
     <string key="introWeb">Se juega en el navegador, en una computadora o un teléfono.</string>
-    <string key="introShort">Cinco juegos de manejo en 3D sobre calles reales. Elige una ciudad y dale.</string>
+    <string key="introShort">Juegos de manejo en 3D sobre calles reales. Elige una ciudad y dale.</string>
     <string key="play">Jugar</string>
+    <string key="find">Busca una ciudad</string>
+    <string key="all">Todas</string>
+    <string key="rg_mideast">Medio Oriente</string>
+    <string key="rg_africa">África</string>
+    <string key="rg_asia">Asia</string>
+    <string key="rg_europe">Europa</string>
+    <string key="rg_americas">América</string>
+    <string key="rg_more">Más ciudades</string>
+    <string key="none">Ninguna ciudad tiene ese nombre. Prueba otro.</string>
+    <string key="last">Juega otra vez</string>
     <string key="how1t">Manejar</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> acelerar, <kbd>↓</kbd> frenar, <kbd>←</kbd> <kbd>→</kbd> cambiar de carril, <kbd>Space</kbd> claxon, <kbd>N</kbd> nitro. En el teléfono usa los botones de la pantalla.]]></string>
     <string key="how2t">Puntos</string>

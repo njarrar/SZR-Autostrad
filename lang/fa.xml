@@ -307,11 +307,21 @@
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
-    <string key="h1">در جاده‌های امان، دبی، ریاض، نایروبی و ژوهانسبورگ رانندگی کن</string>
-    <string key="intro">پنج بازی رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و بدون تصادف و بدون گیر افتادن جلوی دوربین سرعت از ماشین‌ها سبقت بگیر.</string>
+    <string key="h1">در جاده‌های واقعی شهرهای سراسر دنیا رانندگی کن</string>
+    <string key="intro">بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و بدون تصادف و بدون گیر افتادن جلوی دوربین سرعت از ماشین‌ها سبقت بگیر.</string>
     <string key="introWeb">در مرورگر کامپیوتر یا گوشی بازی کن.</string>
-    <string key="introShort">پنج بازی رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن و برو.</string>
+    <string key="introShort">بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن و برو.</string>
     <string key="play">بازی</string>
+    <string key="find">یک شهر پیدا کن</string>
+    <string key="all">همه</string>
+    <string key="rg_mideast">خاورمیانه</string>
+    <string key="rg_africa">آفریقا</string>
+    <string key="rg_asia">آسیا</string>
+    <string key="rg_europe">اروپا</string>
+    <string key="rg_americas">آمریکا</string>
+    <string key="rg_more">شهرهای دیگر</string>
+    <string key="none">شهری با این نام نیست. نام دیگری امتحان کن.</string>
+    <string key="last">دوباره بازی کن</string>
     <string key="how1t">رانندگی</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> گاز، <kbd>↓</kbd> ترمز، <kbd>←</kbd> <kbd>→</kbd> عوض کردن خط، <kbd>Space</kbd> بوق، <kbd>N</kbd> نیترو. روی گوشی از دکمه‌های صفحه استفاده کن.]]></string>
     <string key="how2t">امتیاز</string>

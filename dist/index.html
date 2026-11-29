@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>SZR Autostrad</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f16'/%3E%3Cpath d='M18 52 L28 12 H36 L46 52 Z' fill='%23253041'/%3E%3Crect x='30.5' y='16' width='3' height='10' rx='1.5' fill='%23f5b83d'/%3E%3Crect x='30.5' y='34' width='3' height='12' rx='1.5' fill='%23f5b83d'/%3E%3C/svg%3E">
-<meta name="description" content="Five 3D driving games in the browser, set on real roads in Amman, Dubai, Riyadh, Nairobi and Johannesburg.">
+<meta name="description" content="3D driving games in the browser, set on real roads in cities around the world.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Lalezar&display=swap">
 <style>
-/* Layout: one column, a title, then a card per city, side by side, that stack on phones. */
+/* Layout: one column, a title, a sticky bar to find a city (search box and region chips), then the cities under region headings. */
 :root {
   --bg: #efe7d8; --ink: #22190f; --muted: #6c5f4f; --card: #fbf7ef; --line: #ddd0b8;
   --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
@@ -35,19 +35,45 @@ header { display: flex; flex-direction: column; gap: 8px; }
 .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
 h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 9vw, 92px); line-height: 1; margin: 0; text-wrap: balance; }
 header p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
-.cities { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.picker { position: sticky; top: 0; z-index: 10; background: var(--bg); margin: -12px 0 -18px; padding: max(12px, env(safe-area-inset-top, 0px)) 0 12px; display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 10px; align-items: center; }
+.find { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 0 16px; min-height: 48px; cursor: text; }
+.find:focus-within { border-color: var(--ink); }
+.find svg { flex: none; color: var(--muted); }
+.find input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 500 17px var(--body); padding: 10px 0; outline: none; -webkit-appearance: none; appearance: none; }
+.find input::placeholder { color: var(--muted); opacity: 1; }
+.find kbd { flex: none; }
+.again { flex: none; display: inline-flex; align-items: center; gap: 6px; max-width: 45%; background: var(--ink); color: var(--bg); text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 48px; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.again b { overflow: hidden; text-overflow: ellipsis; }
+[dir="rtl"] .again svg { transform: scaleX(-1); }
+.again:focus-visible, .chip:focus-visible { outline: 3px solid var(--muted); outline-offset: 2px; }
+.again[hidden] { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { flex: none; font: 600 15px var(--body); color: var(--ink); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 6px 14px; min-height: 40px; cursor: pointer; white-space: nowrap; }
+.chip b { font-weight: 600; color: var(--muted); margin-inline-start: 2px; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.chip[aria-pressed="true"] b { color: inherit; opacity: .7; }
+.list { display: flex; flex-direction: column; gap: 30px; }
+.region { display: flex; flex-direction: column; gap: 12px; }
+.region[hidden], .city[hidden], .none[hidden] { display: none; }
+.rgh { margin: 0; font: 700 14px var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+[dir="rtl"] .rgh { letter-spacing: 0; }
+.none { margin: 0; color: var(--muted); font-size: 17px; }
+.cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
 .city { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; color: inherit; text-decoration: none; transition: transform .15s; }
 .city:hover { transform: translateY(-3px); }
 .city:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
 .city img { display: block; width: 100%; aspect-ratio: 1280 / 760; object-fit: cover; }
-.city .txt { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.city h2 { font-family: var(--display); font-weight: 400; font-size: 44px; line-height: 1; margin: 0; color: var(--c); }
+.city .txt { flex: 1; padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.city h3 { font-family: var(--display); font-weight: 400; font-size: 38px; line-height: 1; margin: 0; color: var(--c); }
 .city .en { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--muted); }
-[dir="rtl"] h1, [dir="rtl"] .city h2 { line-height: 1.22; }
+[dir="rtl"] h1, [dir="rtl"] .city h3 { line-height: 1.22; }
 [dir="rtl"] .eyebrow, [dir="rtl"] .city .en { letter-spacing: 0; }
-.city p { margin: 0; color: var(--muted); }
+/* Bengali and Hindi letters reach above and below the line */
+:lang(bn) h1, :lang(hi) h1 { line-height: 1.25; }
+.city p { margin: 0 0 6px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .city .ver { font-size: 12px; color: var(--muted); direction: ltr; unicode-bidi: isolate; }
-.play { margin-top: 10px; align-self: flex-start; background: var(--c); color: var(--card); font-family: var(--display); font-size: 24px; padding: 8px 22px 4px; border-radius: 12px; }
+.play { margin-top: auto; align-self: flex-start; background: var(--c); color: var(--card); font-family: var(--display); font-size: 24px; padding: 8px 22px 4px; border-radius: 12px; }
 /* each city's color comes from its city.js */
 .c-amman { --c: #0b6e3a; } .c-dubai { --c: #8f6214; } .c-riyadh { --c: #0a6b45; } .c-nairobi { --c: #b5122b; } .c-johannesburg { --c: #6a3fa0; }
 @media (prefers-color-scheme: dark) { .c-amman { --c: #4fc27f; } .c-dubai { --c: #e2b04f; } .c-riyadh { --c: #5fcf93; } .c-nairobi { --c: #ff7a85; } .c-johannesburg { --c: #b893f0; } }
@@ -58,21 +84,36 @@ kbd { font: 600 12px var(--body); background: var(--card); border: 1px solid var
 footer { font-size: 13px; color: var(--muted); }
 footer a { color: inherit; }
 .introShort, .app .web, .app footer a { display: none; }
-/* phones: a short intro and the cities as slim rows, so every Play button fits on the first screen */
-@media (max-width: 560px) {
+/* phones, and short screens such as a phone held sideways: a short intro and the cities as small tiles,
+   so many fit on one screen; the whole tile is the link */
+@media (max-width: 560px), (max-height: 520px) {
   .wrap { padding-top: max(24px, calc(env(safe-area-inset-top, 0px) + 12px)); gap: 22px; }
   h1 { font-size: 30px; }
   .intro { display: none; }
   .introShort { display: block; font-size: 15px; }
-  .cities { grid-template-columns: 1fr; gap: 8px; }
-  .city { flex-direction: row; }
-  .city img { width: 104px; aspect-ratio: auto; flex: none; }
-  .city .txt { padding: 8px 12px; gap: 0; }
-  .city .en { font-size: 11px; }
-  .city h2 { font-size: 28px; }
-  .city p, .city .ver { display: none; }
-  .play { margin-top: 6px; font-size: 18px; padding: 6px 16px 3px; }
+  .list { gap: 22px; }
+  .region { gap: 8px; }
+  .cities { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .city { border-radius: 14px; }
+  .city img { aspect-ratio: 16 / 10; }
+  .city .txt { padding: 8px 10px 10px; gap: 0; }
+  .city .en { font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .city h3 { font-size: 24px; }
+  .city p, .city .ver, .city .play { display: none; }
+  /* the chips scroll sideways in one line instead of taking two */
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -20px; padding-inline: 20px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .find { min-height: 44px; }
+  .again { min-height: 44px; padding: 0 14px; }
+  .again span { display: none; }
 }
+/* sideways phone: search and chips share one line to leave room for the cities */
+@media (max-height: 520px) and (min-width: 600px) {
+  .picker { flex-direction: row; align-items: center; }
+  .bar { flex: 0 0 42%; }
+  .chips { flex: 1; min-width: 0; margin-inline: 0; padding-inline: 0; }
+}
+@media (hover: none) { .find kbd { display: none; } }
 @media (prefers-reduced-motion: reduce) { .city { transition: none; } .city:hover { transform: none; } }
 </style>
 </head>
@@ -80,62 +121,80 @@ footer a { color: inherit; }
 <div class="wrap">
   <header>
     <div class="top"><span class="eyebrow">SZR AUTOSTRAD</span><button class="langbtn" type="button" data-lang-switch></button></div>
-    <h1 data-t="h1">سوق بشوارع عمّان ودبي والرياض ونيروبي وجوهانسبرغ</h1>
-    <p class="intro"><span data-t="intro">خمس ألعاب سواقة ثلاثية الأبعاد على طرق حقيقية. اختار مدينة، اختار مشوار بين معالمها، وتجاوز السيارات بدون ما تضرب أو يصوّرك الرادار.</span> <span class="web" data-t="introWeb">بتشتغل عالمتصفح، عالكمبيوتر والموبايل.</span></p>
-    <p class="introShort" data-t="introShort">خمس ألعاب سواقة على طرق حقيقية. اختار مدينة ويلا.</p>
+    <h1 data-t="h1">سوق بشوارع مدن من كل العالم</h1>
+    <p class="intro"><span data-t="intro">ألعاب سواقة ثلاثية الأبعاد على طرق حقيقية. اختار مدينة، اختار مشوار بين معالمها، وتجاوز السيارات بدون ما تضرب أو يصوّرك الرادار.</span> <span class="web" data-t="introWeb">بتشتغل عالمتصفح، عالكمبيوتر والموبايل.</span></p>
+    <p class="introShort" data-t="introShort">ألعاب سواقة على طرق حقيقية. اختار مدينة ويلا.</p>
   </header>
-  <section class="cities">
-    <a class="city c-amman" href="amman/" data-game>
-      <img src="img/amman.png" alt="سيارة تكسي صفرا على شارع بعمّان بين بنايات حجر" data-t-alt="amman.alt">
-      <div class="txt">
-        <span class="en" data-t="amman.tag">لفّة عمّان · 22 كم</span>
-        <h2 data-t="amman.name">لفّة عمّان</h2>
-        <p data-t="amman.text">العبدلي، جبل القلعة، سارية رغدان، المدرج الروماني، جسر عبدون ومكة مول. طلعات ونزلات ومطبات.</p>
-        <span class="play" data-t="play">العب</span>
-        <span class="ver">v2.37 · 2026-11-29 19:08 UTC</span>
+  <div class="picker" role="search">
+    <div class="bar">
+      <label class="find"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="find" data-t-ph="find" placeholder="دوّر على مدينة" aria-label="دوّر على مدينة" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><kbd>/</kbd></label>
+      <a class="again" href="./" data-again hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-t="last">العب مرة ثانية</span> <b></b></a>
+    </div>
+    <div class="chips" role="group"><button type="button" class="chip" data-chip="all" aria-pressed="true"><span data-t="all">الكل</span> <b>5</b></button><button type="button" class="chip" data-chip="mideast" aria-pressed="false"><span data-t="rg_mideast">الشرق الأوسط</span> <b>3</b></button><button type="button" class="chip" data-chip="africa" aria-pressed="false"><span data-t="rg_africa">أفريقيا</span> <b>2</b></button></div>
+  </div>
+  <div class="list">
+    <section class="region" data-region="mideast" aria-labelledby="rg-mideast">
+      <h2 class="rgh" id="rg-mideast" data-t="rg_mideast">الشرق الأوسط</h2>
+      <div class="cities">
+      <a class="city c-amman" href="amman/" data-game data-id="amman" data-find="amman لفّة عمّان لفّة عمّان · 22 كم لفّة عمّان আম্মান চক্কর 22 কিমির চক্কর আম্মান চক্কর Amman Loop 22 KM LOOP Amman Loop Vuelta de Amán VUELTA DE 22 KM Vuelta de Amán دور امان دور ۲۲ کیلومتری دور امان अम्मान चक्कर 22 किमी का चक्कर अम्मान चक्कर عمان چکر 22 کلو میٹر کا چکر عمان چکر">
+        <img src="img/amman.png" alt="سيارة تكسي صفرا على شارع بعمّان بين بنايات حجر" data-t-alt="amman.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="amman.tag">لفّة عمّان · 22 كم</span>
+          <h3 data-t="amman.name">لفّة عمّان</h3>
+          <p data-t="amman.text">العبدلي، جبل القلعة، سارية رغدان، المدرج الروماني، جسر عبدون ومكة مول. طلعات ونزلات ومطبات.</p>
+          <span class="play" data-t="play">العب</span>
+          <span class="ver">v2.37 · 2026-11-29 19:24 UTC</span>
+        </div>
+      </a>
+      <a class="city c-dubai" href="dubai/" data-game data-id="dubai" data-find="dubai لفّة دبي لفّة دبي · 47 كم لفّة دبي দুবাই চক্কর 47 কিমির চক্কর দুবাই চক্কর Dubai Loop 47 KM LOOP Dubai Loop Vuelta de Dubái VUELTA DE 47 KM Vuelta de Dubái دور دبی دور ۴۷ کیلومتری دور دبی दुबई चक्कर 47 किमी का चक्कर दुबई चक्कर دبئی چکر 47 کلو میٹر کا چکر دبئی چکر">
+        <img src="img/dubai.png" alt="سيارة على شارع الشيخ زايد بين أبراج دبي وقت المغرب" data-t-alt="dubai.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="dubai.tag">لفّة دبي · 47 كم</span>
+          <h3 data-t="dubai.name">لفّة دبي</h3>
+          <p data-t="dubai.text">برواز دبي، متحف المستقبل، برج خليفة، المارينا وعين دبي، والرجعة على جميرا جنب برج العرب. رادارات وبوابات سالك.</p>
+          <span class="play" data-t="play">العب</span>
+          <span class="ver">v2.37 · 2026-11-29 19:24 UTC</span>
+        </div>
+      </a>
+      <a class="city c-riyadh" href="riyadh/" data-game data-id="riyadh" data-find="riyadh لفّة الرياض لفّة الرياض · 43 كم لفّة الرياض রিয়াদ চক্কর 43 কিমির চক্কর রিয়াদ চক্কর Riyadh Loop 43 KM LOOP Riyadh Loop Vuelta de Riad VUELTA DE 43 KM Vuelta de Riad دور ریاض دور ۴۳ کیلومتری دور ریاض रियाद चक्कर 43 किमी का चक्कर रियाद चक्कर ریاض چکر 43 کلو میٹر کا چکر ریاض چکر">
+        <img src="img/riyadh.png" alt="لاندكروزر أبيض على طريق الملك فهد بين أبراج الرياض" data-t-alt="riyadh.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="riyadh.tag">لفّة الرياض · 43 كم</span>
+          <h3 data-t="riyadh.name">لفّة الرياض</h3>
+          <p data-t="riyadh.text">قصر المصمك، برج التلفزيون، الفيصلية، برج المملكة والمركز المالي، وبعدها البوليفارد والدرعية. كاميرات ساهر على كل الطريق.</p>
+          <span class="play" data-t="play">العب</span>
+          <span class="ver">v2.37 · 2026-11-29 19:24 UTC</span>
+        </div>
+      </a>
       </div>
-    </a>
-    <a class="city c-dubai" href="dubai/" data-game>
-      <img src="img/dubai.png" alt="سيارة على شارع الشيخ زايد بين أبراج دبي وقت المغرب" data-t-alt="dubai.alt">
-      <div class="txt">
-        <span class="en" data-t="dubai.tag">لفّة دبي · 47 كم</span>
-        <h2 data-t="dubai.name">لفّة دبي</h2>
-        <p data-t="dubai.text">برواز دبي، متحف المستقبل، برج خليفة، المارينا وعين دبي، والرجعة على جميرا جنب برج العرب. رادارات وبوابات سالك.</p>
-        <span class="play" data-t="play">العب</span>
-        <span class="ver">v2.37 · 2026-11-29 19:08 UTC</span>
+    </section>
+    <section class="region" data-region="africa" aria-labelledby="rg-africa">
+      <h2 class="rgh" id="rg-africa" data-t="rg_africa">أفريقيا</h2>
+      <div class="cities">
+      <a class="city c-nairobi" href="nairobi/" data-game data-id="nairobi" data-find="nairobi لفّة نيروبي لفّة نيروبي · 32 كم لفّة نيروبي নাইরোবি চক্কর 32 কিমির চক্কর নাইরোবি চক্কর Nairobi Loop 32 KM LOOP Nairobi Loop Vuelta de Nairobi VUELTA DE 32 KM Vuelta de Nairobi دور نایروبی دور ۳۲ کیلومتری دور نایروبی नैरोबी चक्कर 32 किमी का चक्कर नैरोबी चक्कर نیروبی چکر 32 کلو میٹر کا چکر نیروبی چکر">
+        <img src="img/nairobi.png" alt="ماتاتو ملوّن على طريق أوهورو، وبرج مركز كينياتا وراه" data-t-alt="nairobi.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="nairobi.tag">لفّة نيروبي · 32 كم</span>
+          <h3 data-t="nairobi.name">لفّة نيروبي</h3>
+          <p data-t="nairobi.text">مركز كينياتا، حديقة أوهورو، استاد نيايو، الزرافات بالمحمية، بوماس، أبر هيل وويستلاندز. السواقة عاليسار، انتبه للماتاتو والمطبات.</p>
+          <span class="play" data-t="play">العب</span>
+          <span class="ver">v2.37 · 2026-11-29 19:24 UTC</span>
+        </div>
+      </a>
+      <a class="city c-johannesburg" href="johannesburg/" data-game data-id="johannesburg" data-find="johannesburg لفّة جوهانسبرغ لفّة جوهانسبرغ · 46 كم لفّة جوهانسبرغ জোবার্গ চক্কর 46 কিমির চক্কর জোবার্গ চক্কর Joburg Loop 46 KM LOOP Joburg Loop Vuelta de Joburg VUELTA DE 46 KM Vuelta de Joburg دور جوبرگ دور ۴۶ کیلومتری دور جوبرگ जोबर्ग चक्कर 46 किमी का चक्कर जोबर्ग चक्कर جوبرگ چکر 46 کلو میٹر کا چکر جوبرگ چکر">
+        <img src="img/johannesburg.png" alt="تكسي ميني باص أبيض تحت شجر الجاكرندا البنفسجي، وجوهانسبرغ وراه" data-t-alt="johannesburg.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="johannesburg.tag">لفّة جوهانسبرغ · 46 كم</span>
+          <h3 data-t="johannesburg.name">لفّة جوهانسبرغ</h3>
+          <p data-t="johannesburg.text">مركز كارلتون، جسر مانديلا، بونتي، طالع على M1 لساندتون، ونازل لسويتو وأبراج أورلاندو وملعب سوكر سيتي ومدينة غولد ريف. السواقة عاليسار، وانتبه للتكسيات.</p>
+          <span class="play" data-t="play">العب</span>
+          <span class="ver">v2.37 · 2026-11-29 19:24 UTC</span>
+        </div>
+      </a>
       </div>
-    </a>
-    <a class="city c-riyadh" href="riyadh/" data-game>
-      <img src="img/riyadh.png" alt="لاندكروزر أبيض على طريق الملك فهد بين أبراج الرياض" data-t-alt="riyadh.alt">
-      <div class="txt">
-        <span class="en" data-t="riyadh.tag">لفّة الرياض · 43 كم</span>
-        <h2 data-t="riyadh.name">لفّة الرياض</h2>
-        <p data-t="riyadh.text">قصر المصمك، برج التلفزيون، الفيصلية، برج المملكة والمركز المالي، وبعدها البوليفارد والدرعية. كاميرات ساهر على كل الطريق.</p>
-        <span class="play" data-t="play">العب</span>
-        <span class="ver">v2.37 · 2026-11-29 19:08 UTC</span>
-      </div>
-    </a>
-    <a class="city c-nairobi" href="nairobi/" data-game>
-      <img src="img/nairobi.png" alt="ماتاتو ملوّن على طريق أوهورو، وبرج مركز كينياتا وراه" data-t-alt="nairobi.alt">
-      <div class="txt">
-        <span class="en" data-t="nairobi.tag">لفّة نيروبي · 32 كم</span>
-        <h2 data-t="nairobi.name">لفّة نيروبي</h2>
-        <p data-t="nairobi.text">مركز كينياتا، حديقة أوهورو، استاد نيايو، الزرافات بالمحمية، بوماس، أبر هيل وويستلاندز. السواقة عاليسار، انتبه للماتاتو والمطبات.</p>
-        <span class="play" data-t="play">العب</span>
-        <span class="ver">v2.37 · 2026-11-29 19:08 UTC</span>
-      </div>
-    </a>
-    <a class="city c-johannesburg" href="johannesburg/" data-game>
-      <img src="img/johannesburg.png" alt="تكسي ميني باص أبيض تحت شجر الجاكرندا البنفسجي، وجوهانسبرغ وراه" data-t-alt="johannesburg.alt">
-      <div class="txt">
-        <span class="en" data-t="johannesburg.tag">لفّة جوهانسبرغ · 46 كم</span>
-        <h2 data-t="johannesburg.name">لفّة جوهانسبرغ</h2>
-        <p data-t="johannesburg.text">مركز كارلتون، جسر مانديلا، بونتي، طالع على M1 لساندتون، ونازل لسويتو وأبراج أورلاندو وملعب سوكر سيتي ومدينة غولد ريف. السواقة عاليسار، وانتبه للتكسيات.</p>
-        <span class="play" data-t="play">العب</span>
-        <span class="ver">v2.37 · 2026-11-29 19:08 UTC</span>
-      </div>
-    </a>
-  </section>
+    </section>
+    <p class="none" data-t="none" role="status" hidden>ما في مدينة بهالاسم. جرّب اسم ثاني.</p>
+  </div>
   <section class="how">
     <div><h3 data-t="how1t">السواقة</h3><p data-t="how1"><kbd>↑</kbd> بنزين، <kbd>↓</kbd> بريك، <kbd>←</kbd> <kbd>→</kbd> تغيير المسرب، <kbd>Space</kbd> زامور، <kbd>N</kbd> نيترو. عالموبايل في أزرار عالشاشة.</p></div>
     <div><h3 data-t="how2t">النقاط</h3><p data-t="how2">كل كيلو بنقاط، وكل تجاوز قريب وسريع بنقاط زيادة، وكذا تجاوز ورا بعض بتضاعف.</p></div>
@@ -145,7 +204,7 @@ footer a { color: inherit; }
   <footer><span data-t="footer">المسارات مرسومة بشكل تقريبي على أماكن حقيقية.</span> <a href="https://github.com/njarrar/SZR-Autostrad" data-t="code">الكود على GitHub</a></footer>
 </div>
 <script>
-window.LANGS = {"ar":{"name":"العربية","dir":"rtl","s":{"title":"SZR Autostrad","h1":"سوق بشوارع عمّان ودبي والرياض ونيروبي وجوهانسبرغ","intro":"خمس ألعاب سواقة ثلاثية الأبعاد على طرق حقيقية. اختار مدينة، اختار مشوار بين معالمها، وتجاوز السيارات بدون ما تضرب أو يصوّرك الرادار.","introWeb":"بتشتغل عالمتصفح، عالكمبيوتر والموبايل.","introShort":"خمس ألعاب سواقة على طرق حقيقية. اختار مدينة ويلا.","play":"العب","how1t":"السواقة","how1":"\u003ckbd>↑\u003c/kbd> بنزين، \u003ckbd>↓\u003c/kbd> بريك، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> تغيير المسرب، \u003ckbd>Space\u003c/kbd> زامور، \u003ckbd>N\u003c/kbd> نيترو. عالموبايل في أزرار عالشاشة.","how2t":"النقاط","how2":"كل كيلو بنقاط، وكل تجاوز قريب وسريع بنقاط زيادة، وكذا تجاوز ورا بعض بتضاعف.","how3t":"المخالفات","how3":"الرادار، الحوادث، الحك بالحاجز والمطبات عليها مخالفات وبتخرّب السيارة.","how4t":"أول مرة؟","how4":"اللعبة بتبدأ بجولة تعليمية قصيرة بتعلّمك كل الأزرار وإنت سايق.","footer":"المسارات مرسومة بشكل تقريبي على أماكن حقيقية.","code":"الكود على GitHub","amman.tag":"لفّة عمّان · 22 كم","amman.name":"لفّة عمّان","amman.text":"العبدلي، جبل القلعة، سارية رغدان، المدرج الروماني، جسر عبدون ومكة مول. طلعات ونزلات ومطبات.","amman.alt":"سيارة تكسي صفرا على شارع بعمّان بين بنايات حجر","dubai.tag":"لفّة دبي · 47 كم","dubai.name":"لفّة دبي","dubai.text":"برواز دبي، متحف المستقبل، برج خليفة، المارينا وعين دبي، والرجعة على جميرا جنب برج العرب. رادارات وبوابات سالك.","dubai.alt":"سيارة على شارع الشيخ زايد بين أبراج دبي وقت المغرب","riyadh.tag":"لفّة الرياض · 43 كم","riyadh.name":"لفّة الرياض","riyadh.text":"قصر المصمك، برج التلفزيون، الفيصلية، برج المملكة والمركز المالي، وبعدها البوليفارد والدرعية. كاميرات ساهر على كل الطريق.","riyadh.alt":"لاندكروزر أبيض على طريق الملك فهد بين أبراج الرياض","nairobi.tag":"لفّة نيروبي · 32 كم","nairobi.name":"لفّة نيروبي","nairobi.text":"مركز كينياتا، حديقة أوهورو، استاد نيايو، الزرافات بالمحمية، بوماس، أبر هيل وويستلاندز. السواقة عاليسار، انتبه للماتاتو والمطبات.","nairobi.alt":"ماتاتو ملوّن على طريق أوهورو، وبرج مركز كينياتا وراه","johannesburg.tag":"لفّة جوهانسبرغ · 46 كم","johannesburg.name":"لفّة جوهانسبرغ","johannesburg.text":"مركز كارلتون، جسر مانديلا، بونتي، طالع على M1 لساندتون، ونازل لسويتو وأبراج أورلاندو وملعب سوكر سيتي ومدينة غولد ريف. السواقة عاليسار، وانتبه للتكسيات.","johannesburg.alt":"تكسي ميني باص أبيض تحت شجر الجاكرندا البنفسجي، وجوهانسبرغ وراه"}},"bn":{"name":"বাংলা","dir":"ltr","s":{"title":"SZR Autostrad","h1":"আম্মান, দুবাই, রিয়াদ, নাইরোবি আর জোহানেসবার্গের রাস্তায় গাড়ি চালান","intro":"আসল রাস্তায় পাঁচটা 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর ধাক্কা না খেয়ে আর স্পিড ক্যামেরায় ধরা না পড়ে গাড়ি পেরিয়ে যান।","introWeb":"কম্পিউটার বা ফোনের ব্রাউজারে খেলুন।","introShort":"আসল রাস্তায় পাঁচটা 3D ড্রাইভিং খেলা। শহর বাছুন আর বেরিয়ে পড়ুন।","play":"খেলুন","how1t":"চালানো","how1":"\u003ckbd>↑\u003c/kbd> গতি, \u003ckbd>↓\u003c/kbd> ব্রেক, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> লেন বদল, \u003ckbd>Space\u003c/kbd> হর্ন, \u003ckbd>N\u003c/kbd> নাইট্রো। ফোনে স্ক্রিনের বোতাম ব্যবহার করুন।","how2t":"পয়েন্ট","how2":"প্রতি কিলোমিটারে পয়েন্ট মেলে। কাছ দিয়ে জোরে ওভারটেকে বেশি, আর পরপর করলে কয়েক গুণ।","how3t":"জরিমানা","how3":"স্পিড ক্যামেরা, ধাক্কা, রেলিংয়ে ঘষা আর স্পিড ব্রেকারে জরিমানা হয় আর গাড়ির ক্ষতি হয়।","how4t":"প্রথমবার?","how4":"খেলা একটা ছোট সফর দিয়ে শুরু হয়, যা চালাতে চালাতে প্রতিটা কন্ট্রোল শেখায়।","footer":"রাস্তাগুলো মোটামুটি আসল জায়গা মেনে চলে।","code":"GitHub-এ কোড","amman.tag":"22 কিমির চক্কর","amman.name":"আম্মান চক্কর","amman.text":"আবদালি, দুর্গ, রাগাদান পতাকাদণ্ড, রোমান থিয়েটার, আবদুন সেতু আর মক্কা মল। চড়াই, উৎরাই আর স্পিড ব্রেকার।","amman.alt":"আম্মানের রাস্তায় পাথরের বাড়ির মাঝে একটা হলুদ ট্যাক্সি","dubai.tag":"47 কিমির চক্কর","dubai.name":"দুবাই চক্কর","dubai.text":"দুবাই ফ্রেম, মিউজিয়াম অব দ্য ফিউচার, বুর্জ খলিফা, মেরিনা আর আইন দুবাই, তারপর জুমেইরা হয়ে বুর্জ আল আরবের পাশ দিয়ে ফেরা। স্পিড ক্যামেরা আর সালিক গেট।","dubai.alt":"সন্ধ্যায় দুবাইয়ের টাওয়ারের মাঝে শেখ জায়েদ রোডে একটা গাড়ি","riyadh.tag":"43 কিমির চক্কর","riyadh.name":"রিয়াদ চক্কর","riyadh.text":"মাসমাক দুর্গ, টিভি টাওয়ার, আল ফয়সালিয়া, কিংডম সেন্টার আর আর্থিক এলাকা, তারপর বুলেভার্ড সিটি আর পুরোনো দিরিয়া। প্রতিটা অংশে সাহের ক্যামেরা।","riyadh.alt":"রিয়াদের টাওয়ারের মাঝে কিং ফাহাদ রোডে একটা সাদা ল্যান্ড ক্রুজার","nairobi.tag":"32 কিমির চক্কর","nairobi.name":"নাইরোবি চক্কর","nairobi.text":"KICC, উহুরু পার্ক, নিয়ায়ো স্টেডিয়াম, ন্যাশনাল পার্কে জিরাফ, বোমাস, আপার হিল আর ওয়েস্টল্যান্ডস। বাঁ দিকে চলুন, মাতাতু এড়ান, ব্রেকারে নজর রাখুন।","nairobi.alt":"উহুরু হাইওয়েতে উজ্জ্বল ছবিতে ঢাকা একটা মাতাতু, পেছনে KICC টাওয়ার","johannesburg.tag":"46 কিমির চক্কর","johannesburg.name":"জোবার্গ চক্কর","johannesburg.text":"কার্লটন সেন্টার, ম্যান্ডেলা সেতু, পন্টে, M1 ধরে স্যান্ডটন, তারপর নেমে সোয়েটো, অরল্যান্ডো টাওয়ার্স, সকার সিটি আর গোল্ড রিফ সিটি। বাঁ দিকে চলুন, ট্যাক্সিকে জায়গা দিন।","johannesburg.alt":"বেগুনি জাকারান্ডার নিচে একটা সাদা মিনিবাস ট্যাক্সি, পেছনে জোহানেসবার্গের দালান"}},"en":{"name":"English","dir":"ltr","s":{"title":"SZR Autostrad","h1":"Drive the roads of Amman, Dubai, Riyadh, Nairobi and Johannesburg","intro":"Five 3D driving games on real roads. Pick a city, pick a trip between its landmarks, and pass cars without crashing or getting caught by a speed camera.","introWeb":"Plays in the browser on a computer or a phone.","introShort":"Five 3D driving games on real roads. Pick a city and go.","play":"Play","how1t":"Driving","how1":"\u003ckbd>↑\u003c/kbd> gas, \u003ckbd>↓\u003c/kbd> brake, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> change lane, \u003ckbd>Space\u003c/kbd> horn, \u003ckbd>N\u003c/kbd> nitro. On a phone, use the buttons on screen.","how2t":"Points","how2":"Every kilometer earns points. Close, fast passes earn more, and passes in a row multiply them.","how3t":"Fines","how3":"Speed cameras, crashes, scraping the barrier and speed bumps cost fines and damage the car.","how4t":"First time?","how4":"The game starts with a short guided tour that teaches every control while you drive.","footer":"The roads roughly follow real places.","code":"Code on GitHub","amman.tag":"22 KM LOOP","amman.name":"Amman Loop","amman.text":"Abdali, the Citadel, the Raghadan flagpole, the Roman Theatre, Abdoun Bridge and Mecca Mall. Hills, dips and speed bumps.","amman.alt":"A yellow taxi on an Amman road between stone buildings","dubai.tag":"47 KM LOOP","dubai.name":"Dubai Loop","dubai.text":"The Dubai Frame, the Museum of the Future, Burj Khalifa, the Marina and Ain Dubai, then back along Jumeirah past Burj Al Arab. Speed cameras and Salik gates.","dubai.alt":"A car on Sheikh Zayed Road between Dubai towers at sunset","riyadh.tag":"43 KM LOOP","riyadh.name":"Riyadh Loop","riyadh.text":"Masmak Fort, the TV Tower, Al Faisaliah, Kingdom Centre and the financial district, then out to Boulevard City and old Diriyah. Saher cameras on every stretch.","riyadh.alt":"A white Land Cruiser on King Fahd Road between Riyadh towers","nairobi.tag":"32 KM LOOP","nairobi.name":"Nairobi Loop","nairobi.text":"KICC, Uhuru Park, Nyayo Stadium, giraffes in the National Park, Bomas, Upper Hill and Westlands. Keep left, dodge the matatus, mind the bumps.","nairobi.alt":"A matatu covered in bright art on Uhuru Highway, the KICC tower behind it","johannesburg.tag":"46 KM LOOP","johannesburg.name":"Joburg Loop","johannesburg.text":"Carlton Centre, the Mandela Bridge, Ponte, up the M1 to Sandton, then down to Soweto, the Orlando Towers, Soccer City and Gold Reef City. Keep left, give the taxis space.","johannesburg.alt":"A white minibus taxi under purple jacarandas, the Johannesburg skyline behind it"}},"es":{"name":"Español","dir":"ltr","s":{"title":"SZR Autostrad","h1":"Maneja por las calles de Amán, Dubái, Riad, Nairobi y Johannesburgo","intro":"Cinco juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y adelanta carros sin chocar ni dejar que te agarre una cámara.","introWeb":"Se juega en el navegador, en una computadora o un teléfono.","introShort":"Cinco juegos de manejo en 3D sobre calles reales. Elige una ciudad y dale.","play":"Jugar","how1t":"Manejar","how1":"\u003ckbd>↑\u003c/kbd> acelerar, \u003ckbd>↓\u003c/kbd> frenar, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> cambiar de carril, \u003ckbd>Space\u003c/kbd> claxon, \u003ckbd>N\u003c/kbd> nitro. En el teléfono usa los botones de la pantalla.","how2t":"Puntos","how2":"Cada kilómetro da puntos. Los pases cerrados y rápidos dan más, y varios seguidos los multiplican.","how3t":"Multas","how3":"Las cámaras, los choques, rozar la baranda y los reductores te cuestan multas y dañan el carro.","how4t":"¿Primera vez?","how4":"El juego empieza con un recorrido guiado corto que te enseña cada control mientras manejas.","footer":"Las calles siguen más o menos lugares reales.","code":"Código en GitHub","amman.tag":"VUELTA DE 22 KM","amman.name":"Vuelta de Amán","amman.text":"Abdali, la Ciudadela, el mástil de Raghadan, el Teatro Romano, el puente de Abdoun y Mecca Mall. Lomas, bajadas y reductores.","amman.alt":"Un taxi amarillo en una calle de Amán entre edificios de piedra","dubai.tag":"VUELTA DE 47 KM","dubai.name":"Vuelta de Dubái","dubai.text":"El Marco de Dubái, el Museo del Futuro, Burj Khalifa, la Marina y Ain Dubai, y de vuelta por Jumeirah junto a Burj Al Arab. Cámaras y peajes Salik.","dubai.alt":"Un carro en la avenida Sheikh Zayed entre torres de Dubái al atardecer","riyadh.tag":"VUELTA DE 43 KM","riyadh.name":"Vuelta de Riad","riyadh.text":"El fuerte Masmak, la Torre de TV, Al Faisaliah, Kingdom Centre y el distrito financiero, y luego hasta Boulevard City y la vieja Diriyah. Cámaras Saher en cada tramo.","riyadh.alt":"Un Land Cruiser blanco en la avenida Rey Fahd entre torres de Riad","nairobi.tag":"VUELTA DE 32 KM","nairobi.name":"Vuelta de Nairobi","nairobi.text":"KICC, el parque Uhuru, el estadio Nyayo, jirafas en el Parque Nacional, Bomas, Upper Hill y Westlands. Por la izquierda, esquiva los matatus y ojo con los reductores.","nairobi.alt":"Un matatu lleno de dibujos brillantes en la autopista Uhuru, con la torre KICC detrás","johannesburg.tag":"VUELTA DE 46 KM","johannesburg.name":"Vuelta de Joburg","johannesburg.text":"Carlton Centre, el puente Mandela, Ponte, por la M1 hasta Sandton, luego bajando a Soweto, las torres Orlando, Soccer City y Gold Reef City. Por la izquierda, dale espacio a los taxis.","johannesburg.alt":"Un microbús taxi blanco bajo jacarandás moradas, con los edificios de Johannesburgo detrás"}},"fa":{"name":"فارسی","dir":"rtl","s":{"title":"SZR Autostrad","h1":"در جاده‌های امان، دبی، ریاض، نایروبی و ژوهانسبورگ رانندگی کن","intro":"پنج بازی رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و بدون تصادف و بدون گیر افتادن جلوی دوربین سرعت از ماشین‌ها سبقت بگیر.","introWeb":"در مرورگر کامپیوتر یا گوشی بازی کن.","introShort":"پنج بازی رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن و برو.","play":"بازی","how1t":"رانندگی","how1":"\u003ckbd>↑\u003c/kbd> گاز، \u003ckbd>↓\u003c/kbd> ترمز، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> عوض کردن خط، \u003ckbd>Space\u003c/kbd> بوق، \u003ckbd>N\u003c/kbd> نیترو. روی گوشی از دکمه‌های صفحه استفاده کن.","how2t":"امتیاز","how2":"هر کیلومتر امتیاز دارد. سبقت‌های نزدیک و تند بیشتر می‌دهند و پشت سر هم چند برابر می‌شوند.","how3t":"جریمه","how3":"دوربین سرعت، تصادف، مالیدن به گاردریل و سرعت‌گیرها جریمه دارند و به ماشین آسیب می‌زنند.","how4t":"بار اول؟","how4":"بازی با یک آموزش کوتاه شروع می‌شود که همه کنترل‌ها را در حین رانندگی یاد می‌دهد.","footer":"جاده‌ها تقریباً از جاهای واقعی پیروی می‌کنند.","code":"کد در GitHub","amman.tag":"دور ۲۲ کیلومتری","amman.name":"دور امان","amman.text":"عبدلی، ارگ، میله پرچم رغدان، تئاتر رومی، پل عبدون و مکه مال. سربالایی، سرپایینی و سرعت‌گیر.","amman.alt":"یک تاکسی زرد در خیابانی در امان میان ساختمان‌های سنگی","dubai.tag":"دور ۴۷ کیلومتری","dubai.name":"دور دبی","dubai.text":"قاب دبی، موزه آینده، برج خلیفه، مارینا و عین دبی، بعد برگشت از جمیرا از کنار برج العرب. دوربین سرعت و دروازه‌های سالک.","dubai.alt":"یک ماشین در جاده شیخ زاید میان برج‌های دبی هنگام غروب","riyadh.tag":"دور ۴۳ کیلومتری","riyadh.name":"دور ریاض","riyadh.text":"قلعه مصمک، برج تلویزیون، الفیصلیه، کینگدام سنتر و منطقه مالی، بعد تا بولوار سیتی و درعیه قدیم. دوربین‌های ساهر در هر بخش.","riyadh.alt":"یک لندکروز سفید در جاده ملک فهد میان برج‌های ریاض","nairobi.tag":"دور ۳۲ کیلومتری","nairobi.name":"دور نایروبی","nairobi.text":"KICC، پارک اوهورو، ورزشگاه نیایو، زرافه‌ها در پارک ملی، بوماس، آپرهیل و وست‌لندز. از چپ برو، از ماتاتوها جاخالی بده، مراقب سرعت‌گیرها باش.","nairobi.alt":"یک ماتاتو پر از نقاشی‌های رنگی در بزرگراه اوهورو، با برج KICC پشتش","johannesburg.tag":"دور ۴۶ کیلومتری","johannesburg.name":"دور جوبرگ","johannesburg.text":"کارلتون سنتر، پل ماندلا، پونته، در M1 تا سندتون، بعد پایین تا سووتو، برج‌های اورلاندو، ساکر سیتی و گلد ریف سیتی. از چپ برو، به تاکسی‌ها جا بده.","johannesburg.alt":"یک مینی‌بوس تاکسی سفید زیر درختان جاکاراندای بنفش، با ساختمان‌های ژوهانسبورگ پشتش"}},"hi":{"name":"हिन्दी","dir":"ltr","s":{"title":"SZR Autostrad","h1":"अम्मान, दुबई, रियाद, नैरोबी और जोहान्सबर्ग की सड़कों पर गाड़ी चलाएँ","intro":"असली सड़कों पर पाँच 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और बिना टक्कर और बिना स्पीड कैमरे में पकड़े गाड़ियों से आगे निकलें।","introWeb":"कंप्यूटर या फ़ोन के ब्राउज़र में खेलें।","introShort":"असली सड़कों पर पाँच 3D ड्राइविंग खेल। शहर चुनें और चल पड़ें।","play":"खेलें","how1t":"चलाना","how1":"\u003ckbd>↑\u003c/kbd> रेस, \u003ckbd>↓\u003c/kbd> ब्रेक, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> लेन बदलें, \u003ckbd>Space\u003c/kbd> हॉर्न, \u003ckbd>N\u003c/kbd> नाइट्रो। फ़ोन पर स्क्रीन के बटन इस्तेमाल करें।","how2t":"अंक","how2":"हर किलोमीटर पर अंक मिलते हैं। क़रीबी और तेज़ ओवरटेक से ज़्यादा, और लगातार करने से कई गुना।","how3t":"चालान","how3":"स्पीड कैमरे, टक्करें, रेलिंग से रगड़ और स्पीड ब्रेकर से चालान लगता है और गाड़ी को नुकसान होता है।","how4t":"पहली बार?","how4":"खेल एक छोटे टूर से शुरू होता है जो चलाते-चलाते हर कंट्रोल सिखाता है।","footer":"सड़कें लगभग असली जगहों के हिसाब से हैं।","code":"GitHub पर कोड","amman.tag":"22 किमी का चक्कर","amman.name":"अम्मान चक्कर","amman.text":"अब्दाली, क़िला, रग़दान का झंडा, रोमन थिएटर, अब्दून पुल और मक्का मॉल। चढ़ाई, ढलान और स्पीड ब्रेकर।","amman.alt":"अम्मान की सड़क पर पत्थर की इमारतों के बीच एक पीली टैक्सी","dubai.tag":"47 किमी का चक्कर","dubai.name":"दुबई चक्कर","dubai.text":"दुबई फ़्रेम, म्यूज़ियम ऑफ़ द फ़्यूचर, बुर्ज ख़लीफ़ा, मरीना और ऐन दुबई, फिर जुमेराह होते हुए बुर्ज अल अरब के पास से वापस। स्पीड कैमरे और सालिक गेट।","dubai.alt":"शाम को दुबई के टावरों के बीच शेख़ ज़ायद रोड पर एक गाड़ी","riyadh.tag":"43 किमी का चक्कर","riyadh.name":"रियाद चक्कर","riyadh.text":"मसमक क़िला, TV टावर, अल फ़ैसलिया, किंगडम सेंटर और वित्तीय इलाक़ा, फिर बुलेवार्ड सिटी और पुराने दिरइया तक। हर हिस्से पर साहिर कैमरे।","riyadh.alt":"रियाद के टावरों के बीच किंग फ़हद रोड पर एक सफ़ेद लैंड क्रूज़र","nairobi.tag":"32 किमी का चक्कर","nairobi.name":"नैरोबी चक्कर","nairobi.text":"KICC, उहुरू पार्क, न्यायो स्टेडियम, नेशनल पार्क में जिराफ़, बोमास, अपर हिल और वेस्टलैंड्स। बाएँ चलें, माटाटू से बचें, ब्रेकर का ध्यान रखें।","nairobi.alt":"उहुरू हाईवे पर चटक चित्रों से सजी एक माटाटू, पीछे KICC टावर","johannesburg.tag":"46 किमी का चक्कर","johannesburg.name":"जोबर्ग चक्कर","johannesburg.text":"कार्लटन सेंटर, मंडेला पुल, पोंटे, M1 से सैंडटन तक, फिर नीचे सोवेटो, ओरलैंडो टावर्स, सॉकर सिटी और गोल्ड रीफ़ सिटी। बाएँ चलें, टैक्सियों को जगह दें।","johannesburg.alt":"बैंगनी जकारांडा के नीचे एक सफ़ेद मिनीबस टैक्सी, पीछे जोहान्सबर्ग की इमारतें"}},"ur":{"name":"اردو","dir":"rtl","s":{"title":"SZR Autostrad","h1":"عمان، دبئی، ریاض، نیروبی اور جوہانسبرگ کی سڑکوں پر گاڑی چلائیں","intro":"اصلی سڑکوں پر پانچ 3D ڈرائیونگ کھیل۔ شہر چنیں، اس کے مشہور مقامات کے درمیان سفر چنیں، اور ٹکر اور اسپیڈ کیمرے سے بچ کر گاڑیوں سے آگے نکلیں۔","introWeb":"کمپیوٹر یا فون کے براؤزر میں کھیلیں۔","introShort":"اصلی سڑکوں پر پانچ 3D ڈرائیونگ کھیل۔ شہر چنیں اور چل پڑیں۔","play":"کھیلیں","how1t":"چلانا","how1":"\u003ckbd>↑\u003c/kbd> ریس، \u003ckbd>↓\u003c/kbd> بریک، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> لین بدلیں، \u003ckbd>Space\u003c/kbd> ہارن، \u003ckbd>N\u003c/kbd> نائٹرو۔ فون پر اسکرین کے بٹن استعمال کریں۔","how2t":"پوائنٹس","how2":"ہر کلو میٹر پر پوائنٹس ملتے ہیں۔ قریبی اور تیز اوورٹیک سے زیادہ، اور لگاتار کرنے سے کئی گنا۔","how3t":"چالان","how3":"اسپیڈ کیمرے، ٹکریں، ریلنگ سے رگڑ اور اسپیڈ بریکر سے چالان ہوتا ہے اور گاڑی کو نقصان ہوتا ہے۔","how4t":"پہلی بار؟","how4":"کھیل ایک چھوٹے ٹور سے شروع ہوتا ہے جو چلاتے چلاتے ہر کنٹرول سکھاتا ہے۔","footer":"سڑکیں تقریباً اصلی جگہوں کے مطابق ہیں۔","code":"GitHub پر کوڈ","amman.tag":"22 کلو میٹر کا چکر","amman.name":"عمان چکر","amman.text":"عبدلی، قلعہ، رغدان کا جھنڈا، رومی تھیٹر، عبدون پل اور مکہ مال۔ چڑھائیاں، ڈھلانیں اور اسپیڈ بریکر۔","amman.alt":"عمان کی سڑک پر پتھر کی عمارتوں کے بیچ ایک پیلی ٹیکسی","dubai.tag":"47 کلو میٹر کا چکر","dubai.name":"دبئی چکر","dubai.text":"دبئی فریم، میوزیم آف دی فیوچر، برج خلیفہ، مرینا اور عین دبئی، پھر جمیرا سے برج العرب کے پاس سے واپس۔ اسپیڈ کیمرے اور سالک گیٹ۔","dubai.alt":"شام کو دبئی کے ٹاورز کے بیچ شیخ زاید روڈ پر ایک گاڑی","riyadh.tag":"43 کلو میٹر کا چکر","riyadh.name":"ریاض چکر","riyadh.text":"مصمک قلعہ، ٹی وی ٹاور، الفیصلیہ، کنگڈم سینٹر اور مالیاتی علاقہ، پھر بولیوارڈ سٹی اور پرانے درعیہ تک۔ ہر حصے پر ساہر کیمرے۔","riyadh.alt":"ریاض کے ٹاورز کے بیچ شاہ فہد روڈ پر ایک سفید لینڈ کروزر","nairobi.tag":"32 کلو میٹر کا چکر","nairobi.name":"نیروبی چکر","nairobi.text":"KICC، اوہورو پارک، نیایو اسٹیڈیم، نیشنل پارک میں زرافے، بوماس، اپر ہل اور ویسٹ لینڈز۔ بائیں چلیں، ماتاتو سے بچیں، بریکر کا دھیان رکھیں۔","nairobi.alt":"اوہورو ہائی وے پر شوخ تصویروں سے سجی ایک ماتاتو، پیچھے KICC ٹاور","johannesburg.tag":"46 کلو میٹر کا چکر","johannesburg.name":"جوبرگ چکر","johannesburg.text":"کارلٹن سینٹر، منڈیلا پل، پونٹے، M1 سے سینڈٹن تک، پھر نیچے سویٹو، اورلینڈو ٹاورز، ساکر سٹی اور گولڈ ریف سٹی۔ بائیں چلیں، ٹیکسیوں کو جگہ دیں۔","johannesburg.alt":"جامنی جکارنڈا کے نیچے ایک سفید منی بس ٹیکسی، پیچھے جوہانسبرگ کی عمارتیں"}}};
+window.LANGS = {"ar":{"name":"العربية","dir":"rtl","s":{"title":"SZR Autostrad","h1":"سوق بشوارع مدن من كل العالم","intro":"ألعاب سواقة ثلاثية الأبعاد على طرق حقيقية. اختار مدينة، اختار مشوار بين معالمها، وتجاوز السيارات بدون ما تضرب أو يصوّرك الرادار.","introWeb":"بتشتغل عالمتصفح، عالكمبيوتر والموبايل.","introShort":"ألعاب سواقة على طرق حقيقية. اختار مدينة ويلا.","play":"العب","find":"دوّر على مدينة","all":"الكل","rg_mideast":"الشرق الأوسط","rg_africa":"أفريقيا","rg_asia":"آسيا","rg_europe":"أوروبا","rg_americas":"الأمريكتين","rg_more":"مدن ثانية","none":"ما في مدينة بهالاسم. جرّب اسم ثاني.","last":"العب مرة ثانية","how1t":"السواقة","how1":"\u003ckbd>↑\u003c/kbd> بنزين، \u003ckbd>↓\u003c/kbd> بريك، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> تغيير المسرب، \u003ckbd>Space\u003c/kbd> زامور، \u003ckbd>N\u003c/kbd> نيترو. عالموبايل في أزرار عالشاشة.","how2t":"النقاط","how2":"كل كيلو بنقاط، وكل تجاوز قريب وسريع بنقاط زيادة، وكذا تجاوز ورا بعض بتضاعف.","how3t":"المخالفات","how3":"الرادار، الحوادث، الحك بالحاجز والمطبات عليها مخالفات وبتخرّب السيارة.","how4t":"أول مرة؟","how4":"اللعبة بتبدأ بجولة تعليمية قصيرة بتعلّمك كل الأزرار وإنت سايق.","footer":"المسارات مرسومة بشكل تقريبي على أماكن حقيقية.","code":"الكود على GitHub","amman.tag":"لفّة عمّان · 22 كم","amman.name":"لفّة عمّان","amman.text":"العبدلي، جبل القلعة، سارية رغدان، المدرج الروماني، جسر عبدون ومكة مول. طلعات ونزلات ومطبات.","amman.alt":"سيارة تكسي صفرا على شارع بعمّان بين بنايات حجر","dubai.tag":"لفّة دبي · 47 كم","dubai.name":"لفّة دبي","dubai.text":"برواز دبي، متحف المستقبل، برج خليفة، المارينا وعين دبي، والرجعة على جميرا جنب برج العرب. رادارات وبوابات سالك.","dubai.alt":"سيارة على شارع الشيخ زايد بين أبراج دبي وقت المغرب","riyadh.tag":"لفّة الرياض · 43 كم","riyadh.name":"لفّة الرياض","riyadh.text":"قصر المصمك، برج التلفزيون، الفيصلية، برج المملكة والمركز المالي، وبعدها البوليفارد والدرعية. كاميرات ساهر على كل الطريق.","riyadh.alt":"لاندكروزر أبيض على طريق الملك فهد بين أبراج الرياض","nairobi.tag":"لفّة نيروبي · 32 كم","nairobi.name":"لفّة نيروبي","nairobi.text":"مركز كينياتا، حديقة أوهورو، استاد نيايو، الزرافات بالمحمية، بوماس، أبر هيل وويستلاندز. السواقة عاليسار، انتبه للماتاتو والمطبات.","nairobi.alt":"ماتاتو ملوّن على طريق أوهورو، وبرج مركز كينياتا وراه","johannesburg.tag":"لفّة جوهانسبرغ · 46 كم","johannesburg.name":"لفّة جوهانسبرغ","johannesburg.text":"مركز كارلتون، جسر مانديلا، بونتي، طالع على M1 لساندتون، ونازل لسويتو وأبراج أورلاندو وملعب سوكر سيتي ومدينة غولد ريف. السواقة عاليسار، وانتبه للتكسيات.","johannesburg.alt":"تكسي ميني باص أبيض تحت شجر الجاكرندا البنفسجي، وجوهانسبرغ وراه"}},"bn":{"name":"বাংলা","dir":"ltr","s":{"title":"SZR Autostrad","h1":"সারা দুনিয়ার শহরের আসল রাস্তায় গাড়ি চালান","intro":"আসল রাস্তায় 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর ধাক্কা না খেয়ে আর স্পিড ক্যামেরায় ধরা না পড়ে গাড়ি পেরিয়ে যান।","introWeb":"কম্পিউটার বা ফোনের ব্রাউজারে খেলুন।","introShort":"আসল রাস্তায় 3D ড্রাইভিং খেলা। শহর বাছুন আর বেরিয়ে পড়ুন।","play":"খেলুন","find":"শহর খুঁজুন","all":"সব","rg_mideast":"মধ্যপ্রাচ্য","rg_africa":"আফ্রিকা","rg_asia":"এশিয়া","rg_europe":"ইউরোপ","rg_americas":"আমেরিকা","rg_more":"আরও শহর","none":"এই নামে কোনো শহর নেই। অন্য নাম দিয়ে দেখুন।","last":"আবার খেলুন","how1t":"চালানো","how1":"\u003ckbd>↑\u003c/kbd> গতি, \u003ckbd>↓\u003c/kbd> ব্রেক, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> লেন বদল, \u003ckbd>Space\u003c/kbd> হর্ন, \u003ckbd>N\u003c/kbd> নাইট্রো। ফোনে স্ক্রিনের বোতাম ব্যবহার করুন।","how2t":"পয়েন্ট","how2":"প্রতি কিলোমিটারে পয়েন্ট মেলে। কাছ দিয়ে জোরে ওভারটেকে বেশি, আর পরপর করলে কয়েক গুণ।","how3t":"জরিমানা","how3":"স্পিড ক্যামেরা, ধাক্কা, রেলিংয়ে ঘষা আর স্পিড ব্রেকারে জরিমানা হয় আর গাড়ির ক্ষতি হয়।","how4t":"প্রথমবার?","how4":"খেলা একটা ছোট সফর দিয়ে শুরু হয়, যা চালাতে চালাতে প্রতিটা কন্ট্রোল শেখায়।","footer":"রাস্তাগুলো মোটামুটি আসল জায়গা মেনে চলে।","code":"GitHub-এ কোড","amman.tag":"22 কিমির চক্কর","amman.name":"আম্মান চক্কর","amman.text":"আবদালি, দুর্গ, রাগাদান পতাকাদণ্ড, রোমান থিয়েটার, আবদুন সেতু আর মক্কা মল। চড়াই, উৎরাই আর স্পিড ব্রেকার।","amman.alt":"আম্মানের রাস্তায় পাথরের বাড়ির মাঝে একটা হলুদ ট্যাক্সি","dubai.tag":"47 কিমির চক্কর","dubai.name":"দুবাই চক্কর","dubai.text":"দুবাই ফ্রেম, মিউজিয়াম অব দ্য ফিউচার, বুর্জ খলিফা, মেরিনা আর আইন দুবাই, তারপর জুমেইরা হয়ে বুর্জ আল আরবের পাশ দিয়ে ফেরা। স্পিড ক্যামেরা আর সালিক গেট।","dubai.alt":"সন্ধ্যায় দুবাইয়ের টাওয়ারের মাঝে শেখ জায়েদ রোডে একটা গাড়ি","riyadh.tag":"43 কিমির চক্কর","riyadh.name":"রিয়াদ চক্কর","riyadh.text":"মাসমাক দুর্গ, টিভি টাওয়ার, আল ফয়সালিয়া, কিংডম সেন্টার আর আর্থিক এলাকা, তারপর বুলেভার্ড সিটি আর পুরোনো দিরিয়া। প্রতিটা অংশে সাহের ক্যামেরা।","riyadh.alt":"রিয়াদের টাওয়ারের মাঝে কিং ফাহাদ রোডে একটা সাদা ল্যান্ড ক্রুজার","nairobi.tag":"32 কিমির চক্কর","nairobi.name":"নাইরোবি চক্কর","nairobi.text":"KICC, উহুরু পার্ক, নিয়ায়ো স্টেডিয়াম, ন্যাশনাল পার্কে জিরাফ, বোমাস, আপার হিল আর ওয়েস্টল্যান্ডস। বাঁ দিকে চলুন, মাতাতু এড়ান, ব্রেকারে নজর রাখুন।","nairobi.alt":"উহুরু হাইওয়েতে উজ্জ্বল ছবিতে ঢাকা একটা মাতাতু, পেছনে KICC টাওয়ার","johannesburg.tag":"46 কিমির চক্কর","johannesburg.name":"জোবার্গ চক্কর","johannesburg.text":"কার্লটন সেন্টার, ম্যান্ডেলা সেতু, পন্টে, M1 ধরে স্যান্ডটন, তারপর নেমে সোয়েটো, অরল্যান্ডো টাওয়ার্স, সকার সিটি আর গোল্ড রিফ সিটি। বাঁ দিকে চলুন, ট্যাক্সিকে জায়গা দিন।","johannesburg.alt":"বেগুনি জাকারান্ডার নিচে একটা সাদা মিনিবাস ট্যাক্সি, পেছনে জোহানেসবার্গের দালান"}},"en":{"name":"English","dir":"ltr","s":{"title":"SZR Autostrad","h1":"Drive real roads in cities around the world","intro":"3D driving games on real roads. Pick a city, pick a trip between its landmarks, and pass cars without crashing or getting caught by a speed camera.","introWeb":"Plays in the browser on a computer or a phone.","introShort":"3D driving games on real roads. Pick a city and go.","play":"Play","find":"Find a city","all":"All","rg_mideast":"Middle East","rg_africa":"Africa","rg_asia":"Asia","rg_europe":"Europe","rg_americas":"Americas","rg_more":"More cities","none":"No city has that name. Try another one.","last":"Play again","how1t":"Driving","how1":"\u003ckbd>↑\u003c/kbd> gas, \u003ckbd>↓\u003c/kbd> brake, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> change lane, \u003ckbd>Space\u003c/kbd> horn, \u003ckbd>N\u003c/kbd> nitro. On a phone, use the buttons on screen.","how2t":"Points","how2":"Every kilometer earns points. Close, fast passes earn more, and passes in a row multiply them.","how3t":"Fines","how3":"Speed cameras, crashes, scraping the barrier and speed bumps cost fines and damage the car.","how4t":"First time?","how4":"The game starts with a short guided tour that teaches every control while you drive.","footer":"The roads roughly follow real places.","code":"Code on GitHub","amman.tag":"22 KM LOOP","amman.name":"Amman Loop","amman.text":"Abdali, the Citadel, the Raghadan flagpole, the Roman Theatre, Abdoun Bridge and Mecca Mall. Hills, dips and speed bumps.","amman.alt":"A yellow taxi on an Amman road between stone buildings","dubai.tag":"47 KM LOOP","dubai.name":"Dubai Loop","dubai.text":"The Dubai Frame, the Museum of the Future, Burj Khalifa, the Marina and Ain Dubai, then back along Jumeirah past Burj Al Arab. Speed cameras and Salik gates.","dubai.alt":"A car on Sheikh Zayed Road between Dubai towers at sunset","riyadh.tag":"43 KM LOOP","riyadh.name":"Riyadh Loop","riyadh.text":"Masmak Fort, the TV Tower, Al Faisaliah, Kingdom Centre and the financial district, then out to Boulevard City and old Diriyah. Saher cameras on every stretch.","riyadh.alt":"A white Land Cruiser on King Fahd Road between Riyadh towers","nairobi.tag":"32 KM LOOP","nairobi.name":"Nairobi Loop","nairobi.text":"KICC, Uhuru Park, Nyayo Stadium, giraffes in the National Park, Bomas, Upper Hill and Westlands. Keep left, dodge the matatus, mind the bumps.","nairobi.alt":"A matatu covered in bright art on Uhuru Highway, the KICC tower behind it","johannesburg.tag":"46 KM LOOP","johannesburg.name":"Joburg Loop","johannesburg.text":"Carlton Centre, the Mandela Bridge, Ponte, up the M1 to Sandton, then down to Soweto, the Orlando Towers, Soccer City and Gold Reef City. Keep left, give the taxis space.","johannesburg.alt":"A white minibus taxi under purple jacarandas, the Johannesburg skyline behind it"}},"es":{"name":"Español","dir":"ltr","s":{"title":"SZR Autostrad","h1":"Maneja por calles reales de ciudades de todo el mundo","intro":"Juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y adelanta carros sin chocar ni dejar que te agarre una cámara.","introWeb":"Se juega en el navegador, en una computadora o un teléfono.","introShort":"Juegos de manejo en 3D sobre calles reales. Elige una ciudad y dale.","play":"Jugar","find":"Busca una ciudad","all":"Todas","rg_mideast":"Medio Oriente","rg_africa":"África","rg_asia":"Asia","rg_europe":"Europa","rg_americas":"América","rg_more":"Más ciudades","none":"Ninguna ciudad tiene ese nombre. Prueba otro.","last":"Juega otra vez","how1t":"Manejar","how1":"\u003ckbd>↑\u003c/kbd> acelerar, \u003ckbd>↓\u003c/kbd> frenar, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> cambiar de carril, \u003ckbd>Space\u003c/kbd> claxon, \u003ckbd>N\u003c/kbd> nitro. En el teléfono usa los botones de la pantalla.","how2t":"Puntos","how2":"Cada kilómetro da puntos. Los pases cerrados y rápidos dan más, y varios seguidos los multiplican.","how3t":"Multas","how3":"Las cámaras, los choques, rozar la baranda y los reductores te cuestan multas y dañan el carro.","how4t":"¿Primera vez?","how4":"El juego empieza con un recorrido guiado corto que te enseña cada control mientras manejas.","footer":"Las calles siguen más o menos lugares reales.","code":"Código en GitHub","amman.tag":"VUELTA DE 22 KM","amman.name":"Vuelta de Amán","amman.text":"Abdali, la Ciudadela, el mástil de Raghadan, el Teatro Romano, el puente de Abdoun y Mecca Mall. Lomas, bajadas y reductores.","amman.alt":"Un taxi amarillo en una calle de Amán entre edificios de piedra","dubai.tag":"VUELTA DE 47 KM","dubai.name":"Vuelta de Dubái","dubai.text":"El Marco de Dubái, el Museo del Futuro, Burj Khalifa, la Marina y Ain Dubai, y de vuelta por Jumeirah junto a Burj Al Arab. Cámaras y peajes Salik.","dubai.alt":"Un carro en la avenida Sheikh Zayed entre torres de Dubái al atardecer","riyadh.tag":"VUELTA DE 43 KM","riyadh.name":"Vuelta de Riad","riyadh.text":"El fuerte Masmak, la Torre de TV, Al Faisaliah, Kingdom Centre y el distrito financiero, y luego hasta Boulevard City y la vieja Diriyah. Cámaras Saher en cada tramo.","riyadh.alt":"Un Land Cruiser blanco en la avenida Rey Fahd entre torres de Riad","nairobi.tag":"VUELTA DE 32 KM","nairobi.name":"Vuelta de Nairobi","nairobi.text":"KICC, el parque Uhuru, el estadio Nyayo, jirafas en el Parque Nacional, Bomas, Upper Hill y Westlands. Por la izquierda, esquiva los matatus y ojo con los reductores.","nairobi.alt":"Un matatu lleno de dibujos brillantes en la autopista Uhuru, con la torre KICC detrás","johannesburg.tag":"VUELTA DE 46 KM","johannesburg.name":"Vuelta de Joburg","johannesburg.text":"Carlton Centre, el puente Mandela, Ponte, por la M1 hasta Sandton, luego bajando a Soweto, las torres Orlando, Soccer City y Gold Reef City. Por la izquierda, dale espacio a los taxis.","johannesburg.alt":"Un microbús taxi blanco bajo jacarandás moradas, con los edificios de Johannesburgo detrás"}},"fa":{"name":"فارسی","dir":"rtl","s":{"title":"SZR Autostrad","h1":"در جاده‌های واقعی شهرهای سراسر دنیا رانندگی کن","intro":"بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و بدون تصادف و بدون گیر افتادن جلوی دوربین سرعت از ماشین‌ها سبقت بگیر.","introWeb":"در مرورگر کامپیوتر یا گوشی بازی کن.","introShort":"بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن و برو.","play":"بازی","find":"یک شهر پیدا کن","all":"همه","rg_mideast":"خاورمیانه","rg_africa":"آفریقا","rg_asia":"آسیا","rg_europe":"اروپا","rg_americas":"آمریکا","rg_more":"شهرهای دیگر","none":"شهری با این نام نیست. نام دیگری امتحان کن.","last":"دوباره بازی کن","how1t":"رانندگی","how1":"\u003ckbd>↑\u003c/kbd> گاز، \u003ckbd>↓\u003c/kbd> ترمز، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> عوض کردن خط، \u003ckbd>Space\u003c/kbd> بوق، \u003ckbd>N\u003c/kbd> نیترو. روی گوشی از دکمه‌های صفحه استفاده کن.","how2t":"امتیاز","how2":"هر کیلومتر امتیاز دارد. سبقت‌های نزدیک و تند بیشتر می‌دهند و پشت سر هم چند برابر می‌شوند.","how3t":"جریمه","how3":"دوربین سرعت، تصادف، مالیدن به گاردریل و سرعت‌گیرها جریمه دارند و به ماشین آسیب می‌زنند.","how4t":"بار اول؟","how4":"بازی با یک آموزش کوتاه شروع می‌شود که همه کنترل‌ها را در حین رانندگی یاد می‌دهد.","footer":"جاده‌ها تقریباً از جاهای واقعی پیروی می‌کنند.","code":"کد در GitHub","amman.tag":"دور ۲۲ کیلومتری","amman.name":"دور امان","amman.text":"عبدلی، ارگ، میله پرچم رغدان، تئاتر رومی، پل عبدون و مکه مال. سربالایی، سرپایینی و سرعت‌گیر.","amman.alt":"یک تاکسی زرد در خیابانی در امان میان ساختمان‌های سنگی","dubai.tag":"دور ۴۷ کیلومتری","dubai.name":"دور دبی","dubai.text":"قاب دبی، موزه آینده، برج خلیفه، مارینا و عین دبی، بعد برگشت از جمیرا از کنار برج العرب. دوربین سرعت و دروازه‌های سالک.","dubai.alt":"یک ماشین در جاده شیخ زاید میان برج‌های دبی هنگام غروب","riyadh.tag":"دور ۴۳ کیلومتری","riyadh.name":"دور ریاض","riyadh.text":"قلعه مصمک، برج تلویزیون، الفیصلیه، کینگدام سنتر و منطقه مالی، بعد تا بولوار سیتی و درعیه قدیم. دوربین‌های ساهر در هر بخش.","riyadh.alt":"یک لندکروز سفید در جاده ملک فهد میان برج‌های ریاض","nairobi.tag":"دور ۳۲ کیلومتری","nairobi.name":"دور نایروبی","nairobi.text":"KICC، پارک اوهورو، ورزشگاه نیایو، زرافه‌ها در پارک ملی، بوماس، آپرهیل و وست‌لندز. از چپ برو، از ماتاتوها جاخالی بده، مراقب سرعت‌گیرها باش.","nairobi.alt":"یک ماتاتو پر از نقاشی‌های رنگی در بزرگراه اوهورو، با برج KICC پشتش","johannesburg.tag":"دور ۴۶ کیلومتری","johannesburg.name":"دور جوبرگ","johannesburg.text":"کارلتون سنتر، پل ماندلا، پونته، در M1 تا سندتون، بعد پایین تا سووتو، برج‌های اورلاندو، ساکر سیتی و گلد ریف سیتی. از چپ برو، به تاکسی‌ها جا بده.","johannesburg.alt":"یک مینی‌بوس تاکسی سفید زیر درختان جاکاراندای بنفش، با ساختمان‌های ژوهانسبورگ پشتش"}},"hi":{"name":"हिन्दी","dir":"ltr","s":{"title":"SZR Autostrad","h1":"दुनिया भर के शहरों की असली सड़कों पर गाड़ी चलाएँ","intro":"असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और बिना टक्कर और बिना स्पीड कैमरे में पकड़े गाड़ियों से आगे निकलें।","introWeb":"कंप्यूटर या फ़ोन के ब्राउज़र में खेलें।","introShort":"असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें और चल पड़ें।","play":"खेलें","find":"शहर खोजें","all":"सब","rg_mideast":"मध्य पूर्व","rg_africa":"अफ़्रीका","rg_asia":"एशिया","rg_europe":"यूरोप","rg_americas":"अमेरिका","rg_more":"और शहर","none":"इस नाम का कोई शहर नहीं। कोई और नाम आज़माएँ।","last":"फिर से खेलें","how1t":"चलाना","how1":"\u003ckbd>↑\u003c/kbd> रेस, \u003ckbd>↓\u003c/kbd> ब्रेक, \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> लेन बदलें, \u003ckbd>Space\u003c/kbd> हॉर्न, \u003ckbd>N\u003c/kbd> नाइट्रो। फ़ोन पर स्क्रीन के बटन इस्तेमाल करें।","how2t":"अंक","how2":"हर किलोमीटर पर अंक मिलते हैं। क़रीबी और तेज़ ओवरटेक से ज़्यादा, और लगातार करने से कई गुना।","how3t":"चालान","how3":"स्पीड कैमरे, टक्करें, रेलिंग से रगड़ और स्पीड ब्रेकर से चालान लगता है और गाड़ी को नुकसान होता है।","how4t":"पहली बार?","how4":"खेल एक छोटे टूर से शुरू होता है जो चलाते-चलाते हर कंट्रोल सिखाता है।","footer":"सड़कें लगभग असली जगहों के हिसाब से हैं।","code":"GitHub पर कोड","amman.tag":"22 किमी का चक्कर","amman.name":"अम्मान चक्कर","amman.text":"अब्दाली, क़िला, रग़दान का झंडा, रोमन थिएटर, अब्दून पुल और मक्का मॉल। चढ़ाई, ढलान और स्पीड ब्रेकर।","amman.alt":"अम्मान की सड़क पर पत्थर की इमारतों के बीच एक पीली टैक्सी","dubai.tag":"47 किमी का चक्कर","dubai.name":"दुबई चक्कर","dubai.text":"दुबई फ़्रेम, म्यूज़ियम ऑफ़ द फ़्यूचर, बुर्ज ख़लीफ़ा, मरीना और ऐन दुबई, फिर जुमेराह होते हुए बुर्ज अल अरब के पास से वापस। स्पीड कैमरे और सालिक गेट।","dubai.alt":"शाम को दुबई के टावरों के बीच शेख़ ज़ायद रोड पर एक गाड़ी","riyadh.tag":"43 किमी का चक्कर","riyadh.name":"रियाद चक्कर","riyadh.text":"मसमक क़िला, TV टावर, अल फ़ैसलिया, किंगडम सेंटर और वित्तीय इलाक़ा, फिर बुलेवार्ड सिटी और पुराने दिरइया तक। हर हिस्से पर साहिर कैमरे।","riyadh.alt":"रियाद के टावरों के बीच किंग फ़हद रोड पर एक सफ़ेद लैंड क्रूज़र","nairobi.tag":"32 किमी का चक्कर","nairobi.name":"नैरोबी चक्कर","nairobi.text":"KICC, उहुरू पार्क, न्यायो स्टेडियम, नेशनल पार्क में जिराफ़, बोमास, अपर हिल और वेस्टलैंड्स। बाएँ चलें, माटाटू से बचें, ब्रेकर का ध्यान रखें।","nairobi.alt":"उहुरू हाईवे पर चटक चित्रों से सजी एक माटाटू, पीछे KICC टावर","johannesburg.tag":"46 किमी का चक्कर","johannesburg.name":"जोबर्ग चक्कर","johannesburg.text":"कार्लटन सेंटर, मंडेला पुल, पोंटे, M1 से सैंडटन तक, फिर नीचे सोवेटो, ओरलैंडो टावर्स, सॉकर सिटी और गोल्ड रीफ़ सिटी। बाएँ चलें, टैक्सियों को जगह दें।","johannesburg.alt":"बैंगनी जकारांडा के नीचे एक सफ़ेद मिनीबस टैक्सी, पीछे जोहान्सबर्ग की इमारतें"}},"ur":{"name":"اردو","dir":"rtl","s":{"title":"SZR Autostrad","h1":"دنیا بھر کے شہروں کی اصلی سڑکوں پر گاڑی چلائیں","intro":"اصلی سڑکوں پر 3D ڈرائیونگ کھیل۔ شہر چنیں، اس کے مشہور مقامات کے درمیان سفر چنیں، اور ٹکر اور اسپیڈ کیمرے سے بچ کر گاڑیوں سے آگے نکلیں۔","introWeb":"کمپیوٹر یا فون کے براؤزر میں کھیلیں۔","introShort":"اصلی سڑکوں پر 3D ڈرائیونگ کھیل۔ شہر چنیں اور چل پڑیں۔","play":"کھیلیں","find":"شہر ڈھونڈیں","all":"سب","rg_mideast":"مشرق وسطیٰ","rg_africa":"افریقہ","rg_asia":"ایشیا","rg_europe":"یورپ","rg_americas":"امریکہ","rg_more":"اور شہر","none":"اس نام کا کوئی شہر نہیں۔ کوئی اور نام آزمائیں۔","last":"پھر سے کھیلیں","how1t":"چلانا","how1":"\u003ckbd>↑\u003c/kbd> ریس، \u003ckbd>↓\u003c/kbd> بریک، \u003ckbd>←\u003c/kbd> \u003ckbd>→\u003c/kbd> لین بدلیں، \u003ckbd>Space\u003c/kbd> ہارن، \u003ckbd>N\u003c/kbd> نائٹرو۔ فون پر اسکرین کے بٹن استعمال کریں۔","how2t":"پوائنٹس","how2":"ہر کلو میٹر پر پوائنٹس ملتے ہیں۔ قریبی اور تیز اوورٹیک سے زیادہ، اور لگاتار کرنے سے کئی گنا۔","how3t":"چالان","how3":"اسپیڈ کیمرے، ٹکریں، ریلنگ سے رگڑ اور اسپیڈ بریکر سے چالان ہوتا ہے اور گاڑی کو نقصان ہوتا ہے۔","how4t":"پہلی بار؟","how4":"کھیل ایک چھوٹے ٹور سے شروع ہوتا ہے جو چلاتے چلاتے ہر کنٹرول سکھاتا ہے۔","footer":"سڑکیں تقریباً اصلی جگہوں کے مطابق ہیں۔","code":"GitHub پر کوڈ","amman.tag":"22 کلو میٹر کا چکر","amman.name":"عمان چکر","amman.text":"عبدلی، قلعہ، رغدان کا جھنڈا، رومی تھیٹر، عبدون پل اور مکہ مال۔ چڑھائیاں، ڈھلانیں اور اسپیڈ بریکر۔","amman.alt":"عمان کی سڑک پر پتھر کی عمارتوں کے بیچ ایک پیلی ٹیکسی","dubai.tag":"47 کلو میٹر کا چکر","dubai.name":"دبئی چکر","dubai.text":"دبئی فریم، میوزیم آف دی فیوچر، برج خلیفہ، مرینا اور عین دبئی، پھر جمیرا سے برج العرب کے پاس سے واپس۔ اسپیڈ کیمرے اور سالک گیٹ۔","dubai.alt":"شام کو دبئی کے ٹاورز کے بیچ شیخ زاید روڈ پر ایک گاڑی","riyadh.tag":"43 کلو میٹر کا چکر","riyadh.name":"ریاض چکر","riyadh.text":"مصمک قلعہ، ٹی وی ٹاور، الفیصلیہ، کنگڈم سینٹر اور مالیاتی علاقہ، پھر بولیوارڈ سٹی اور پرانے درعیہ تک۔ ہر حصے پر ساہر کیمرے۔","riyadh.alt":"ریاض کے ٹاورز کے بیچ شاہ فہد روڈ پر ایک سفید لینڈ کروزر","nairobi.tag":"32 کلو میٹر کا چکر","nairobi.name":"نیروبی چکر","nairobi.text":"KICC، اوہورو پارک، نیایو اسٹیڈیم، نیشنل پارک میں زرافے، بوماس، اپر ہل اور ویسٹ لینڈز۔ بائیں چلیں، ماتاتو سے بچیں، بریکر کا دھیان رکھیں۔","nairobi.alt":"اوہورو ہائی وے پر شوخ تصویروں سے سجی ایک ماتاتو، پیچھے KICC ٹاور","johannesburg.tag":"46 کلو میٹر کا چکر","johannesburg.name":"جوبرگ چکر","johannesburg.text":"کارلٹن سینٹر، منڈیلا پل، پونٹے، M1 سے سینڈٹن تک، پھر نیچے سویٹو، اورلینڈو ٹاورز، ساکر سٹی اور گولڈ ریف سٹی۔ بائیں چلیں، ٹیکسیوں کو جگہ دیں۔","johannesburg.alt":"جامنی جکارنڈا کے نیچے ایک سفید منی بس ٹیکسی، پیچھے جوہانسبرگ کی عمارتیں"}}};
 // Same choice as the games: ?lang=, then the saved language, then the browser language.
 (function () {
   var KEY = 'szr:lang', l = null, has = function (k) { return !!k && Object.prototype.hasOwnProperty.call(LANGS, k); };
@@ -161,6 +220,8 @@ window.LANGS = {"ar":{"name":"العربية","dir":"rtl","s":{"title":"SZR Auto
     if (L.s.title) document.title = L.s.title;
     document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = L.s[el.dataset.t]; });
     document.querySelectorAll('[data-t-alt]').forEach(function (el) { el.alt = L.s[el.dataset.tAlt]; });
+    document.querySelectorAll('[data-t-ph]').forEach(function (el) { el.placeholder = L.s[el.dataset.tPh]; el.setAttribute('aria-label', L.s[el.dataset.tPh]); });
+    showAgain();
     document.querySelectorAll('a[data-game]').forEach(function (a) { a.href = a.getAttribute('href').split('?')[0] + '?lang=' + l; });
     var b = document.querySelector('[data-lang-switch]'); b.textContent = L.name; b.lang = l;
     b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
@@ -183,6 +244,68 @@ window.LANGS = {"ar":{"name":"العربية","dir":"rtl","s":{"title":"SZR Auto
       b.after(pop); b.setAttribute('aria-expanded', 'true');
     };
   }
+  // ---------- finding a city: search box, region chips, and the last city played ----------
+  var find = document.getElementById('find'), list = document.querySelector('.list'), picker = document.querySelector('.picker');
+  var none = document.querySelector('.none'), again = document.querySelector('[data-again]');
+  var chips = [].slice.call(document.querySelectorAll('[data-chip]')), sections = [].slice.call(document.querySelectorAll('.region'));
+  var cards = [].slice.call(document.querySelectorAll('.city'));
+  var region = 'all', last = null;
+  try { region = localStorage.getItem('szr:region') || 'all'; last = localStorage.getItem('szr:last'); } catch (e) {}
+  if (!document.querySelector('[data-chip="' + region + '"]')) region = 'all';
+  // lower case, no accents or Arabic vowel marks, one form of each Arabic/Persian letter, no spaces or dashes
+  function norm(t) {
+    t = String(t).toLowerCase();
+    try { t = t.normalize('NFD'); } catch (e) {}
+    return t.replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/[ىیي]/g, 'ي').replace(/[کك]/g, 'ك').replace(/[\s\-.'’·]+/g, '');
+  }
+  cards.forEach(function (a) { a._f = norm(a.dataset.find); });
+  function update() {
+    var q = norm(find.value), any = false;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.chip === (q ? 'all' : region))); });
+    sections.forEach(function (sec) {
+      var n = 0;
+      sec.querySelectorAll('.city').forEach(function (a) { var ok = q ? a._f.indexOf(q) >= 0 : (region === 'all' || sec.dataset.region === region); a.hidden = !ok; if (ok) n++; });
+      sec.hidden = !n; if (n) any = true;
+    });
+    none.hidden = any;
+  }
+  // after a change, bring the top of the list back under the bar if the page was scrolled past it
+  function toTop() { var y = list.getBoundingClientRect().top + window.scrollY - picker.offsetHeight - 12; if (window.scrollY > y) window.scrollTo(0, y); }
+  chips.forEach(function (c) {
+    c.onclick = function () {
+      region = c.dataset.chip; find.value = '';
+      try { localStorage.setItem('szr:region', region); } catch (e) {}
+      update(); toTop();
+    };
+  });
+  find.addEventListener('input', function () { update(); toTop(); });
+  find.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { if (find.value) { find.value = ''; update(); } else find.blur(); e.preventDefault(); }
+    if (e.key === 'Enter') { var a = cards.filter(function (c) { return !c.hidden; })[0]; if (a) { remember(a.dataset.id); location.href = a.href; } e.preventDefault(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== find && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); find.focus(); }
+  });
+  function remember(id) { try { localStorage.setItem('szr:last', id); } catch (e) {} }
+  cards.forEach(function (a) { a.addEventListener('click', function () { remember(a.dataset.id); }); });
+  // "Play again" opens the city played last time, named in the language shown
+  function showAgain() {
+    var card = last && document.querySelector('.city[data-id="' + last + '"]');
+    if (!card) { again.hidden = true; return; }
+    var name = card.querySelector('h3').textContent;
+    again.hidden = false; again.querySelector('b').textContent = name;
+    again.href = card.getAttribute('href').split('?')[0] + '?lang=' + l; again.title = name;
+  }
+  update();
+  // a region chosen last time may sit past the edge of the chip row on a phone: scroll the row to it
+  (function () { var c = document.querySelector('[data-chip="' + region + '"]'), row = c && c.parentNode; if (c && row.scrollWidth > row.clientWidth) row.scrollLeft += c.getBoundingClientRect().left - row.getBoundingClientRect().left - 20; })();
+  // Android back: close the language list, or clear the search, before leaving the app
+  window.autostradBack = function () {
+    var p = document.querySelector('.langpop');
+    if (p) { p.remove(); return true; }
+    if (find.value) { find.value = ''; update(); find.blur(); return true; }
+    return false;
+  };
   apply();
   document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.langpop, [data-lang-switch]')) { var p = document.querySelector('.langpop'); if (p) p.remove(); } });
   // inside the phone apps: no talk of browsers, and on iPhone the clock and battery show
