@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">خزاں کی بارش</string>
+    <string key="card.tag">تہران کا چکر · 28 کلومیٹر</string>
+    <string key="card.name">تہران کا چکر</string>
+    <string key="card.text">آزادی ٹاور، بڑا بازار، گلستان محل، طبیعت پل اور میلاد ٹاور، اور سب کے پیچھے برف سے ڈھکا البرز۔ دائیں چلیں۔</string>
+    <string key="card.alt">آزادی چوک پر پیلی ٹیکسی، پیچھے سفید ٹاور</string>
+    <string key="text.radio0">ریڈیو سنتور</string>
+    <string key="text.radio1">تہران پاپ</string>
+    <string key="text.radio2">بندری ایف ایم</string>
+    <string key="page.title">تہران کا چکر</string>
+    <string key="page.name">تہران کا چکر</string>
+    <string key="page.eyebrow">Tehran · تہران</string>
+    <string key="page.alt">تہران کی سڑکوں پر ڈرائیونگ</string>
+    <string key="page.blurb">آزادی چوک کے سفید محراب سے مشرق میں آزادی سڑک پر سٹی تھیٹر کے پاس سے، باغِ ملی کے پرانے دروازے سے گلستان محل اور بڑے بازار تک، شمال میں ہائی وے پر طبیعت پل کے نیچے سے، مغرب میں میلاد ٹاور تک، اور واپس آزادی۔ شمال سے البرز پہاڑ نظر آتے ہیں۔ ایران میں دائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک تہران کی اصل جگہوں کے لگ بھگ ساتھ چلتی ہے۔ ایران میں دائیں طرف چلتے ہیں، اس لیے آہستہ لین دائیں ہے۔ ہارن دینے سے آگے والی گاڑی جگہ دیتی ہے۔</string>
+    <string key="page.T_R1S">تہران کے مشہور مقامات میں سے سفر چنیں، آزادی ٹاور سے بازار اور میلاد ٹاور تک، اور منزل پر پہنچیں۔</string>
+    <string key="text.bumpSign">اسپیڈ بریکر</string>
+    <string key="text.rateTop">دمت گرم! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">برا نہیں، مگر اور مشق کرو</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.loadCity">تہران بن رہا ہے...</string>
+    <string key="text.currency">تومان</string>
+    <string key="text.walkFalafel">گرم چقندر! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">زعفرانی آئس کریم! اب تیز چلو</string>
+    <string key="text.walkCoffee">گرم چائے! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">پک اپ</string>
+    <string key="text.kidsRickshaw">رکشہ</string>
+    <string key="car.0.name">ٹویوٹا لینڈ کروزر</string>
+    <string key="car.0.sub">جیپ</string>
+    <string key="car.0.pros">مضبوط، اور ٹریفک اسے راستہ دیتا ہے</string>
+    <string key="car.0.cons">بھاری اور مڑنے میں سست</string>
+    <string key="car.1.name">سمند ٹیکسی</string>
+    <string key="car.1.sub">پیلی ٹیکسی</string>
+    <string key="car.1.pros">سواری اٹھاتی ہے اور سب اسے جانتے ہیں</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">پیجو 405</string>
+    <string key="car.2.sub">سیڈان</string>
+    <string key="car.2.pros">ہلکی پھلکی، قریب سے گزرنے پر اضافی پوائنٹس</string>
+    <string key="car.2.cons">پرانی ہے، کھڑکھڑاتی ہے</string>
+    <string key="car.3.name">سائپا پرائیڈ</string>
+    <string key="car.3.sub">چھوٹی گاڑی</string>
+    <string key="car.3.pros">سستی اور پارک کرنا آسان</string>
+    <string key="car.3.cons">تیز رفتار پر زیادہ طاقت نہیں</string>
+    <string key="car.4.name">زامیاد پک اپ</string>
+    <string key="car.4.sub">نیلا پک اپ</string>
+    <string key="car.4.pros">مضبوط، ٹکریں سہہ لیتا ہے</string>
+    <string key="car.4.cons">سست اور بھاری</string>
+    <string key="place.0">آزادی ٹاور</string>
+    <string key="place.1">میلاد ٹاور</string>
+    <string key="place.2">طبیعت پل</string>
+    <string key="place.3">گلستان محل</string>
+    <string key="place.4">بڑا بازار</string>
+    <string key="place.5">باغِ ملی</string>
+    <string key="place.6">سٹی تھیٹر</string>
+    <string key="place.7">البرز پہاڑ</string>
+    <string key="text.mabrook">مبارک ہو! +100</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سبز نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="page.T_R3S">90 کلومیٹر فی گھنٹہ سے اوپر کیمرا تصویر لیتا ہے۔ اسپیڈ بریکر اور ٹکر گاڑی کو نقصان دیتے ہیں۔</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">کرین بلاؤ</string>
+    <string key="text.bumpOk">بریکر آرام سے پار</string>
+    <string key="text.fuelLow">پیٹرول ختم ہونے والا ہے! اگلے پمپ پر دائیں لین سے مڑیں</string>
+    <string key="car.5.name">فارمولا ون کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">گیم کی سب سے تیز گاڑی، اور سڑک کو گوند کی طرح پکڑتی ہے</string>
+    <string key="car.5.cons">نازک ہے، ہر ٹکر چبھتی ہے</string>
+  </city>
+</language>

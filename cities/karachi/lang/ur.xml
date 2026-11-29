@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karachi: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">گرد آلود ہوا</string>
+    <string key="card.tag">کراچی کا چکر · 27 کلومیٹر</string>
+    <string key="card.name">کراچی کا چکر</string>
+    <string key="card.text">مزارِ قائد، ایمپریس مارکیٹ، فریئر ہال، کلفٹن، سی ویو کے اونٹ اور طوبیٰ مسجد کا بڑا گنبد۔ بائیں چلیں اور رکشوں کو جگہ دیں۔</string>
+    <string key="card.alt">شاہراہِ فیصل پر رنگین رکشہ، پیچھے سفید مزارِ قائد</string>
+    <string key="text.radio0">قوالی ایف ایم</string>
+    <string key="text.radio1">ریڈیو ساحل</string>
+    <string key="text.radio2">لیاری بیٹس</string>
+    <string key="page.title">کراچی کا چکر</string>
+    <string key="page.name">کراچی کا چکر</string>
+    <string key="page.eyebrow">Karachi · کراچی</string>
+    <string key="page.alt">کراچی کی سڑکوں پر ڈرائیونگ</string>
+    <string key="page.blurb">ایمپریس مارکیٹ سے مزارِ قائد کے سفید مقبرے کے پاس سے، شاہراہِ فیصل پر ڈیفنس اور طوبیٰ کے گنبد تک، کلفٹن کے سمندر کنارے جہاں اونٹ ریت پر چلتے ہیں، اور فریئر ہال اور پرانی بندرگاہ سے واپسی۔ پاکستان میں بائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک کراچی کی اصل جگہوں کے لگ بھگ ساتھ چلتی ہے۔ پاکستان میں بائیں طرف چلتے ہیں، اس لیے آہستہ لین بائیں ہے۔ ہارن دینے سے آگے والی گاڑی جگہ دیتی ہے۔</string>
+    <string key="page.T_R1S">کراچی کے مشہور مقامات میں سے سفر چنیں، مزارِ قائد سے سی ویو اور بندرگاہ تک، اور منزل پر پہنچیں۔</string>
+    <string key="text.bumpSign">اسپیڈ بریکر</string>
+    <string key="text.rateTop">کیا بات ہے! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">ٹھیک ہے، مگر اور مشق کرو</string>
+    <string key="text.bumpHit">بریکر! آرام سے</string>
+    <string key="text.loadCity">کراچی بن رہا ہے...</string>
+    <string key="text.currency">روپے</string>
+    <string key="text.walkFalafel">بن کباب! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">گولا گنڈا! اب تیز چلو</string>
+    <string key="text.walkCoffee">دودھ پتی! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">منی بس</string>
+    <string key="text.kidsRickshaw">رکشہ</string>
+    <string key="car.0.name">ٹویوٹا لینڈ کروزر</string>
+    <string key="car.0.sub">جیپ</string>
+    <string key="car.0.pros">مضبوط، اور ٹریفک اسے راستہ دیتا ہے</string>
+    <string key="car.0.cons">بھاری اور مڑنے میں سست</string>
+    <string key="car.1.name">آٹو رکشہ</string>
+    <string key="car.1.sub">تین پہیوں والا</string>
+    <string key="car.1.pros">ہر جگہ سے نکل جاتا ہے، پیٹرول کم پیتا ہے اور سواری اٹھاتا ہے</string>
+    <string key="car.1.cons">سست ہے، اور تیز موڑ پر جھک جاتا ہے</string>
+    <string key="car.2.name">رنگین منی بس</string>
+    <string key="car.2.sub">منی بس</string>
+    <string key="car.2.pros">اٹھارہ سیٹیں یعنی زیادہ کرایہ، اور ہر طرف نقش و نگار</string>
+    <string key="car.2.cons">لمبی، اونچی اور لین بدلنے میں سست</string>
+    <string key="car.3.name">سوزوکی مہران</string>
+    <string key="car.3.sub">چھوٹی گاڑی</string>
+    <string key="car.3.pros">چھوٹی اور پھرتیلی، قریب سے گزرنے پر اضافی پوائنٹس</string>
+    <string key="car.3.cons">تیز رفتار پر زیادہ طاقت نہیں</string>
+    <string key="car.4.name">ہونڈا سوک</string>
+    <string key="car.4.sub">سیڈان</string>
+    <string key="car.4.pros">لمبی سڑکوں پر تیز اور ہموار</string>
+    <string key="car.4.cons"></string>
+    <string key="place.0">مزارِ قائد</string>
+    <string key="place.1">ایمپریس مارکیٹ</string>
+    <string key="place.2">فریئر ہال</string>
+    <string key="place.3">موہٹہ پیلس</string>
+    <string key="place.4">تین تلوار</string>
+    <string key="place.5">بحریہ آئیکون ٹاور</string>
+    <string key="place.6">سی ویو</string>
+    <string key="place.7">مسجدِ طوبیٰ</string>
+    <string key="place.8">میری ویدر ٹاور</string>
+    <string key="text.mabrook">مبارک ہو! +100</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سبز نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="page.T_R3S">90 کلومیٹر فی گھنٹہ سے اوپر کیمرا تصویر لیتا ہے۔ اسپیڈ بریکر اور ٹکر گاڑی کو نقصان دیتے ہیں۔</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">کرین بلاؤ</string>
+    <string key="text.bumpOk">بریکر آرام سے پار</string>
+    <string key="text.fuelLow">پیٹرول ختم ہونے والا ہے! اگلے پمپ پر بائیں لین سے مڑیں</string>
+    <string key="car.5.name">فارمولا ون کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">گیم کی سب سے تیز گاڑی، اور سڑک کو گوند کی طرح پکڑتی ہے</string>
+    <string key="car.5.cons">نازک ہے، ہر ٹکر چبھتی ہے</string>
+  </city>
+</language>

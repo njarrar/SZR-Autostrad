@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">مون سون کی بارش</string>
+    <string key="card.tag">ممبئی کا چکر · 22 کلومیٹر</string>
+    <string key="card.name">ممبئی کا چکر</string>
+    <string key="card.text">گیٹ وے آف انڈیا، سی ایس ایم ٹی اسٹیشن، میرین ڈرائیو، چوپاٹی کا ساحل، سمندر میں حاجی علی اور سی لنک۔ بائیں چلیں اور آٹو والوں سے بچیں۔</string>
+    <string key="card.alt">میرین ڈرائیو پر کالا پیلا آٹو، ساتھ میں سمندر</string>
+    <string key="text.radio0">فلمی ایف ایم</string>
+    <string key="text.radio1">بمبئی بھنگڑا</string>
+    <string key="text.radio2">حاجی علی قوالی</string>
+    <string key="page.title">ممبئی کا چکر</string>
+    <string key="page.name">ممبئی کا چکر</string>
+    <string key="page.eyebrow">Mumbai · ممبئی</string>
+    <string key="page.alt">ممبئی کی سڑکوں پر ڈرائیونگ</string>
+    <string key="page.blurb">گیٹ وے آف انڈیا سے فورٹ کی پرانی پتھر کی عمارتوں اور سی ایس ایم ٹی اسٹیشن کے پاس سے، میرین ڈرائیو پر چوپاٹی تک، مالابار ہل پر چڑھ کر، سمندر میں حاجی علی کے پاس سے ورلی کے ٹاوروں اور سی لنک تک، اور شہر کے بھرے بیچ سے واپسی۔ بھارت میں بائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک ممبئی کی اصل جگہوں کے لگ بھگ ساتھ چلتی ہے۔ بھارت میں بائیں طرف چلتے ہیں، اس لیے آہستہ لین بائیں ہے۔ ہارن دینے سے آگے والی گاڑی جگہ دیتی ہے۔</string>
+    <string key="page.T_R1S">ممبئی کے مشہور مقامات میں سے سفر چنیں، گیٹ وے آف انڈیا سے حاجی علی اور سی لنک تک، اور منزل پر پہنچیں۔</string>
+    <string key="text.bumpSign">اسپیڈ بریکر</string>
+    <string key="text.rateTop">ایکدم جھکاس! ڈرائیونگ کا ہیرو!</string>
+    <string key="text.rateBad">چلے گا، مگر اور مشق کرو</string>
+    <string key="text.bumpHit">بریکر! دھیرے</string>
+    <string key="text.loadCity">ممبئی بن رہا ہے...</string>
+    <string key="text.currency">روپے</string>
+    <string key="text.walkFalafel">وڑا پاؤ! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">ناریل پانی! اب تیز چلو</string>
+    <string key="text.walkCoffee">کٹنگ چائے! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بیسٹ بس</string>
+    <string key="text.kidsRickshaw">آٹو</string>
+    <string key="car.0.name">مہندرا اسکارپیو</string>
+    <string key="car.0.sub">جیپ</string>
+    <string key="car.0.pros">مضبوط، اور ٹریفک اسے راستہ دیتا ہے</string>
+    <string key="car.0.cons">بھاری اور مڑنے میں سست</string>
+    <string key="car.1.name">کالی پیلی ٹیکسی</string>
+    <string key="car.1.sub">کالی پیلی ٹیکسی</string>
+    <string key="car.1.pros">سواری اٹھاتی ہے، مضبوط اور سستی</string>
+    <string key="car.1.cons">پرانی اور تیز نہیں</string>
+    <string key="car.2.name">آٹو رکشہ</string>
+    <string key="car.2.sub">تین پہیوں والا</string>
+    <string key="car.2.pros">ہر جگہ سے نکل جاتا ہے، پیٹرول کم پیتا ہے اور سواری اٹھاتا ہے</string>
+    <string key="car.2.cons">سست ہے، اور تیز موڑ پر جھک جاتا ہے</string>
+    <string key="car.3.name">ماروتی سوئفٹ</string>
+    <string key="car.3.sub">چھوٹی گاڑی</string>
+    <string key="car.3.pros">چھوٹی اور پھرتیلی، قریب سے گزرنے پر اضافی پوائنٹس</string>
+    <string key="car.3.cons">تیز رفتار پر زیادہ طاقت نہیں</string>
+    <string key="car.4.name">بیسٹ ڈبل ڈیکر</string>
+    <string key="car.4.sub">شہری بس</string>
+    <string key="car.4.pros">تیس سیٹیں یعنی زیادہ کرایہ، اور اوپر سے نظارہ</string>
+    <string key="car.4.cons">لمبی، اونچی اور لین بدلنے میں سست</string>
+    <string key="place.0">گیٹ وے آف انڈیا</string>
+    <string key="place.1">سی ایس ایم ٹی اسٹیشن</string>
+    <string key="place.2">راجابائی کلاک ٹاور</string>
+    <string key="place.3">وانکھیڑے اسٹیڈیم</string>
+    <string key="place.4">چوپاٹی</string>
+    <string key="place.5">انٹیلیا</string>
+    <string key="place.6">حاجی علی</string>
+    <string key="place.7">سی لنک</string>
+    <string key="place.8">ورلی</string>
+    <string key="text.mabrook">بدھائی ہو! +100</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سبز نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="page.T_R3S">90 کلومیٹر فی گھنٹہ سے اوپر کیمرا تصویر لیتا ہے۔ اسپیڈ بریکر اور ٹکر گاڑی کو نقصان دیتے ہیں۔</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">کرین بلاؤ</string>
+    <string key="text.bumpOk">بریکر آرام سے پار</string>
+    <string key="text.fuelLow">پیٹرول ختم ہونے والا ہے! اگلے پمپ پر بائیں لین سے مڑیں</string>
+    <string key="car.5.name">فارمولا ون کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">گیم کی سب سے تیز گاڑی، اور سڑک کو گوند کی طرح پکڑتی ہے</string>
+    <string key="car.5.cons">نازک ہے، ہر ٹکر چبھتی ہے</string>
+  </city>
+</language>

@@ -31,9 +31,13 @@ C.currency = T.currency;
 C.tour = { tryIt: S['tour.tryIt'], nice: S['tour.nice'], steps: C.tour.map((st, i) => ({ ...st, title: S[`tour.${i}.title`], keys: S[`tour.${i}.keys`], touch: S[`tour.${i}.touch`], body: S[`tour.${i}.body`] })) };
 C.cars.forEach((c, i) => Object.assign(c, { name: S[`car.${i}.name`], sub: S[`car.${i}.sub`], pros: S[`car.${i}.pros`], cons: S[`car.${i}.cons`] }));
 // road signs stay bilingual like the real ones; menus and the HUD use the chosen language
-const SIGN_AR = (LANGS.ar || LANGS[LANG]).s, SIGN_EN = (LANGS.en || LANGS[LANG]).s;
-// signs only carry Arabic and English, so the metre mark is Arabic only when the game is in Arabic
-const SIGN_UNIT = C.signs !== 'en' && LANG === 'ar' ? SIGN_AR['text.meters'] : 'm';
+// C.signs names the language on the top line: Arabic when unset, 'en' for English only, or a local code like 'fa' or 'bn'.
+// Latin script codes ('en', 'es') get one big line; any other script gets its line over a smaller English one.
+const SIGN_CODE = LANGS[C.signs || 'ar'] ? (C.signs || 'ar') : 'en';
+const SIGN_ONE = SIGN_CODE === 'en' || SIGN_CODE === 'es', SIGN_DIR = LANGS[SIGN_CODE].dir;
+const SIGN_AR = LANGS[SIGN_CODE].s, SIGN_EN = (LANGS.en || LANGS[LANG]).s;
+// the metre mark is Arabic only on Arabic signs in a game set to Arabic
+const SIGN_UNIT = SIGN_CODE === 'ar' && LANG === 'ar' ? SIGN_AR['text.meters'] : 'm';
 C.landmarks.forEach((lm, i) => Object.assign(lm, { name: S['place.' + i], ar: SIGN_AR['place.' + i], en: SIGN_EN['place.' + i] }));
 function switchLang(code) {
   if (code === LANG) return;
@@ -592,6 +596,9 @@ function canvasTex(w, h, draw, repeat) {
 }
 const FONT_AR = "'Lalezar', 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif";
 const FONT_BODY = "'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif";
+// the font for the local line of a road sign: Lalezar for Arabic script, the Bengali and Devanagari faces for the rest
+const FONT_SIGN = SIGN_DIR === 'rtl' ? FONT_AR : "'Noto Sans Bengali', 'Noto Sans Devanagari', 'Hind Siliguri', 'Mukta', " + FONT_BODY;
+const SIGN_WT = SIGN_DIR === 'rtl' ? '' : '700';
 
 // ---------- road ----------
 let roadMat = null;
@@ -1193,8 +1200,9 @@ function carParts(kind, body, extra, noWheels) {
     return { parts: P, lightParts: Lp, len: S.len, wid: S.wid, tailY: top - 0.15, wheelPos: S.wheelPos, roofY: ry, chmslZ: ge - S.rs * 0.55 };
   }
   if (kind === 'coaster' || kind === 'bus') {
-    const big = kind === 'bus';
-    const len = big ? 11.5 : 7.1, wid = big ? 2.52 : 2.08, bh = big ? 2.62 : 2.04, y0 = 0.44;
+    const big = kind === 'bus', deck = big && extra.deck;
+    // extra.deck makes a double decker, like the red buses of Mumbai
+    const len = big ? 11.5 : 7.1, wid = big ? 2.52 : 2.08, bh = deck ? 4.2 : big ? 2.62 : 2.04, y0 = 0.44;
     const bodyProf = [
       [-len / 2 + 0.18, y0], [len / 2 - 0.18, y0],
       ['q', len / 2 + 0.02, y0, len / 2, y0 + 0.35],
@@ -1210,7 +1218,8 @@ function carParts(kind, body, extra, noWheels) {
     for (let k = -2; k <= 2; k++) P.push(box(0x22262b, k * wid * 0.10, y0 + bh + 0.205, -0.3, 0.08, 0.015, len * 0.28));
     // Panoramic front windshield + rear window + individual framed side windows with black mullions
     P.push(box(GLASS, 0, y0 + bh * 0.62, -len / 2 + 0.05, wid * 0.90, bh * 0.40, 0.08, { rx: 0.10 }));
-    P.push(box(GLASS, 0, y0 + bh * 0.66, len / 2 - 0.03, wid * 0.84, bh * 0.32, 0.06));
+    P.push(box(GLASS, 0, y0 + bh * 0.66, len / 2 + (deck ? 0.1 : -0.03), wid * 0.84, bh * 0.32, 0.06));
+    if (deck) P.push(box(GLASS, 0, y0 + bh * 0.34, len / 2 + 0.1, wid * 0.8, bh * 0.18, 0.06));
     P.push(box(GLASS, 0, y0 + bh * 0.67, 0.18, wid - 0.01, bh * 0.33, len * 0.86));
     const nBay = big ? 7 : 5, bayL = (len * 0.82) / nBay;
     for (let k = 0; k <= nBay; k++) {
@@ -1221,13 +1230,27 @@ function carParts(kind, body, extra, noWheels) {
     P.push(box(0x101215, 0, y0 + bh * 0.86, -len / 2 + 0.06, wid * 0.68, 0.20, 0.07));
     Lp.push(box(0xffb830, 0, y0 + bh * 0.86, -len / 2 + 0.02, wid * 0.58, 0.12, 0.02));
     // Livery stripe + lower body trim + folding passenger door + front grille & twin-arm mirrors
-    P.push(box(extra.stripe, 0, y0 + bh * 0.33, 0, wid + 0.025, 0.24, len * 0.98));
-    P.push(box(extra.stripe, 0, y0 + bh * 0.23, 0, wid + 0.022, 0.06, len * 0.98));
+    if (deck) {
+      // the lower deck's windows, and the cream band between the decks
+      P.push(box(GLASS, 0, y0 + bh * 0.34, 0.18, wid - 0.01, bh * 0.2, len * 0.86));
+      for (let k = 0; k <= nBay; k++) P.push(box(TRIM, 0, y0 + bh * 0.34, -len * 0.40 + k * bayL, wid + 0.025, bh * 0.21, 0.08));
+      P.push(box(GLASS, 0, y0 + bh * 0.34, -len / 2 + 0.03, wid * 0.88, bh * 0.2, 0.06));
+      P.push(box(extra.stripe, 0, y0 + bh * 0.49, 0, wid + 0.025, 0.24, len * 0.98));
+    } else {
+      P.push(box(extra.stripe, 0, y0 + bh * 0.33, 0, wid + 0.025, 0.24, len * 0.98));
+      P.push(box(extra.stripe, 0, y0 + bh * 0.23, 0, wid + 0.022, 0.06, len * 0.98));
+    }
+    if (extra.art) {
+      // a painted bus: blocks of colour under the windows and a bright panel on the back
+      const A = extra.art;
+      for (let k = 0; k < 8; k++) P.push(box(A[k % A.length], 0, y0 + bh * 0.2, -len * 0.42 + k * len * 0.12, wid + 0.03, bh * 0.16, len * 0.1));
+      P.push(box(A[1 % A.length], 0, y0 + bh * 0.4, len / 2 + 0.01, wid * 0.8, bh * 0.2, 0.03));
+    }
     P.push(box(TRIM, 0, y0 + 0.12, 0, wid + 0.02, 0.22, len + 0.04));
     P.push(box(0x0d1014, 0, y0 + 0.38, -len / 2 - 0.01, wid * 0.54, 0.28, 0.04));
     P.push(box(CHROME, 0, y0 + 0.38, -len / 2 - 0.018, wid * 0.54, 0.03, 0.03));
     // Passenger folding door on the kerb side
-    P.push(box(GLASS, HAND * wid * 0.505, y0 + bh * 0.45, -len * 0.26, 0.03, bh * 0.68, 0.78));
+    P.push(box(GLASS, HAND * wid * 0.505, deck ? y0 + 1.0 : y0 + bh * 0.45, -len * 0.26, 0.03, deck ? 1.8 : bh * 0.68, 0.78));
     for (const s of [-1, 1]) {
       P.push(box(TRIM, s * (wid * 0.53), y0 + bh * 0.68, -len / 2 + 0.12, 0.16, 0.04, 0.22));
       P.push(box(TRIM, s * (wid * 0.58), y0 + bh * 0.58, -len / 2 - 0.02, 0.12, 0.28, 0.08));
@@ -1277,6 +1300,96 @@ function carParts(kind, body, extra, noWheels) {
     const wp = wheels(len * 0.98, wid - 0.06, 0.36, P, 0.33, noWheels); lights(len, wid, y0 + 0.46, 0.26, false);
     return { parts: P, lightParts: Lp, len, wid, tailY: y0 + 0.46, wheelPos: wp, roofY: y0 + bh, chmslZ: len / 2 + 0.08 };
   }
+  if (kind === 'rickshaw') {
+    // the three wheeled auto rickshaw of Karachi, Dhaka and Mumbai: a small tub on three wheels, a canopy over the top,
+    // one headlight on the nose and the driver up front; extra.roof is the canopy, extra.cage the green bars of a Dhaka CNG
+    const len = 2.7, wid = 1.36, y0 = 0.24, r = 0.21, f = -len / 2, b = len / 2, roofCol = extra.roof || 0x141517;
+    const tub = [[f + 0.42, y0], [b - 0.08, y0], ['q', b + 0.02, y0, b, y0 + 0.14], [b, y0 + 0.66], [b - 0.08, y0 + 0.7], [f + 0.78, y0 + 0.7], [f + 0.62, y0 + 0.32], ['q', f + 0.55, y0, f + 0.42, y0]];
+    P.push({ g: extrudeProfile(tub, wid, 0.05, 3), c: body });
+    // the nose: a narrow cowl that rises to the windscreen, with the headlight and the mudguard over the front wheel
+    const nose = [[f + 0.02, y0 + 0.28], [f + 0.8, y0 + 0.28], [f + 0.8, y0 + 1.02], [f + 0.36, y0 + 1.02], ['q', f + 0.06, y0 + 0.9, f + 0.02, y0 + 0.28]];
+    P.push({ g: extrudeProfile(nose, wid * 0.62, 0.05, 3), c: body });
+    P.push({ g: extrudeProfile([[f - 0.02, r + 0.12], [f + 0.5, r + 0.12], ['q', f + 0.46, r + 0.32, f + 0.24, r + 0.34], ['q', f + 0.0, r + 0.32, f - 0.02, r + 0.12]], 0.2, 0.02, 2), c: body });
+    if (extra.stripe) for (const s of [-1, 1]) P.push(box(extra.stripe, s * (wid / 2 + 0.005), y0 + 0.5, 0.55, 0.02, 0.1, len * 0.5));
+    P.push(box(GLASS, 0, y0 + 1.32, f + 0.44, wid * 0.84, 0.62, 0.04, { rx: -0.12 }));
+    P.push(box(TRIM, 0, y0 + 1.02, f + 0.56, wid * 0.86, 0.06, 0.34));
+    // the canopy: a curved top on four thin posts, its sides rolled down at the back
+    const canopy = [[f + 0.36, y0 + 1.62], [b - 0.02, y0 + 1.62], [b + 0.02, y0 + 1.72], ['q', b - 0.2, y0 + 1.92, (f + b) / 2, y0 + 1.94], ['q', f + 0.5, y0 + 1.9, f + 0.36, y0 + 1.62]];
+    P.push({ g: extrudeProfile(canopy, wid + 0.04, 0.04, 3), c: roofCol });
+    P.push(box(roofCol, 0, y0 + 1.22, b - 0.02, wid + 0.02, 0.86, 0.05));
+    for (const s of [-1, 1]) {
+      P.push(box(roofCol, s * (wid / 2 + 0.01), y0 + 1.3, b - 0.32, 0.03, 0.66, 0.6));
+      P.push(box(TRIM, s * (wid / 2 - 0.03), y0 + 1.15, f + 0.82, 0.04, 0.95, 0.04));
+      P.push(box(TRIM, s * (wid / 2 - 0.03), y0 + 1.15, 0.38, 0.04, 0.95, 0.04));
+      if (extra.cage) for (let k = 0; k < 7; k++) P.push(box(extra.cage, s * (wid / 2 + 0.005), y0 + 1.16, f + 0.9 + k * 0.17, 0.03, 0.9, 0.03));
+      if (extra.cage) P.push(box(extra.cage, s * (wid / 2 + 0.005), y0 + 0.98, -0.05, 0.03, 0.03, 1.2));
+      // a mirror on a stalk off the nose
+      P.push(box(TRIM, s * 0.42, y0 + 1.1, f + 0.4, 0.3, 0.03, 0.03, { rz: s * 0.3 }));
+      P.push(box(CHROME, s * 0.58, y0 + 1.2, f + 0.4, 0.1, 0.12, 0.03));
+    }
+    // the back seat, the driver on his bench with his hands on the bars
+    P.push(box(0x2a1e18, 0, y0 + 0.86, b - 0.42, wid * 0.9, 0.2, 0.5));
+    P.push(box(0x2a1e18, 0, y0 + 1.2, b - 0.16, wid * 0.9, 0.5, 0.12, { rx: -0.12 }));
+    P.push(box(0x2a1e18, 0, y0 + 0.82, f + 1.06, 0.5, 0.14, 0.4));
+    P.push(box(0xe8e2d0, 0, y0 + 1.16, f + 1.06, 0.4, 0.5, 0.26));
+    P.push({ g: BALL_G, c: 0x7a5236, x: 0, y: y0 + 1.52, z: f + 1.04, sx: 0.12, sy: 0.14, sz: 0.13 });
+    P.push({ g: BALL_G, c: 0x141414, x: 0, y: y0 + 1.6, z: f + 1.08, sx: 0.125, sy: 0.08, sz: 0.13 });
+    P.push(box(TRIM, 0, y0 + 1.06, f + 0.82, 0.62, 0.03, 0.03));
+    // the back panel, its plate and two small tail lights
+    P.push(box(TRIM, 0, y0 + 0.1, b + 0.02, wid * 0.96, 0.12, 0.08));
+    for (const s of [-1, 1]) Lp.push(box(TAIL, s * wid * 0.36, y0 + 0.46, b + 0.02, 0.16, 0.09, 0.03));
+    Lp.push({ g: HUB_G, c: HEAD, x: 0, y: y0 + 0.72, z: f + 0.04, rx: Math.PI / 2, sx: 0.09, sy: 0.3, sz: 0.09 });
+    P.push({ g: HUB_G, c: CHROME, x: 0, y: y0 + 0.72, z: f + 0.06, rx: Math.PI / 2, sx: 0.11, sy: 0.25, sz: 0.11 });
+    for (const s of [-1, 1]) Lp.push(box(0xffa822, s * 0.2, y0 + 0.9, f + 0.06, 0.05, 0.04, 0.03));
+    // one wheel in front, two at the back
+    const wp = [{ x: 0, y: r, z: f + 0.26, r, xx: 1, zx: -1 }];
+    for (const xx of [-1, 1]) wp.push({ x: xx * (wid / 2 - 0.1), y: r, z: b - 0.5, r, xx, zx: 1 });
+    if (!noWheels) for (const w of wp) wheelPartsAt(w.x, w.y, w.z, w.r, w.xx, w.zx, P);
+    return { parts: P, lightParts: Lp, len, wid, tailY: y0 + 0.46, wheelPos: wp, roofY: y0 + 1.9 };
+  }
+  if (kind === 'classic') {
+    // a 1950s American car, still running in Havana: long and low, tail fins, chrome on every edge and two tone paint
+    const len = 5.2, wid = 1.96, y0 = 0.3, f = -len / 2, b = len / 2, roofCol = extra.roof != null ? extra.roof : body;
+    const prof = [[f + 0.14, y0], [b - 0.12, y0], ['q', b + 0.02, y0, b, y0 + 0.2], [b, y0 + 0.62], [b - 0.04, y0 + 0.9], [b - 0.95, y0 + 0.76],
+      [f + 0.4, y0 + 0.74], ['q', f + 0.03, y0 + 0.72, f, y0 + 0.5], [f, y0 + 0.2], ['q', f, y0, f + 0.14, y0]];
+    P.push({ g: taper(extrudeProfile(prof, wid, 0.08, 3), y0 + 0.35, y0 + 0.9, 0.06, wid), c: body });
+    // the round fenders over each wheel, the side spear in the second colour and its chrome edge
+    for (const s of [-1, 1]) {
+      P.push(box(roofCol, s * (wid / 2 + 0.006), y0 + 0.42, 0.2, 0.02, 0.12, len * 0.62));
+      P.push(box(CHROME, s * (wid / 2 + 0.012), y0 + 0.49, 0.2, 0.02, 0.025, len * 0.64));
+      P.push(box(CHROME, s * (wid / 2 + 0.012), y0 + 0.35, 0.2, 0.02, 0.025, len * 0.62));
+      P.push(box(CHROME, s * (wid / 2 - 0.02), y0 + 0.74, 0, 0.03, 0.025, len * 0.94));
+      P.push(box(CHROME, s * (wid * 0.53), y0 + 0.62, f + 1.9, 0.03, 0.04, 0.14));
+    }
+    // a wraparound windshield, a thin chrome frame and the roof in the second colour
+    const gb = f + 1.7, ge = b - 1.35, gy = y0 + 0.74, ry = y0 + 1.3;
+    P.push({ g: taper(extrudeProfile([[gb, gy], [ge, gy], [ge - 0.32, ry], [gb + 0.42, ry]], wid * 0.88, 0.03, 2), gy, ry, 0.16, wid * 0.88), c: GLASS });
+    P.push({ g: extrudeProfile([[gb + 0.4, ry - 0.02], [ge - 0.3, ry - 0.02], [ge - 0.36, ry + 0.06], [gb + 0.46, ry + 0.06]], wid * 0.76, 0.03, 2), c: roofCol });
+    for (const s of [-1, 1]) {
+      P.push(box(roofCol, s * wid * 0.4, (gy + ry) / 2, ge - 0.2, 0.06, ry - gy, 0.36, { rx: 0.5, rz: -s * 0.1 }));
+      P.push(box(CHROME, s * wid * 0.42, (gy + ry) / 2, gb + 0.22, 0.03, ry - gy, 0.04, { rx: -0.6, rz: -s * 0.1 }));
+      P.push(box(CHROME, s * wid * 0.4, (gy + ry) / 2, (gb + ge) / 2 + 0.1, 0.03, ry - gy, 0.04, { rz: -s * 0.1 }));
+    }
+    P.push(box(0x2a1e18, 0, y0 + 0.86, (gb + ge) / 2 + 0.25, wid * 0.8, 0.28, 0.5));
+    P.push(box(0x2a1e18, 0, y0 + 0.86, (gb + ge) / 2 - 0.55, wid * 0.8, 0.28, 0.4));
+    // the big chrome mouth: a grille across the nose, a heavy bumper with two bullets, round headlights in hoods
+    P.push(box(0x0d0f12, 0, y0 + 0.42, f - 0.01, wid * 0.78, 0.22, 0.04));
+    for (let k = -1; k <= 1; k++) P.push(box(CHROME, 0, y0 + 0.42 + k * 0.07, f - 0.025, wid * 0.8, 0.02, 0.03));
+    P.push(box(CHROME, 0, y0 + 0.2, f - 0.06, wid + 0.06, 0.13, 0.12));
+    P.push(box(CHROME, 0, y0 + 0.2, b + 0.06, wid + 0.06, 0.13, 0.12));
+    for (const s of [-1, 1]) {
+      P.push({ g: BALL_G, c: CHROME, x: s * 0.32, y: y0 + 0.24, z: f - 0.14, sx: 0.07, sy: 0.07, sz: 0.09 });
+      P.push({ g: HUB_G, c: CHROME, x: s * wid * 0.38, y: y0 + 0.58, z: f + 0.02, rx: Math.PI / 2, sx: 0.13, sy: 0.3, sz: 0.13 });
+      Lp.push({ g: HUB_G, c: HEAD, x: s * wid * 0.38, y: y0 + 0.58, z: f - 0.01, rx: Math.PI / 2, sx: 0.1, sy: 0.12, sz: 0.1 });
+      // round red tail lights set in the ends of the fins
+      Lp.push({ g: HUB_G, c: TAIL, x: s * wid * 0.42, y: y0 + 0.7, z: b - 0.01, rx: Math.PI / 2, sx: 0.08, sy: 0.12, sz: 0.08 });
+      P.push({ g: HUB_G, c: CHROME, x: s * wid * 0.42, y: y0 + 0.7, z: b - 0.03, rx: Math.PI / 2, sx: 0.1, sy: 0.1, sz: 0.1 });
+      Lp.push(box(TAIL, s * wid * 0.36, y0 + 0.44, b + 0.01, 0.22, 0.06, 0.03));
+    }
+    P.push(box(CHROME, 0, y0 + 0.78, f + 0.6, 0.06, 0.08, 0.3));
+    const wp = wheels(len * 0.98, wid - 0.1, 0.36, P, 0.3, noWheels);
+    return { parts: P, lightParts: Lp, len, wid, tailY: y0 + 0.44, wheelPos: wp, roofY: ry + 0.06, chmslZ: ge - 0.3 };
+  }
   if (kind === 'truck') {
     const len = 8.6, wid = 2.46, y0 = 0.54;
     // Sculpted cab + aerodynamic rooftop wind fairing
@@ -1304,6 +1417,16 @@ function carParts(kind, body, extra, noWheels) {
     for (const s of [-0.22, 0.22]) P.push(box(CHROME, s * wid, y0 + 1.62, len / 2 + 0.02, 0.04, 2.95, 0.04));
     for (const s of [-1, 1]) Lp.push(box(0xff2216, s * wid * 0.46, y0 + 3.12, len / 2 + 0.02, 0.12, 0.06, 0.03));
     P.push(box(TRIM, 0, y0 - 0.04, 0, wid * 0.72, 0.32, len - 0.35));
+    if (extra.art) {
+      // a painted Pakistani truck: a tall carved crown over the cab, bright panels down the body and chains under the bumper
+      const A = extra.art, cz = -len / 2 + 1.1;
+      P.push(box(A[0], 0, y0 + 3.3, cz, wid * 0.96, 0.9, 0.16, { rx: -0.25 }));
+      for (let k = -2; k <= 2; k++) P.push(box(A[(k + 7) % A.length], k * wid * 0.19, y0 + 3.55, cz - 0.12, wid * 0.16, 0.36, 0.06, { rx: -0.25 }));
+      for (let k = 0; k < 7; k++) for (const row of [0, 1, 2]) P.push(box(A[(k + row) % A.length], 0, y0 + 0.75 + row * 0.95, cZ - cL * 0.42 + k * cL * 0.14, wid + 0.05, 0.8, cL * 0.12));
+      P.push(box(A[1 % A.length], 0, y0 + 1.62, len / 2 + 0.03, wid * 0.9, 2.6, 0.03));
+      P.push(box(A[2 % A.length], 0, y0 + 2.4, len / 2 + 0.04, wid * 0.6, 0.6, 0.03));
+      for (let k = -4; k <= 4; k++) P.push(box(CHROME, k * wid * 0.1, y0 - 0.1, -len / 2 - 0.05, 0.03, 0.3, 0.03));
+    }
     const wp = wheels(len, wid - 0.08, 0.50, P, null, noWheels); lights(len, wid, y0 + 0.48, 0.32, false);
     return { parts: P, lightParts: Lp, len, wid, tailY: y0 + 0.48, wheelPos: wp };
   }
@@ -2073,8 +2196,9 @@ function signTexture(ar, en, sub, color) {
     g.strokeStyle = '#ffffff'; g.lineWidth = 10; g.strokeRect(14, 14, w - 28, h - 28);
     g.fillStyle = '#ffffff'; g.textAlign = 'center';
     // signs: 'en' cities write the English name big, with no Arabic line
-    if (C.signs === 'en') { g.font = `700 92px ${FONT_BODY}`; while (g.measureText(en).width > w - 80) g.font = g.font.replace(/\d+px/, (m) => (parseInt(m, 10) - 4) + 'px'); g.fillText(en, w / 2, 190); }
-    else { g.direction = 'rtl'; g.font = `110px ${FONT_AR}`; g.fillText(ar, w / 2, 150); g.direction = 'ltr'; g.font = `600 58px ${FONT_BODY}`; g.fillText(en, w / 2, 235); }
+    const fit = (t, z, wt, font, max) => { g.font = `${wt} ${z}px ${font}`; while (z > 24 && g.measureText(t).width > max) { z -= 4; g.font = `${wt} ${z}px ${font}`; } };
+    if (SIGN_ONE) { fit(ar, 92, 700, FONT_BODY, w - 80); g.fillText(ar, w / 2, 190); }
+    else { g.direction = SIGN_DIR; fit(ar, SIGN_DIR === 'rtl' ? 110 : 92, SIGN_WT, FONT_SIGN, w - 80); g.fillText(ar, w / 2, 150); g.direction = 'ltr'; fit(en, 58, 600, FONT_BODY, w - 80); g.fillText(en, w / 2, 235); }
     g.direction = 'ltr'; g.font = `500 48px ${FONT_BODY}`; g.fillText(sub, w / 2, 310);
   });
 }
@@ -2122,8 +2246,8 @@ function addStopSign(sStop, dir) {
     const ar = SIGN_AR['text.paxAhead'], en = SIGN_EN['text.paxAhead'], far = '200 ' + (SIGN_UNIT);
     const fit = (txt, size, wt, font, max) => { let z = size; g.font = `${wt} ${z}px ${font}`; while (z > 18 && g.measureText(txt).width > max) { z -= 2; g.font = `${wt} ${z}px ${font}`; } };
     g.fillStyle = '#ffffff'; g.textAlign = 'center';
-    if (C.signs === 'en') { fit(en, 56, 700, FONT_BODY, 300); g.fillText(en, 334, 120); }
-    else { g.direction = 'rtl'; fit(ar, 66, '', FONT_AR, 300); g.fillText(ar, 334, 100); g.direction = 'ltr'; fit(en, 36, 600, FONT_BODY, 300); g.fillText(en, 334, 150); }
+    if (SIGN_ONE) { fit(ar, 56, 700, FONT_BODY, 300); g.fillText(ar, 334, 120); }
+    else { g.direction = SIGN_DIR; fit(ar, SIGN_DIR === 'rtl' ? 66 : 54, SIGN_WT, FONT_SIGN, 300); g.fillText(ar, 334, 100); g.direction = 'ltr'; fit(en, 36, 600, FONT_BODY, 300); g.fillText(en, 334, 150); }
     g.direction = 'ltr'; fit(far, 40, 600, FONT_BODY, 300); g.fillText(far, 334, 205);
   });
   const g = new THREE.Group();
@@ -2145,8 +2269,8 @@ function brownTexture(ar, en, arrow) {
     g.beginPath(); g.moveTo(-44, -13); g.lineTo(10, -13); g.lineTo(10, -40); g.lineTo(50, 0); g.lineTo(10, 40); g.lineTo(10, 13); g.lineTo(-44, 13); g.closePath(); g.fill(); g.restore();
     const fit = (txt, size, wt, font, max) => { let z = size; g.font = `${wt} ${z}px ${font}`; while (z > 18 && g.measureText(txt).width > max) { z -= 2; g.font = `${wt} ${z}px ${font}`; } };
     g.textAlign = 'center';
-    if (C.signs === 'en') { fit(en, 60, 700, FONT_BODY, 330); g.fillText(en, 318, 150); }
-    else { g.direction = 'rtl'; fit(ar, 78, '', FONT_AR, 330); g.fillText(ar, 318, 118); g.direction = 'ltr'; fit(en, 40, 600, FONT_BODY, 330); g.fillText(en, 318, 190); }
+    if (SIGN_ONE) { fit(ar, 60, 700, FONT_BODY, 330); g.fillText(ar, 318, 150); }
+    else { g.direction = SIGN_DIR; fit(ar, SIGN_DIR === 'rtl' ? 78 : 60, SIGN_WT, FONT_SIGN, 330); g.fillText(ar, 318, 118); g.direction = 'ltr'; fit(en, 40, 600, FONT_BODY, 330); g.fillText(en, 318, 190); }
   });
 }
 function addBrownSign(lm, dir) {
@@ -2884,7 +3008,7 @@ LB.mall = (g, lm) => {
   g.add(mesh(new THREE.BoxGeometry(176, 24, 94), lam(lm.color || 0xf0e9dc), 0, 12, 0));
   g.add(mesh(new THREE.BoxGeometry(180, 2.2, 98), lam(0xd8cfc0), 0, 24.5, 0));
   g.add(mesh(new THREE.BoxGeometry(68, 7, 54), lam(0x8fb2c9, { emissive: 0x162a3a }), 0, 27.5, 0));
-  const t = canvasTex(1024, 200, (c, w, h) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); c.fillStyle = lm.ink || '#7a1f2b'; c.textAlign = 'center'; c.font = C.signs === 'en' ? `700 110px ${FONT_BODY}` : `120px ${FONT_AR}`; c.fillText(C.signs === 'en' ? lm.en : lm.ar, w / 2, 145); });
+  const t = canvasTex(1024, 200, (c, w, h) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); c.fillStyle = lm.ink || '#7a1f2b'; c.textAlign = 'center'; c.font = SIGN_ONE ? `700 110px ${FONT_BODY}` : `${SIGN_WT} ${SIGN_DIR === 'rtl' ? 120 : 100}px ${FONT_SIGN}`; c.direction = SIGN_DIR; c.fillText(lm.ar, w / 2, 145); });
   const p = mesh(new THREE.PlaneGeometry(62, 12.5), new THREE.MeshBasicMaterial({ map: t }), 0, 15.5, 47.3); g.add(p);
   if (lm.ski) { const sk = mesh(new THREE.BoxGeometry(82, 24, 400), lam(0xd0d7de), 120, 32, 0); sk.rotation.x = 0.12; g.add(sk); }
 };
@@ -3394,9 +3518,631 @@ LB.mineDump = (g) => {
   g.add(mesh(new THREE.CylinderGeometry(40, 70, 25, 10), side, 140, 12.5, -80));
 };
 
+// ---------- shared shapes for the South Asian, Iranian and Cuban cities ----------
+// a half sphere; tall > 1 stretches it up into the pointed onion of a Mughal dome
+function domeMesh(r, m, x, y, z, tall) { const d = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); d.position.set(x, y, z); d.scale.y = tall || 1; return d; }
+// a pointed arch set into a wall: a dark slot with a pointed top, facing +z
+function archSlot(g, m, x, y, z, w, h) { g.add(mesh(new THREE.BoxGeometry(w, h, 0.6), m, x, y + h / 2, z)); const top = mesh(new THREE.ConeGeometry(w * 0.72, w * 0.75, 4), m, x, y + h + w * 0.3, z); top.rotation.y = Math.PI / 4; top.scale.z = 0.3; g.add(top); }
+// a chhatri: a small dome on four posts, sitting on palace roofs from Karachi to Mumbai
+function chhatri(g, m, x, y, z, r) { for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(mesh(CYL(r * 0.1, r * 0.1, r * 1.3, 6), m, x + a * r * 0.7, y + r * 0.65, z + b * r * 0.7)); g.add(mesh(new THREE.BoxGeometry(r * 2, r * 0.2, r * 2), m, x, y + r * 1.35, z)); g.add(domeMesh(r * 0.85, m, x, y + r * 1.45, z, 1.2)); }
+// a clock face on each side of a square tower of width w at height y
+function clockFaces(g, x, y, z, w) { const face = lam(0xf4f0e2, { emissive: 0x2a2820 }), hand = lam(0x1c1a17); for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2, dx = Math.sin(a) * (w / 2 + 0.05), dz = Math.cos(a) * (w / 2 + 0.05); const f = mesh(CYL(w * 0.32, w * 0.32, 0.2, 20), face, x + dx, y, z + dz); f.rotation.set(Math.PI / 2, 0, 0); f.rotateZ(-a); g.add(f); const hd = mesh(new THREE.BoxGeometry(0.25, w * 0.26, 0.1), hand, x + dx * 1.01, y + w * 0.08, z + dz * 1.01); hd.rotation.y = a; g.add(hd); } }
+function camel(g, x, z, yaw, k, saddle) {
+  // a camel for rides on the beach, with a bright saddle cloth
+  const coat = lam(0xc49a62), dark = lam(0x7a5636), cloth = lam(saddle || 0xc8102e), s = k || 1, gr = new THREE.Group();
+  gr.add(mesh(new THREE.BoxGeometry(0.8, 0.8, 1.9), coat, 0, 1.9, 0));
+  gr.add(mesh(new THREE.SphereGeometry(0.55, 10, 8), coat, 0, 2.45, 0.1));
+  gr.add(mesh(new THREE.BoxGeometry(0.9, 0.2, 1.1), cloth, 0, 2.95, 0.1));
+  for (const [lx, lz] of [[-0.28, -0.7], [0.28, -0.7], [-0.28, 0.7], [0.28, 0.7]]) gr.add(mesh(CYL(0.08, 0.1, 1.6, 5), coat, lx, 0.8, lz));
+  const neck = mesh(CYL(0.15, 0.24, 1.3, 6), coat, 0, 2.2, -1.15); neck.rotation.x = 0.7; gr.add(neck);
+  gr.add(mesh(new THREE.BoxGeometry(0.3, 0.32, 0.7), coat, 0, 2.55, -1.65));
+  gr.add(mesh(new THREE.BoxGeometry(0.06, 0.06, 0.06), dark, 0.12, 2.65, -1.8));
+  gr.position.set(x, 0, z); gr.rotation.y = yaw; gr.scale.setScalar(s); g.add(gr);
+}
+function palmTree(g, x, z, h) {
+  const trunk = lam(0x8a6a48), leaf = lam(0x4f7f3a);
+  g.add(mesh(CYL(0.25, 0.35, h, 6), trunk, x, h / 2, z));
+  for (let k = 0; k < 7; k++) { const f = mesh(new THREE.BoxGeometry(0.5, 0.1, 4), leaf, x, h, z); f.rotation.y = k * Math.PI * 2 / 7; f.rotateX(0.35); f.translateZ(1.8); g.add(f); }
+}
+
+// ---------- Karachi ----------
+LB.mazar = (g) => {
+  // Mazar-e-Quaid: the white marble tomb on its hill, tall pointed arches on every face and a great dome on top
+  const marble = lam(0xf6f4ee), shade = lam(0x5a6470), grass = lam(0x6f9a3e), path = lam(0xd8d0c0);
+  g.add(mesh(new THREE.BoxGeometry(190, 0.6, 190), grass, 0, 0.3, 0));
+  g.add(mesh(new THREE.BoxGeometry(12, 0.7, 95), path, 0, 0.4, 50));
+  for (let k = 0; k < 6; k++) g.add(mesh(new THREE.BoxGeometry(3, 0.3, 3), lam(0x3f86a8, { emissive: 0x0d2a3a }), 0, 0.8, 30 + k * 10));
+  g.add(mesh(new THREE.BoxGeometry(86, 4, 86), path, 0, 2, 0));
+  g.add(mesh(new THREE.BoxGeometry(70, 4, 70), marble, 0, 6, 0));
+  g.add(mesh(new THREE.BoxGeometry(48, 28, 48), marble, 0, 22, 0));
+  for (let k = 0; k < 4; k++) {
+    const f = new THREE.Group(); f.rotation.y = k * Math.PI / 2; g.add(f);
+    archSlot(f, shade, 0, 9, 24.1, 12, 15);
+    for (const s of [-1, 1]) archSlot(f, shade, s * 15, 14, 24.1, 4, 7);
+  }
+  g.add(mesh(CYL(19, 21, 6, 32), marble, 0, 39, 0));
+  g.add(domeMesh(19, marble, 0, 42, 0, 1.25));
+  g.add(mesh(CYL(0.4, 1.2, 8, 8), lam(0xd8d0c0), 0, 69, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.empressMarket = (g) => {
+  // Empress Market: the long stone market hall from 1889 with its tall clock tower in the middle
+  const stone = lam(0xd2b47e), dark = lam(0x8a6a44), roof = lam(0x8a7058);
+  g.add(mesh(new THREE.BoxGeometry(80, 13, 34), stone, 0, 6.5, 0));
+  for (let x = -36; x <= 36; x += 6) archSlot(g, dark, x, 2, 17.1, 2.4, 5);
+  const r = mesh(new THREE.CylinderGeometry(0.1, 20, 9, 4), roof, 0, 17.5, 0); r.rotation.y = Math.PI / 4; r.scale.set(2.8, 1, 1); g.add(r);
+  g.add(mesh(new THREE.BoxGeometry(11, 46, 11), stone, 0, 23, 12));
+  clockFaces(g, 0, 38, 12, 11);
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(mesh(new THREE.ConeGeometry(0.9, 6, 6), stone, a * 5, 49, 12 + b * 5));
+  const sp = mesh(new THREE.ConeGeometry(6.5, 14, 4), roof, 0, 53, 12); sp.rotation.y = Math.PI / 4; g.add(sp);
+  // stalls and umbrellas out front
+  for (let k = 0; k < 8; k++) g.add(mesh(new THREE.ConeGeometry(2.6, 1.2, 8), lam([0xc8102e, 0x1f6b3a, 0xf2c400, 0x1f4e9c][k % 4]), -28 + k * 8, 3, 26));
+};
+LB.frereHall = (g) => {
+  // Frere Hall: a Venetian Gothic hall in pale yellow and grey stone, its square tower over shady lawns
+  const stone = lam(0xe0cfa8), grey = lam(0x9a9a92), dark = lam(0x5a5048), grass = lam(0x5f8f3a);
+  g.add(mesh(new THREE.BoxGeometry(130, 0.5, 110), grass, 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(46, 14, 22), stone, 0, 7, 0));
+  for (const y of [4.5, 9.5]) g.add(mesh(new THREE.BoxGeometry(46.4, 0.6, 22.4), grey, 0, y, 0));
+  for (let x = -20; x <= 20; x += 5) archSlot(g, dark, x, 1.5, 11.1, 2, 3.4);
+  for (let x = -20; x <= 20; x += 5) archSlot(g, dark, x, 6.2, 11.1, 1.6, 2.6);
+  const roof = mesh(new THREE.CylinderGeometry(0.1, 14, 7, 4), lam(0x6b5a4a), 0, 17.5, 0); roof.rotation.y = Math.PI / 4; roof.scale.set(2.2, 1, 1.1); g.add(roof);
+  g.add(mesh(new THREE.BoxGeometry(9, 30, 9), stone, 0, 15, 12));
+  for (const y of [10, 20]) g.add(mesh(new THREE.BoxGeometry(9.4, 0.6, 9.4), grey, 0, y, 12));
+  archSlot(g, dark, 0, 22, 16.6, 2.4, 4);
+  const t = mesh(new THREE.ConeGeometry(6.6, 9, 4), lam(0x6b5a4a), 0, 34.5, 12); t.rotation.y = Math.PI / 4; g.add(t);
+  for (const [x, z] of [[-50, 30], [-40, -35], [45, 35], [55, -30], [-60, 0], [62, 4]]) { g.add(mesh(CYL(0.6, 0.9, 6, 6), lam(0x5a4632), x, 3, z)); g.add(mesh(new THREE.SphereGeometry(6, 10, 8), lam(0x3f6b2f), x, 8, z)); }
+};
+LB.mohatta = (g) => {
+  // Mohatta Palace: pink Jodhpur stone, arched windows, a dome in the middle and little domed pavilions at the corners
+  const pink = lam(0xd89a7e), light = lam(0xe8b8a0), dark = lam(0x6a4a40);
+  g.add(mesh(new THREE.BoxGeometry(44, 16, 30), pink, 0, 8, 0));
+  g.add(mesh(new THREE.BoxGeometry(45, 0.8, 31), light, 0, 8, 0));
+  for (let x = -18; x <= 18; x += 6) { archSlot(g, dark, x, 1.5, 15.1, 2.4, 4); archSlot(g, dark, x, 9.5, 15.1, 2, 3.2); }
+  g.add(mesh(new THREE.BoxGeometry(46, 1, 32), light, 0, 16.4, 0));
+  g.add(mesh(CYL(5.5, 6, 4, 16), pink, 0, 19, 0));
+  g.add(domeMesh(5.5, light, 0, 21, 0, 1.3));
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) chhatri(g, light, a * 19, 16.9, b * 12, 2.6);
+  g.add(mesh(new THREE.BoxGeometry(80, 0.4, 70), lam(0x6f9a3e), 0, 0.2, 0));
+};
+LB.teenTalwar = (g) => {
+  // Teen Talwar: three white swords standing up from a roundabout in Clifton
+  const white = lam(0xf4f4f0), stone = lam(0xd8d0c0), grass = lam(0x6f9a3e);
+  g.add(mesh(CYL(22, 22, 0.6, 30), grass, 0, 0.3, 0));
+  g.add(mesh(new THREE.BoxGeometry(10, 3, 10), stone, 0, 1.5, 0));
+  for (let k = 0; k < 3; k++) {
+    const a = k * Math.PI * 2 / 3, x = Math.sin(a) * 2.6, z = Math.cos(a) * 2.6, sw = new THREE.Group();
+    sw.add(mesh(new THREE.BoxGeometry(1.4, 24, 0.4), white, 0, 15, 0));
+    const tip = mesh(new THREE.ConeGeometry(0.99, 2.4, 4), white, 0, 28.2, 0); tip.rotation.y = Math.PI / 4; tip.scale.z = 0.3; sw.add(tip);
+    sw.add(mesh(new THREE.BoxGeometry(4.2, 0.7, 0.9), white, 0, 3.4, 0));
+    sw.add(mesh(CYL(0.45, 0.45, 2.8, 8), white, 0, 1.6, 0));
+    sw.position.set(x, 1, z); sw.rotation.y = a; sw.rotation.z = Math.sin(a) * 0.06; sw.rotation.x = -Math.cos(a) * 0.06; g.add(sw);
+  }  g.scale.setScalar(1.6);
+};
+LB.bahriaIcon = (g) => {
+  // Bahria Icon Tower: the tallest building in Pakistan, a slim glass tower that narrows as it climbs, by the sea at Clifton
+  const gm = windowMaterial(C.look.windows, true); gm.color.set(0x7fa9c8);
+  g.add(mesh(new THREE.BoxGeometry(70, 16, 50), lam(0xd8d2c4), 0, 8, 0));
+  g.add(mesh(new THREE.CylinderGeometry(15, 20, 190, 8), gm, 0, 111, -6));
+  g.add(mesh(new THREE.CylinderGeometry(9, 15, 50, 8), gm, 0, 231, -6));
+  g.add(mesh(new THREE.CylinderGeometry(0.6, 9, 22, 8), lam(0xc8d4dc), 0, 267, -6));
+  const m2 = windowMaterial(C.look.windows, true); m2.color.set(0x9ab8cc);
+  g.add(mesh(new THREE.CylinderGeometry(11, 13, 120, 8), m2, 34, 76, 6));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.seaView = (g) => {
+  // Sea View: the long beach of Clifton, camel rides, food stalls with bright awnings and families at the water
+  const sand = lam(0xe8d5a8), wet = lam(0xc9b48a);
+  g.add(mesh(new THREE.BoxGeometry(320, 0.5, 120), sand, 0, 0.25, -30));
+  g.add(mesh(new THREE.BoxGeometry(320, 0.3, 26), wet, 0, 0.2, -95));
+  for (const [x, z, a, c] of [[-30, -40, 0.4, 0xc8102e], [-18, -55, 2.2, 0xf2c400], [8, -38, 1.2, 0x1f6b3a], [30, -60, 3.6, 0x1f4e9c], [52, -45, 0.9, 0xe83e8c]]) camel(g, x, z, a, 1.15, c);
+  for (let k = 0; k < 7; k++) {
+    const x = -70 + k * 22, c = [0xc8102e, 0x1f6b3a, 0xf2c400, 0x1f4e9c, 0xe83e8c][k % 5];
+    g.add(mesh(new THREE.BoxGeometry(6, 2.6, 4), lam(0xe8e2d6), x, 1.3, 8));
+    g.add(mesh(new THREE.BoxGeometry(7, 0.3, 5.2), lam(c), x, 3.2, 8.4));
+  }
+  for (const x of [-110, -90, 95, 120]) palmTree(g, x, 10, 9);
+};
+LB.tooba = (g) => {
+  // Masjid-e-Tooba: one great shallow white dome over a round hall, and a single tall white minaret beside it
+  const white = lam(0xf4f4f0), ring = lam(0xe2e0d8), dark = lam(0x5a6470);
+  g.add(mesh(new THREE.BoxGeometry(150, 1.2, 130), lam(0xd8d0c0), 0, 0.6, 0));
+  g.add(mesh(CYL(38, 38, 7, 48), ring, 0, 4.5, 0));
+  for (let k = 0; k < 24; k++) { const a = k / 24 * Math.PI * 2; const s = mesh(new THREE.BoxGeometry(2.4, 4.6, 0.6), dark, Math.sin(a) * 38.1, 4.5, Math.cos(a) * 38.1); s.rotation.y = a; g.add(s); }
+  const d = domeMesh(37, white, 0, 8, 0, 0.42); g.add(d);
+  g.add(mesh(CYL(2.2, 2.6, 70, 12), white, 48, 35, -20));
+  g.add(mesh(CYL(3.2, 3.2, 1.6, 12), ring, 48, 55, -20));
+  g.add(mesh(new THREE.ConeGeometry(2.4, 8, 12), white, 48, 74, -20));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.merewether = (g) => {
+  // Merewether Clock Tower: a Gothic tower of yellow stone at the end of the main road through the old business district
+  const stone = lam(0xd8bc88), dark = lam(0x6a5440);
+  g.add(mesh(CYL(16, 16, 0.6, 24), lam(0x9a9a92), 0, 0.3, 0));
+  g.add(mesh(new THREE.BoxGeometry(10, 6, 10), stone, 0, 3, 0));
+  g.add(mesh(new THREE.BoxGeometry(7.5, 24, 7.5), stone, 0, 18, 0));
+  for (let k = 0; k < 4; k++) { const f = new THREE.Group(); f.rotation.y = k * Math.PI / 2; g.add(f); archSlot(f, dark, 0, 0, 5.1, 3, 3.6); archSlot(f, dark, 0, 10, 3.85, 1.4, 4); }
+  clockFaces(g, 0, 26, 0, 8);
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(mesh(new THREE.ConeGeometry(0.7, 5, 6), stone, a * 4, 32.5, b * 4));
+  const sp = mesh(new THREE.ConeGeometry(4.6, 10, 4), stone, 0, 35, 0); sp.rotation.y = Math.PI / 4; g.add(sp);
+};
+
+// ---------- Mumbai ----------
+LB.gateway = (g) => {
+  // the Gateway of India: a great yellow basalt arch on the harbour front, with the red domes of the Taj hotel behind
+  const stone = lam(0xd8b87e), dark = lam(0x6a5440), water = lam(0x3f7a8a, { emissive: 0x0d2630 }), plaza = lam(0xcfc6b4);
+  g.add(mesh(new THREE.BoxGeometry(160, 0.6, 70), plaza, 0, 0.3, 10));
+  g.add(mesh(new THREE.BoxGeometry(420, 0.4, 200), water, 0, 0.35, -130));
+  g.add(mesh(new THREE.BoxGeometry(30, 26, 14), stone, 30, 13, -10));
+  archSlot(g, dark, 30, 0, -2.9, 11, 18);
+  for (const s of [-1, 1]) {
+    g.add(mesh(CYL(2.4, 2.6, 30, 8), stone, 30 + s * 15, 15, -3)); g.add(domeMesh(2.6, stone, 30 + s * 15, 30, -3, 1.4));
+    archSlot(g, dark, 30 + s * 9.5, 3, -2.9, 3, 7);
+  }
+  g.add(domeMesh(5, stone, 30, 26, -10, 0.8));
+  // the Taj Mahal Palace: grey and cream stone, many floors of arched windows, and red domes
+  const taj = lam(0xd8ccb4), red = lam(0xb0402e), win = lam(0x5a5048);
+  g.add(mesh(new THREE.BoxGeometry(90, 30, 26), taj, -40, 15, -30));
+  for (let y = 4; y < 28; y += 5) for (let x = -82; x <= 2; x += 6) g.add(mesh(new THREE.BoxGeometry(2.2, 2.8, 0.3), win, x, y, -16.8));
+  g.add(mesh(CYL(9, 9, 6, 16), taj, -40, 33, -30)); g.add(domeMesh(9, red, -40, 36, -30, 1.25));
+  for (const x of [-80, -60, -20, 0]) { g.add(mesh(CYL(3.6, 3.6, 3, 10), taj, x, 31.5, -22)); g.add(domeMesh(3.6, red, x, 33, -22, 1.2)); }
+};
+LB.csmt = (g) => {
+  // Chhatrapati Shivaji Maharaj Terminus: the great Gothic station, a ribbed stone dome over the middle and turrets on every corner
+  const stone = lam(0xd8bc8e), band = lam(0x9a5a3a), dark = lam(0x5a4638), dome = lam(0xc0a888);
+  g.add(mesh(new THREE.BoxGeometry(40, 30, 30), stone, 0, 15, -6));
+  for (const s of [-1, 1]) {
+    g.add(mesh(new THREE.BoxGeometry(46, 20, 18), stone, s * 43, 10, -2));
+    g.add(mesh(new THREE.BoxGeometry(16, 24, 22), stone, s * 70, 12, 6));
+    for (const y of [7, 14]) g.add(mesh(new THREE.BoxGeometry(46.4, 0.8, 18.4), band, s * 43, y, -2));
+    for (let x = 4; x < 44; x += 5) { archSlot(g, dark, s * (20 + x), 2, 7.1, 2.2, 3.6); archSlot(g, dark, s * (20 + x), 9.5, 7.1, 1.8, 2.6); }
+    for (const dx of [-7, 7]) { g.add(mesh(CYL(1.4, 1.4, 30, 8), stone, s * 70 + dx, 15, 17)); g.add(mesh(new THREE.ConeGeometry(1.6, 5, 8), dome, s * 70 + dx, 32.5, 17)); }
+    const hip = mesh(new THREE.ConeGeometry(9, 9, 4), band, s * 70, 28.5, 6); hip.rotation.y = Math.PI / 4; g.add(hip);
+  }
+  for (const y of [10, 20]) g.add(mesh(new THREE.BoxGeometry(40.4, 0.8, 30.4), band, 0, y, -6));
+  archSlot(g, dark, 0, 2, 9.1, 8, 10); archSlot(g, dark, 0, 21, 9.1, 6, 5);
+  g.add(mesh(CYL(9, 10, 10, 8), stone, 0, 35, -6));
+  g.add(domeMesh(9, dome, 0, 40, -6, 1.35));
+  for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, rib = mesh(new THREE.BoxGeometry(0.5, 12, 0.5), band, Math.sin(a) * 8.2, 44, -6 + Math.cos(a) * 8.2); rib.rotation.set(Math.cos(a) * 0.6, 0, -Math.sin(a) * 0.6); g.add(rib); }
+  g.add(mesh(CYL(0.6, 0.9, 6, 8), lam(0x8a7a60), 0, 55, -6));
+  for (const [x, z] of [[-20, 9], [20, 9], [-20, -21], [20, -21]]) { g.add(mesh(CYL(1.6, 1.6, 36, 8), stone, x, 18, z)); g.add(mesh(new THREE.ConeGeometry(1.8, 6, 8), dome, x, 39, z)); }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.rajabai = (g) => {
+  // Rajabai Clock Tower: a slim Gothic tower over the university gardens, with a lantern and spire on top
+  const stone = lam(0xd8c8a0), band = lam(0xa88a5a), dark = lam(0x5a4c3c);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 60), lam(0x5f8a3a), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(70, 14, 16), stone, -20, 7, -14));
+  for (let x = -52; x <= 12; x += 6) archSlot(g, dark, x, 2, -5.9, 2, 4);
+  g.add(mesh(new THREE.BoxGeometry(12, 50, 12), stone, 30, 25, -6));
+  for (const y of [14, 28, 42]) g.add(mesh(new THREE.BoxGeometry(12.6, 0.8, 12.6), band, 30, y, -6));
+  clockFaces(g, 30, 46, -6, 12);
+  g.add(mesh(new THREE.BoxGeometry(9, 12, 9), stone, 30, 56, -6));
+  for (let k = 0; k < 4; k++) { const f = new THREE.Group(); f.position.set(30, 0, -6); f.rotation.y = k * Math.PI / 2; g.add(f); archSlot(f, dark, 0, 51, 4.6, 3, 6); }
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(mesh(new THREE.ConeGeometry(0.9, 7, 6), stone, 30 + a * 5.5, 65, -6 + b * 5.5));
+  const sp = mesh(new THREE.ConeGeometry(5.8, 20, 8), band, 30, 72, -6); g.add(sp);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.wankhede = (g) => {
+  // Wankhede Stadium: the cricket ground by Marine Drive, its white sail roofs over the stands and tall floodlights
+  const stand = lam(0xd8d4cc), seat = lam(0x1f5fa8), field = lam(0x4f8f3a), roof = lam(0xf4f4f0);
+  const og = new THREE.Group(); og.scale.set(1.1, 1, 1); g.add(og);
+  og.add(mesh(CYL(62, 62, 0.4, 40), field, 0, 0.3, 0));
+  og.add(mesh(new THREE.BoxGeometry(4, 0.5, 22), lam(0xc8b48a), 0, 0.5, 0));
+  const st = new THREE.Mesh(new THREE.CylinderGeometry(84, 64, 22, 48, 1, true), new THREE.MeshLambertMaterial({ color: 0x1f5fa8, side: THREE.DoubleSide })); st.position.y = 11; og.add(st);
+  const outer = new THREE.Mesh(new THREE.CylinderGeometry(85, 85, 24, 48, 1, true), new THREE.MeshLambertMaterial({ color: 0xd8d4cc, side: THREE.DoubleSide })); outer.position.y = 12; og.add(outer);
+  for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2, r = mesh(new THREE.ConeGeometry(14, 8, 3), roof, Math.sin(a) * 80, 27, Math.cos(a) * 80); r.rotation.y = a; r.rotation.x = Math.PI / 2.4; og.add(r); }
+  for (const [x, z] of [[-90, -60], [90, -60], [-90, 60], [90, 60]]) { g.add(mesh(CYL(0.9, 1.3, 55, 8), stand, x, 27.5, z)); g.add(mesh(new THREE.BoxGeometry(10, 5, 1), new THREE.MeshBasicMaterial({ color: 0xfff6d8 }), x, 56, z)); }
+  void seat;
+};
+LB.chowpatty = (g) => {
+  // Girgaum Chowpatty: the city beach at the end of Marine Drive, bhel puri stalls, kites, and families at the water
+  const sand = lam(0xd8c49a), wet = lam(0xb8a47a);
+  g.add(mesh(new THREE.BoxGeometry(260, 1, 110), sand, 0, 0.5, -25));
+  g.add(mesh(new THREE.BoxGeometry(260, 1.1, 24), wet, 0, 0.5, -86));
+  const cols = [0xc8102e, 0xf2c400, 0x1f6b3a, 0x1f4e9c, 0xff9933, 0xe83e8c];
+  for (let k = 0; k < 9; k++) {
+    const x = -88 + k * 22, c = cols[k % cols.length];
+    g.add(mesh(new THREE.BoxGeometry(6, 2.4, 4), lam(0xe8e2d6), x, 1.2, 10));
+    g.add(mesh(new THREE.BoxGeometry(7, 0.3, 5.2), lam(c), x, 3.0, 10.4));
+    g.add(mesh(new THREE.ConeGeometry(2.4, 1.2, 8), lam(cols[(k + 2) % cols.length]), x + 8, 2.6, -20)); g.add(mesh(CYL(0.06, 0.06, 2.4, 4), lam(0x5a4632), x + 8, 1.2, -20));
+  }
+  // kites up over the sand
+  for (const [x, y, z, c] of [[-40, 34, -40, 0xc8102e], [10, 42, -55, 0xf2c400], [50, 30, -35, 0x1f6b3a]]) { const kt = mesh(new THREE.BoxGeometry(2.4, 2.4, 0.1), lam(c), x, y, z); kt.rotation.z = Math.PI / 4; g.add(kt); }
+  for (const x of [-120, -100, 105, 125]) palmTree(g, x, 18, 10);
+};
+LB.antilia = (g) => {
+  // Antilia: the odd tower on Altamount Road, floors stacked out of line with gardens hanging off the terraces
+  const conc = lam(0xb8b0a0), glass = windowMaterial(C.look.windows, true), green = lam(0x4f7f32);
+  glass.color.set(0x8a9aa6);
+  let y = 0;
+  for (let k = 0; k < 9; k++) {
+    const h = 12 + (k % 3) * 4, w = 30 - (k % 2) * 6, dx = ((k * 7) % 5 - 2) * 2.4, dz = ((k * 3) % 4 - 1.5) * 2.4;
+    g.add(mesh(new THREE.BoxGeometry(w, h, 24), glass, dx, y + h / 2, dz));
+    g.add(mesh(new THREE.BoxGeometry(w + 6, 1.2, 28), conc, dx, y + h + 0.6, dz));
+    if (k % 2) g.add(mesh(new THREE.BoxGeometry(w + 4, 1.6, 4), green, dx, y + h + 1.8, dz + 12));
+    y += h + 1.2;
+  }
+  g.add(mesh(new THREE.BoxGeometry(8, 22, 8), conc, 18, y / 2, -10));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hajiAli = (g) => {
+  // Haji Ali Dargah: the white shrine with its domes and minaret on a rock in the sea, reached by a long low causeway
+  const white = lam(0xf4f2ea), rock = lam(0x6b6560), path = lam(0xb8b0a0);
+  g.add(mesh(CYL(34, 40, 4, 16), rock, 0, 0.5, 0));
+  g.add(mesh(new THREE.BoxGeometry(5, 1.2, 420), path, 0, 0.4, 230));
+  g.add(mesh(new THREE.BoxGeometry(40, 10, 28), white, 0, 7, 0));
+  g.add(mesh(CYL(7, 7, 5, 16), white, 0, 14.5, 0)); g.add(domeMesh(7, white, 0, 17, 0, 1.35));
+  for (const [x, z] of [[-14, -8], [14, -8], [-14, 8], [14, 8]]) g.add(domeMesh(3, white, x, 12, z, 1.3));
+  g.add(mesh(CYL(1.6, 2, 34, 10), white, 18, 17, -10)); g.add(mesh(CYL(2.4, 2.4, 1.2, 10), white, 18, 28, -10)); g.add(mesh(new THREE.ConeGeometry(1.6, 5, 10), white, 18, 36.5, -10));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.seaLink = (g) => {
+  // the Bandra Worli Sea Link: a long road bridge over the bay, its cables fanning out from tall concrete towers
+  const conc = lam(0xd8d4cc), cable = lam(0xe8e4dc);
+  g.add(mesh(new THREE.BoxGeometry(1400, 2.4, 24), conc, 0, 22, 0));
+  for (let x = -680; x <= 680; x += 50) g.add(mesh(CYL(1.6, 2, 22, 8), conc, x, 11, 0));
+  for (const px of [-160, 160]) {
+    // an upside down Y: two legs that meet above the deck and carry on up as one
+    for (const s of [-1, 1]) { const leg = mesh(new THREE.BoxGeometry(3, 70, 3), conc, px, 35, s * 9); leg.rotation.x = -s * 0.14; g.add(leg); }
+    g.add(mesh(new THREE.BoxGeometry(4, 60, 4), conc, px, 98, 0));
+    for (let k = 1; k <= 9; k++) for (const d of [-1, 1]) {
+      const bx = px + d * k * 15, top = 120 - k * 3, dx = bx - px, dy = 23.5 - top;
+      const c = mesh(new THREE.BoxGeometry(Math.hypot(dx, dy), 0.3, 0.3), cable, (px + bx) / 2, (top + 23.5) / 2, 0);
+      c.rotation.z = Math.atan2(dy, dx); g.add(c);
+    }
+  }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.worliTowers = (g) => {
+  // Worli: the new supertall apartment towers, white and glass, standing over the old mill district
+  const cols = [0xf2f0ea, 0xa9bccb, 0xe8e4dc, 0x8fa9bf];
+  [[0, 0, 30, 280], [44, -24, 26, 230], [-40, -18, 26, 190], [20, 40, 22, 150]].forEach(([x, z, w, h], i) => {
+    const m = windowMaterial(C.look.windows, i % 2 === 1); m.color.set(cols[i]);
+    g.add(mesh(new THREE.BoxGeometry(w, h, w * 0.8), m, x, h / 2, z));
+    g.add(mesh(new THREE.BoxGeometry(w * 0.6, 14, w * 0.5), lam(0xd8d4cc), x, h + 7, z));
+  });
+  g.add(mesh(new THREE.BoxGeometry(120, 12, 80), lam(0xd8d0c0), 0, 6, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
+// ---------- Dhaka ----------
+LB.sangsad = (g) => {
+  // the National Parliament: Louis Kahn's great concrete blocks with huge round and triangle holes, standing in a lake
+  const conc = lam(0xc8c0b0), dark = lam(0x2e2a26), water = lam(0x3f6a70, { emissive: 0x0a1c20 }), brick = lam(0xa8583c);
+  g.add(mesh(new THREE.BoxGeometry(240, 0.5, 150), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(200, 0.6, 50), water, 0, 0.4, 30));
+  const holes = (x, z, w, ry, kind) => {
+    const blk = new THREE.Group(); blk.position.set(x, 0, z); blk.rotation.y = ry; g.add(blk);
+    blk.add(mesh(new THREE.BoxGeometry(w, 34, 12), conc, 0, 17, 0));
+    for (let k = -1; k <= 1; k += 2) {
+      if (kind === 'round') { const c = mesh(CYL(5, 5, 12.4, 20), dark, k * w * 0.25, 18, 0); c.rotation.x = Math.PI / 2; blk.add(c); }
+      else { const tr = mesh(new THREE.CylinderGeometry(6, 6, 12.4, 3), dark, k * w * 0.25, 17, 0); tr.rotation.x = Math.PI / 2; blk.add(tr); }
+    }
+    for (let y = 6; y < 34; y += 9) blk.add(mesh(new THREE.BoxGeometry(w + 0.2, 0.5, 12.2), lam(0xe8e2d4), 0, y, 0));
+  };
+  holes(-34, 0, 30, 0, 'round'); holes(34, 0, 30, 0, 'tri'); holes(0, 4, 26, 0, 'tri');
+  holes(-50, -26, 26, Math.PI / 4, 'tri'); holes(50, -26, 26, -Math.PI / 4, 'round');
+  g.add(mesh(new THREE.CylinderGeometry(28, 28, 44, 8), conc, 0, 22, -26));
+  for (let k = 0; k < 8; k++) { const r = new THREE.Group(); r.position.set(0, 0, -26); r.rotation.y = k * Math.PI / 4; g.add(r); const c = mesh(CYL(3.5, 3.5, 4, 12), dark, 0, 30, 27); c.rotation.x = Math.PI / 2; r.add(c); }
+  for (const x of [-110, 110]) g.add(mesh(new THREE.BoxGeometry(18, 8, 30), brick, x, 4, -20));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.shaheedMinar = (g) => {
+  // the Shaheed Minar: white columns, the middle ones bent forward at the top, in front of a big red disc, on a raised platform
+  const white = lam(0xf4f4f0), red = lam(0xd42a3a), step = lam(0xd8d4cc);
+  g.add(mesh(new THREE.BoxGeometry(60, 1.6, 40), step, 0, 0.8, 0));
+  g.add(mesh(new THREE.BoxGeometry(46, 1.4, 26), step, 0, 2.3, -4));
+  const disc = mesh(CYL(9, 9, 0.6, 32), red, 0, 14, -10); disc.rotation.x = Math.PI / 2; g.add(disc);
+  const col = (x, h, w, bend) => {
+    for (const dx of [-w / 2, w / 2]) g.add(mesh(new THREE.BoxGeometry(0.8, h, 0.8), white, x + dx, 3 + h / 2, -6));
+    for (let y = 3 + h * 0.3; y < 3 + h; y += h * 0.22) g.add(mesh(new THREE.BoxGeometry(w, 0.5, 0.6), white, x, y, -6));
+    if (bend) { const top = new THREE.Group(); top.position.set(x, 3 + h, -6); top.rotation.x = 0.7; g.add(top);
+      for (const dx of [-w / 2, w / 2]) top.add(mesh(new THREE.BoxGeometry(0.8, 6, 0.8), white, dx, 3, 0)); top.add(mesh(new THREE.BoxGeometry(w + 0.8, 0.8, 0.8), white, 0, 6, 0)); }
+    else g.add(mesh(new THREE.BoxGeometry(w + 0.8, 0.8, 0.8), white, x, 3 + h, -6));
+  };
+  col(0, 18, 7, true); col(-8, 13, 4, false); col(8, 13, 4, false); col(-14, 10, 3, false); col(14, 10, 3, false);
+};
+LB.curzonHall = (g) => {
+  // Curzon Hall: the red brick university hall, Mughal arches and little domed kiosks over a European front
+  const brick = lam(0xb05a3c), trim = lam(0xf0e6d0), dark = lam(0x3a2a22);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 70), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(70, 14, 18), brick, 0, 7, -10));
+  for (const y of [6.5, 14]) g.add(mesh(new THREE.BoxGeometry(70.4, 0.7, 18.4), trim, 0, y, -10));
+  for (let x = -32; x <= 32; x += 6) archSlot(g, dark, x, 1, -0.9, 2.6, 4);
+  for (let x = -32; x <= 32; x += 6) archSlot(g, dark, x, 8, -0.9, 2, 3);
+  g.add(mesh(new THREE.BoxGeometry(16, 20, 20), brick, 0, 10, -8)); archSlot(g, dark, 0, 1, 2.1, 6, 10);
+  g.add(domeMesh(5, trim, 0, 20, -8, 1.2));
+  for (const x of [-34, -8, 8, 34]) chhatri(g, trim, x, 14, -2, 2.2);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hatirjheel = (g) => {
+  // Hatirjheel: the long lake through the city, with curved white bridges and a dancing fountain
+  const water = lam(0x3f7a8a, { emissive: 0x0d2630 }), white = lam(0xf2f2ee), bank = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(420, 0.5, 120), bank, 0, 0.25, -60));
+  g.add(mesh(new THREE.BoxGeometry(400, 0.6, 80), water, 0, 0.4, -60));
+  for (const [x, w] of [[-110, 90], [80, 110]]) {
+    for (let k = 0; k <= 12; k++) { const f = k / 12, a = (f - 0.5) * Math.PI; g.add(mesh(new THREE.BoxGeometry(w / 12 + 0.4, 1, 10), white, x - w / 2 + f * w, 1 + Math.cos(a) * 9, -60)); }
+    for (const s of [-1, 1]) { const arc = mesh(new THREE.TorusGeometry(w * 0.45, 0.6, 6, 24, Math.PI), white, x, 1, -60 + s * 5); g.add(arc); }
+  }
+  for (let k = 0; k < 7; k++) g.add(mesh(CYL(0.4, 0.8, 6 + (k % 3) * 4, 6), lam(0xd8f0f4, { emissive: 0x405860 }), -20 + k * 6, 3 + (k % 3) * 2, -60));
+  for (const x of [-190, -150, 150, 190]) palmTree(g, x, -10, 10);
+};
+LB.gulshan = (g) => {
+  // Gulshan: glass towers of the banks and new offices over Gulshan Lake
+  const cols = [0x8fa9bf, 0xe8e4dc, 0x6d8ba3, 0xf2f0ea];
+  [[0, -10, 26, 150], [40, -30, 22, 120], [-36, -26, 22, 100], [70, 0, 18, 80], [-66, 4, 18, 70]].forEach(([x, z, w, h], i) => {
+    const m = windowMaterial(C.look.windows, i % 2 === 0); m.color.set(cols[i % cols.length]);
+    g.add(mesh(new THREE.BoxGeometry(w, h, w * 0.85), m, x, h / 2, z));
+    g.add(mesh(new THREE.BoxGeometry(w + 1, 2, w * 0.85 + 1), lam(0xd8d4cc), x, h + 1, z));
+  });
+  g.add(mesh(new THREE.BoxGeometry(200, 0.6, 40), lam(0x3f6a70, { emissive: 0x0a1c20 }), 0, 0.4, -70));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.baitulMukarram = (g) => {
+  // Baitul Mukarram: the national mosque, a plain white cube like the Kaaba, with wide terraces in front
+  const white = lam(0xf4f2ea), shade = lam(0x5a6470), step = lam(0xd8d0c0);
+  g.add(mesh(new THREE.BoxGeometry(90, 2, 60), step, 0, 1, 0));
+  g.add(mesh(new THREE.BoxGeometry(38, 34, 38), white, 0, 19, -8));
+  for (let y = 8; y < 34; y += 8) for (let x = -14; x <= 14; x += 7) g.add(mesh(new THREE.BoxGeometry(3, 4.5, 0.3), shade, x, y, 11.2));
+  g.add(mesh(new THREE.BoxGeometry(39, 1.2, 39), lam(0xc8c0b0), 0, 36.5, -8));
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 10), white, 0, 7, 18)); for (let x = -26; x <= 26; x += 6.5) archSlot(g, shade, x, 2, 23.1, 3, 5);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.ahsanManzil = (g) => {
+  // Ahsan Manzil: the Pink Palace of the Nawabs on the river, its tall dome over a wide double stair
+  const pink = lam(0xe0a0b0), trim = lam(0xf4eee6), dark = lam(0x4a3438), dome = lam(0xd0909e), water = lam(0x5a7a70, { emissive: 0x101c18 });
+  g.add(mesh(new THREE.BoxGeometry(300, 0.6, 120), water, 0, 0.35, -110));
+  g.add(mesh(new THREE.BoxGeometry(84, 18, 22), pink, 0, 9, -12));
+  for (const y of [8.5, 17.5]) g.add(mesh(new THREE.BoxGeometry(84.4, 0.8, 22.4), trim, 0, y, -12));
+  for (let x = -38; x <= 38; x += 5) { archSlot(g, dark, x, 1.5, -0.9, 2.4, 5); archSlot(g, dark, x, 10, -0.9, 2.2, 5); }
+  g.add(mesh(new THREE.BoxGeometry(22, 4, 14), trim, 0, 2, 4));
+  g.add(mesh(CYL(7, 7, 8, 8), pink, 0, 22, -12)); g.add(domeMesh(7, dome, 0, 26, -12, 1.5));
+  g.add(mesh(CYL(0.5, 0.5, 4, 6), trim, 0, 38, -12));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.lalbagh = (g) => {
+  // Lalbagh Fort: the unfinished Mughal fort of red brick, the tomb of Pari Bibi with its dome, a gate and a mosque
+  const brick = lam(0xa8503a), stone = lam(0xe8dcc0), dark = lam(0x3a2622), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(160, 0.5, 120), grass, 0, 0.25, -30));
+  g.add(mesh(new THREE.BoxGeometry(160, 9, 2.5), brick, 0, 4.5, 30));
+  g.add(mesh(new THREE.BoxGeometry(18, 16, 6), brick, 0, 8, 30)); archSlot(g, dark, 0, 0, 33.1, 6, 8);
+  for (const x of [-9, 9]) { g.add(mesh(CYL(1.6, 1.6, 20, 8), brick, x, 10, 30)); chhatri(g, stone, x, 20, 30, 1.8); }
+  g.add(mesh(new THREE.BoxGeometry(22, 10, 22), stone, 0, 5, -30));
+  for (let k = 0; k < 4; k++) { const f = new THREE.Group(); f.position.set(0, 0, -30); f.rotation.y = k * Math.PI / 2; g.add(f); archSlot(f, dark, 0, 1, 11.1, 4, 6); }
+  g.add(mesh(CYL(6, 6, 3, 8), stone, 0, 11.5, -30)); g.add(domeMesh(6, lam(0xb8a070), 0, 13, -30, 1.2));
+  for (const [x, z] of [[-11, -19], [11, -19], [-11, -41], [11, -41]]) chhatri(g, stone, x, 10, z, 1.6);
+  g.add(mesh(new THREE.BoxGeometry(30, 8, 12), brick, 50, 4, -40)); for (const x of [40, 50, 60]) g.add(domeMesh(3.5, brick, x, 8, -40, 1.1));
+};
+LB.shapla = (g) => {
+  // Shapla Chattar: the great white water lily of Motijheel, a fountain in the middle of a roundabout
+  const white = lam(0xf6f4ee), water = lam(0x5aa0b0, { emissive: 0x10282e }), grass = lam(0x6f9a3e);
+  g.add(mesh(CYL(26, 26, 0.6, 32), grass, 0, 0.3, 0));
+  g.add(mesh(CYL(18, 18, 1.4, 32), lam(0xd8d0c0), 0, 0.7, 0)); g.add(mesh(CYL(16.5, 16.5, 1.5, 32), water, 0, 0.8, 0));
+  g.add(mesh(CYL(1.6, 2, 8, 10), white, 0, 4, 0));
+  for (let ring = 0; ring < 2; ring++) for (let k = 0; k < 10; k++) {
+    const a = (k + ring * 0.5) / 10 * Math.PI * 2, p = new THREE.Group(); p.position.set(0, 8 + ring * 1.2, 0); p.rotation.y = a; g.add(p);
+    const leaf = mesh(new THREE.SphereGeometry(1, 10, 8), white, 0, 2.6, 3.6 - ring); leaf.scale.set(1.6, 4.2, 0.5); leaf.rotation.x = 0.7 - ring * 0.35; p.add(leaf);
+  }
+  g.add(mesh(new THREE.SphereGeometry(1.6, 10, 8), lam(0xf2d060), 0, 10.5, 0));
+};
+
+// ---------- Tehran ----------
+LB.azadi = (g) => {
+  // the Azadi Tower: white marble legs that sweep up into one, a tall pointed arch through the middle, in a great square
+  const marble = lam(0xeeeae0), shade = lam(0xb8b4aa), blue = lam(0x3a7ab0), plaza = lam(0xd0ccc0), grass = lam(0x6f9a3e);
+  g.add(mesh(CYL(110, 110, 0.5, 40), grass, 0, 0.25, 0)); g.add(mesh(CYL(70, 70, 0.6, 40), plaza, 0, 0.35, 0));
+  // each side is a stack of slabs leaning in, so the outline curves like the real tower
+  for (const s of [-1, 1]) {
+    for (let k = 0; k < 10; k++) {
+      const y = 2 + k * 4.2, f = k / 9, x = s * (19 - f * f * 10), w = 12 - f * 5;
+      g.add(mesh(new THREE.BoxGeometry(w, 4.4, 24 - f * 8), marble, x, y, 0)); g.add(mesh(new THREE.BoxGeometry(w + 0.2, 0.3, 24.2 - f * 8), shade, x, y + 2.1, 0));
+    }
+  }
+  // the pointed arch between the legs, and the solid block on top
+  for (let k = 0; k < 6; k++) { const f = k / 5, y = 26 + k * 3, hw = 9 - f * 8; g.add(mesh(new THREE.BoxGeometry(2 * (16 - hw), 3.2, 18), marble, 0, y, 0)); void hw; }
+  g.add(mesh(new THREE.BoxGeometry(22, 8, 16), marble, 0, 46, 0));
+  g.add(mesh(new THREE.BoxGeometry(14, 5, 12), shade, 0, 52.5, 0));
+  for (const [x, z] of [[-4, 6.1], [4, 6.1]]) g.add(mesh(new THREE.BoxGeometry(5, 3, 0.3), blue, x, 46, z));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.milad = (g) => {
+  // the Milad Tower: a tall concrete shaft with a big pod near the top and a long mast above
+  const conc = lam(0xd8d4cc), glass = lam(0x6f8fa8, { emissive: 0x101a22 }), white = lam(0xf2f2ee);
+  g.add(mesh(CYL(46, 46, 0.5, 8), lam(0xc8c4b8), 0, 0.25, 0));
+  g.add(mesh(CYL(30, 34, 14, 8), conc, 0, 7, 0));
+  g.add(mesh(CYL(7, 9, 300, 8), conc, 0, 150, 0));
+  g.add(mesh(CYL(20, 16, 10, 16), glass, 0, 255, 0)); g.add(mesh(CYL(24, 20, 14, 16), white, 0, 267, 0)); g.add(mesh(CYL(18, 24, 10, 16), glass, 0, 279, 0));
+  g.add(mesh(CYL(14, 18, 4, 16), white, 0, 286, 0));
+  g.add(mesh(CYL(1.6, 3, 120, 8), white, 0, 348, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.tabiat = (g) => {
+  // the Tabiat Bridge: a long walking bridge over the highway between two parks, on branching steel legs like trees
+  const steel = lam(0xd8d4cc), wood = lam(0x9a7a56), green = lam(0x4f7f32);
+  const deck = (y) => g.add(mesh(new THREE.BoxGeometry(10, 1.2, 230), wood, 0, y, 45));
+  deck(14); deck(8);
+  for (const s of [-1, 1]) { g.add(mesh(new THREE.BoxGeometry(0.3, 1.4, 230), steel, s * 5, 15.3, 45)); g.add(mesh(new THREE.BoxGeometry(0.3, 6, 230), steel, s * 5, 11, 45)); }
+  for (const z of [-50, -20, 10, 30, 120, 150]) {
+    g.add(mesh(CYL(0.8, 1.2, 8, 8), steel, 0, 4, z));
+    for (const [dx, dz] of [[-4, -6], [4, -6], [-4, 6], [4, 6]]) { const b = mesh(CYL(0.4, 0.6, 9, 6), steel, dx / 2, 10.5, z + dz / 2); b.rotation.set(dz * 0.07, 0, -dx * 0.09); g.add(b); }
+  }
+  for (const z of [-70, 160]) { g.add(mesh(new THREE.BoxGeometry(80, 1, 40), green, 0, 0.5, z)); }
+  for (const [x, z] of [[-24, -70], [20, -60], [-18, 160], [22, 168]]) { g.add(mesh(CYL(0.4, 0.6, 5, 6), lam(0x5a4632), x, 2.5, z)); g.add(mesh(new THREE.ConeGeometry(3, 10, 8), green, x, 9, z)); }
+};
+LB.golestan = (g) => {
+  // Golestan Palace: the Qajar palace round a long garden pool, tiled walls in blue and yellow, the Shams-ol-Emareh tower
+  const tile = lam(0x3a7ab0), yellow = lam(0xe0c070), white = lam(0xf0ebe0), dark = lam(0x2a2a3a), water = lam(0x5aa0c0, { emissive: 0x10283a });
+  g.add(mesh(new THREE.BoxGeometry(100, 0.5, 70), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(8, 0.7, 50), water, 0, 0.45, 4));
+  g.add(mesh(new THREE.BoxGeometry(70, 12, 14), tile, 0, 6, -28));
+  for (let x = -32; x <= 32; x += 4) g.add(mesh(new THREE.BoxGeometry(1.6, 9, 0.3), yellow, x, 6, -20.8));
+  g.add(mesh(new THREE.BoxGeometry(16, 18, 16), white, 0, 9, -26)); archSlot(g, dark, 0, 2, -17.7, 8, 10);
+  // Shams-ol-Emareh: the tall building with two little towers on top
+  g.add(mesh(new THREE.BoxGeometry(14, 34, 12), white, 40, 17, -16));
+  for (let y = 6; y < 30; y += 6) g.add(mesh(new THREE.BoxGeometry(9, 3.5, 0.3), tile, 40, y, -9.8));
+  for (const dx of [-5, 5]) { g.add(mesh(new THREE.BoxGeometry(3.5, 8, 3.5), white, 40 + dx, 38, -16)); g.add(mesh(new THREE.ConeGeometry(2.6, 3, 4), tile, 40 + dx, 43.5, -16)); }
+  for (const x of [-45, 45]) { g.add(mesh(CYL(0.5, 0.7, 6, 6), lam(0x5a4632), x, 3, 20)); g.add(mesh(new THREE.ConeGeometry(2.4, 10, 8), lam(0x2f5a2a), x, 10, 20)); }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.bazaar = (g) => {
+  // the Grand Bazaar: long brick halls under rows of little domes, an arched gate and a blue tiled front
+  const brick = lam(0xc8a478), dome = lam(0xb8946a), tile = lam(0x2f6fb0), dark = lam(0x2a2a2a);
+  for (const z of [-10, -40]) {
+    g.add(mesh(new THREE.BoxGeometry(110, 9, 16), brick, 0, 4.5, z));
+    for (let x = -50; x <= 50; x += 8) { g.add(domeMesh(3.6, dome, x, 9, z, 0.8)); g.add(mesh(CYL(0.6, 0.6, 1.2, 6), lam(0xf2f0ea), x, 12, z)); }
+  }
+  g.add(mesh(new THREE.BoxGeometry(22, 16, 4), tile, 0, 8, -1)); archSlot(g, dark, 0, 0, 1.1, 8, 9);
+  for (let x = -8; x <= 8; x += 4) g.add(mesh(new THREE.BoxGeometry(1.4, 1.4, 0.3), lam(0xe0c070), x, 14, 1.2));
+  for (let x = -46; x <= 46; x += 10) if (Math.abs(x) > 12) archSlot(g, dark, x, 0, -1.9, 4, 5);
+};
+LB.bagheMelli = (g) => {
+  // the Bagh-e Melli gate: the old parade ground gate, tiled in blue with tall pillars and a crown of arches
+  const tile = lam(0x2f6fb0), light = lam(0x8ac0e0), stone = lam(0xe8dcc0), dark = lam(0x1a2a3a);
+  g.add(mesh(new THREE.BoxGeometry(80, 0.5, 40), lam(0xd0c8b8), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(24, 20, 6), tile, 0, 10, -4)); archSlot(g, dark, 0, 0, -0.9, 10, 12);
+  for (const s of [-1, 1]) { g.add(mesh(new THREE.BoxGeometry(4, 26, 6.4), light, s * 13, 13, -4)); g.add(mesh(new THREE.BoxGeometry(5, 2, 7), stone, s * 13, 26.5, -4)); }
+  for (let x = -9; x <= 9; x += 6) { g.add(mesh(new THREE.BoxGeometry(4, 5, 6.2), tile, x, 22.5, -4)); archSlot(g, light, x, 21, -0.85, 2.4, 2.2); }
+  for (let y = 4; y < 20; y += 5) for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(2.2, 2.2, 0.3), stone, s * 13, y, -0.7));
+  for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(24, 6, 2), stone, s * 28, 3, -4));
+};
+LB.cityTheatre = (g) => {
+  // the City Theatre: a round brick drum with a ring of tall tiled columns and a tiled band under the roof, in Daneshjoo Park
+  const brick = lam(0xa86a48), tile = lam(0x2f8a9a), col = lam(0xe8e0d0);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 90), lam(0x6f9a3e), 0, 0.25, -10));
+  g.add(mesh(CYL(22, 22, 20, 24), brick, 0, 10, -12));
+  g.add(mesh(CYL(22.6, 22.6, 4, 24), tile, 0, 18, -12));
+  g.add(mesh(CYL(23.5, 23.5, 1.2, 24), col, 0, 20.6, -12));
+  for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; g.add(mesh(CYL(0.9, 0.9, 17, 8), col, Math.sin(a) * 25, 8.5, -12 + Math.cos(a) * 25)); }
+  g.add(mesh(CYL(25.5, 25.5, 1.2, 24), col, 0, 17.4, -12));
+  for (const [x, z] of [[-40, 10], [40, 10], [-44, -40], [44, -40]]) { g.add(mesh(CYL(0.4, 0.6, 5, 6), lam(0x5a4632), x, 2.5, z)); g.add(mesh(new THREE.SphereGeometry(4.5, 8, 6), lam(0x3f6b2f), x, 8, z)); }
+};
+LB.alborz = (g) => {
+  // the Alborz mountains: the long wall of peaks right behind the city, snow on top, Damavand standing apart in the east
+  const rock = lam(0x8a8078), dark = lam(0x6a625a), snow = lam(0xf4f6f8, { emissive: 0x303438 });
+  const peak = (x, z, r, h, cap) => {
+    g.add(mesh(new THREE.ConeGeometry(r, h, 7), (x / 100 | 0) % 2 ? rock : dark, x, h / 2, z));
+    if (cap) g.add(mesh(new THREE.ConeGeometry(r * cap, h * cap, 7), snow, x, h * (1 - cap / 2) + 0.5, z));
+  };
+  for (let k = -9; k <= 9; k++) peak(k * 260, -1700 - (k * 137 % 3) * 120, 420, 700 + ((k * 7919) % 5) * 90, 0.32);
+  for (let k = -8; k <= 8; k++) peak(k * 300 + 130, -1300, 300, 380 + ((k * 104729) % 4) * 60, 0);
+  peak(3600, -2600, 900, 1600, 0.4);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
+// ---------- Havana ----------
+LB.capitolio = (g) => {
+  // El Capitolio: the long white stone capitol with a tall dome on a drum of columns, and a wide stair up to the portico
+  const stone = lam(0xe8e2d2), shade = lam(0xb8b0a0), dome = lam(0xd8d0c0), gold = lam(0xc8a040), dark = lam(0x4a4440);
+  g.add(mesh(new THREE.BoxGeometry(190, 0.6, 80), lam(0xc8c4b8), 0, 0.3, 0));
+  g.add(mesh(new THREE.BoxGeometry(180, 22, 34), stone, 0, 11, -14));
+  for (let x = -84; x <= 84; x += 6) if (Math.abs(x) > 20) g.add(mesh(new THREE.BoxGeometry(2.4, 10, 0.3), dark, x, 13, 3.2));
+  g.add(mesh(new THREE.BoxGeometry(180.4, 1.2, 34.4), shade, 0, 22.6, -14));
+  // the portico: twelve columns under a pediment, and the stair
+  for (let x = -18; x <= 18; x += 3.3) g.add(mesh(CYL(1, 1.1, 16, 10), stone, x, 14, 6));
+  g.add(mesh(new THREE.BoxGeometry(42, 3, 10), stone, 0, 23.5, 6));
+  const ped = mesh(new THREE.CylinderGeometry(22, 22, 3, 3, 1), stone, 0, 26.5, 6); ped.rotation.set(Math.PI / 2, 0, Math.PI / 2); ped.scale.set(0.35, 1, 1); g.add(ped);
+  for (let k = 0; k < 6; k++) g.add(mesh(new THREE.BoxGeometry(34 - k * 2, 1, 2.2), shade, 0, 0.5 + k, 13 + k * -1.8 + 8));
+  // the drum and the dome, with a lantern on top
+  g.add(mesh(CYL(16, 16, 14, 24), stone, 0, 29, -14));
+  for (let k = 0; k < 20; k++) { const a = k / 20 * Math.PI * 2; g.add(mesh(CYL(0.7, 0.7, 12, 6), shade, Math.sin(a) * 16.6, 29, -14 + Math.cos(a) * 16.6)); }
+  g.add(mesh(CYL(15, 16, 4, 24), shade, 0, 38, -14));
+  g.add(domeMesh(15, dome, 0, 40, -14, 1.7));
+  g.add(mesh(CYL(3, 3, 6, 10), stone, 0, 68, -14)); g.add(domeMesh(3, dome, 0, 71, -14, 1.2)); g.add(mesh(CYL(0.4, 0.4, 4, 6), gold, 0, 76, -14));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.cathedral = (g) => {
+  // the Cathedral of Havana: a wavy baroque front of coral stone between two uneven bell towers, on its cobbled square
+  const coral = lam(0xc8b490), shade = lam(0x9a8a6a), dark = lam(0x3a342c), cobble = lam(0xa89c88);
+  g.add(mesh(new THREE.BoxGeometry(70, 0.5, 50), cobble, 0, 0.25, 10));
+  g.add(mesh(new THREE.BoxGeometry(30, 22, 20), coral, 0, 11, -10));
+  for (let k = 0; k < 5; k++) { const x = -12 + k * 6, h = 4 + Math.sin(k / 4 * Math.PI) * 5; g.add(mesh(CYL(2.6, 2.6, h, 12, 1, false, 0, Math.PI), coral, x, 22 + h / 2, 0)); }
+  for (const x of [-6, 6]) for (const y of [3, 12]) g.add(mesh(CYL(0.7, 0.8, 8, 8), shade, x, y + 4, 0.4));
+  archSlot(g, dark, 0, 0, 0.1, 4, 6); for (const x of [-10, 10]) archSlot(g, dark, x, 0, 0.1, 3, 5); archSlot(g, dark, 0, 13, 0.1, 3, 4);
+  for (const [x, h] of [[-19, 34], [19, 30]]) {
+    g.add(mesh(new THREE.BoxGeometry(8, h, 8), coral, x, h / 2, -6));
+    g.add(mesh(new THREE.BoxGeometry(6, 6, 6), coral, x, h + 3, -6)); archSlot(g, dark, x, h, -2.9, 2.4, 3.6);
+    g.add(domeMesh(3, shade, x, h + 6, -6, 1.2));
+  }
+  for (const x of [-30, 30]) g.add(mesh(new THREE.BoxGeometry(16, 10, 6), lam(0xe8c86a), x, 5, 30));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.morro = (g) => {
+  // El Morro: the old stone castle on the rocks at the harbour mouth, its sloping walls and the white lighthouse
+  const stone = lam(0xc8b48c), dark = lam(0x8a7a5a), rock = lam(0x6a6258), white = lam(0xf4f2ea), red = lam(0xa83a2a);
+  g.add(mesh(new THREE.CylinderGeometry(110, 130, 10, 9), rock, 0, 1, -20));
+  const wall = mesh(new THREE.CylinderGeometry(70, 82, 22, 5), stone, 0, 16, -20); wall.rotation.y = 0.3; g.add(wall);
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 40), dark, -10, 31, -26));
+  for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; g.add(mesh(new THREE.BoxGeometry(5, 3, 3), stone, Math.sin(a) * 74, 28.5, -20 + Math.cos(a) * 74)); }
+  // the lighthouse on the point
+  g.add(mesh(CYL(4, 5, 34, 12), white, 46, 44, 18)); g.add(mesh(CYL(5.5, 5.5, 2, 12), dark, 46, 62, 18));
+  g.add(mesh(CYL(3, 3, 5, 12), lam(0xfff2c0, { emissive: 0x806020 }), 46, 65.5, 18)); g.add(domeMesh(3.2, red, 46, 68, 18, 1));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hotelNacional = (g) => {
+  // the Hotel Nacional: cream walls with two square towers and red tile roofs, on its hill above the Malecón, palms in front
+  const cream = lam(0xf0e2c0), red = lam(0xb05a3a), dark = lam(0x4a4440), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(130, 3, 80), grass, 0, 1.5, -10));
+  g.add(mesh(new THREE.BoxGeometry(80, 30, 18), cream, 0, 18, -20));
+  for (const x of [-40, 40]) g.add(mesh(new THREE.BoxGeometry(16, 30, 40), cream, x, 18, -10));
+  for (let y = 7; y < 32; y += 4) for (let x = -34; x <= 34; x += 4) g.add(mesh(new THREE.BoxGeometry(1.6, 2.4, 0.3), dark, x, y, -10.8));
+  for (const x of [-14, 14]) { g.add(mesh(new THREE.BoxGeometry(12, 46, 12), cream, x, 26, -22)); const r = mesh(new THREE.ConeGeometry(9.5, 6, 4), red, x, 52, -22); r.rotation.y = Math.PI / 4; g.add(r); }
+  for (const x of [-40, 40]) { const r = mesh(new THREE.ConeGeometry(14, 6, 4), red, x, 36, -10); r.rotation.y = Math.PI / 4; r.scale.z = 2; g.add(r); }
+  for (const x of [-30, -15, 0, 15, 30]) palmTree(g, x, 22, 14);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.habanaLibre = (g) => {
+  // the Habana Libre: the 1950s hotel tower, a tall slab over a low block with a tiled mural, and Coppelia ice cream park next door
+  const white = lam(0xe8e8e2), blue = lam(0x5a8ab0), mural = lam(0xe89a40), dark = lam(0x4a5058);
+  const m = windowMaterial(C.look.windows, true); m.color.set(0xd8dce0);
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 40), white, 0, 5, -10));
+  g.add(mesh(new THREE.BoxGeometry(50, 4, 0.3), mural, 0, 6, 10.2));
+  g.add(mesh(new THREE.BoxGeometry(34, 110, 18), m, 0, 65, -16));
+  for (let y = 14; y < 120; y += 4) g.add(mesh(new THREE.BoxGeometry(34.2, 0.6, 18.2), blue, 0, y, -16));
+  g.add(mesh(new THREE.BoxGeometry(20, 8, 14), dark, 0, 124, -16));
+  // Coppelia: the round concrete ice cream hall on its stalk, like a flying saucer in the trees
+  g.add(mesh(CYL(3, 4, 8, 10), white, 50, 4, 14)); g.add(mesh(CYL(16, 12, 3, 20), white, 50, 9.5, 14));
+  for (const [x, z] of [[34, 30], [66, 28], [70, 0]]) g.add(mesh(new THREE.SphereGeometry(5, 8, 6), lam(0x3f6b2f), x, 6, z));
+};
+LB.plazaRevolucion = (g) => {
+  // the Plaza de la Revolución: the tall grey star-shaped tower of the José Martí memorial and the big steel face of Che on a ministry wall
+  const stone = lam(0xc8c4b8), grey = lam(0x9a968c), wall = lam(0xd8d4ca), steel = lam(0x2a2a2a), plaza = lam(0x8a8a86);
+  g.add(mesh(new THREE.BoxGeometry(240, 0.5, 200), plaza, 0, 0.25, -30));
+  g.add(mesh(new THREE.BoxGeometry(40, 6, 40), stone, 0, 3, -60));
+  for (let k = 0; k < 5; k++) { const a = k / 5 * Math.PI * 2, f = mesh(new THREE.BoxGeometry(5, 110, 10), stone, Math.sin(a) * 3, 61, -60 + Math.cos(a) * 3); f.rotation.y = a; g.add(f); }
+  g.add(mesh(CYL(5, 5, 110, 10), grey, 0, 61, -60)); g.add(mesh(CYL(4, 5, 8, 10), stone, 0, 120, -60));
+  g.add(mesh(new THREE.BoxGeometry(10, 8, 4), lam(0xf4f2ea), 0, 9, -36));
+  // the ministry with the outline of Che in steel lines
+  g.add(mesh(new THREE.BoxGeometry(70, 30, 20), wall, 80, 15, -30));
+  const face = new THREE.Group(); face.position.set(80, 15, -19.6); face.scale.setScalar(1.6); g.add(face);
+  for (const [x, y, w, h] of [[-6, 6, 14, 1], [-8, 5, 1, 6], [6, 3, 1, 8], [-2, -1, 1, 4], [2, -1, 1, 4], [-4, -6, 8, 1], [0, 9, 18, 1.2], [-9, 9, 1, 6]]) face.add(mesh(new THREE.BoxGeometry(w, h, 0.3), steel, x, y, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.focsa = (g) => {
+  // the FOCSA building: the 1950s apartment tower in white concrete, two wings in a wide V, the tallest in Cuba for decades
+  const m = windowMaterial(C.look.windows, false); m.color.set(0xeceae4);
+  for (const s of [-1, 1]) { const w = mesh(new THREE.BoxGeometry(46, 120, 14), m, s * 18, 60, -10); w.rotation.y = s * 0.45; g.add(w); }
+  g.add(mesh(new THREE.BoxGeometry(18, 124, 18), m, 0, 62, -22));
+  g.add(mesh(new THREE.BoxGeometry(14, 10, 14), lam(0xd8d4cc), 0, 129, -22));
+  g.add(mesh(new THREE.BoxGeometry(80, 8, 30), lam(0xd8d4cc), 0, 4, -6));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.universidad = (g) => {
+  // the University of Havana: the great stair up the hill to a columned hall, the bronze Alma Mater seated at the top
+  const stone = lam(0xe8e2d2), shade = lam(0xb8b0a0), bronze = lam(0x6a5a3a), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(100, 12, 60), grass, 0, 6, -36));
+  for (let k = 0; k < 14; k++) g.add(mesh(new THREE.BoxGeometry(34, 0.86, 2.2), k % 2 ? stone : shade, 0, 0.43 + k * 0.86, 10 - k * 2));
+  g.add(mesh(new THREE.BoxGeometry(56, 16, 18), stone, 0, 20, -30));
+  for (let x = -12; x <= 12; x += 3) g.add(mesh(CYL(0.9, 1, 13, 10), stone, x, 18.5, -20));
+  const ped = mesh(new THREE.CylinderGeometry(16, 16, 3, 3, 1), stone, 0, 27, -20); ped.rotation.set(Math.PI / 2, 0, Math.PI / 2); ped.scale.set(0.35, 1, 1); g.add(ped);
+  g.add(mesh(new THREE.BoxGeometry(4, 2.4, 4), shade, 0, 13, -16)); g.add(mesh(new THREE.BoxGeometry(2.4, 4, 2.4), bronze, 0, 16, -16)); g.add(mesh(new THREE.SphereGeometry(0.9, 8, 6), bronze, 0, 18.6, -16));
+  for (const x of [-40, 40]) palmTree(g, x, -10, 14);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
 function buildLandmarks() {
   for (const lm of LMS) {
-    const g = new THREE.Group();
+    const g = new THREE.Group(); g.name = 'lm:' + lm.build;
     (LB[lm.build] || LB.fountain)(g, lm);
     let x = lm.x, z = lm.z;
     const minOff = HW + (lm.clear || 60);
@@ -5129,8 +5875,10 @@ function renderBooklet() {
   if (prog) prog.textContent = `${unlockedCount} / ${LMS.length}`;
   grid.innerHTML = LMS.map((lm) => {
     const ok = !!album[lm.idx];
-    const showSub = LANG === 'ar' ? (lm.en && lm.en !== lm.name) : (C.signs !== 'en' && lm.ar && lm.ar !== lm.name);
-    const subHtml = showSub ? `<span lang="${LANG === 'ar' ? 'en' : 'ar'}" dir="${LANG === 'ar' ? 'ltr' : 'rtl'}">${LANG === 'ar' ? lm.en : lm.ar}</span>` : '';
+    // under each name, the name on the road signs: the local one, or English when the menus already use it
+    const subEn = LANG === SIGN_CODE || SIGN_CODE === 'en', sub = subEn ? lm.en : lm.ar;
+    const showSub = sub && sub !== lm.name;
+    const subHtml = showSub ? `<span lang="${subEn ? 'en' : SIGN_CODE}" dir="${subEn ? 'ltr' : SIGN_DIR}">${sub}</span>` : '';
     return `<div class="pcard${ok ? ' unlocked' : ' locked'}">
       <div class="pic"><img class="art" src="${POSTCARD.url(C.id, lm.idx, !ok)}" alt="">${ok ? '' : '<i aria-hidden="true">🔒</i>'}</div>
       <b>${lm.name}</b>
@@ -5170,6 +5918,7 @@ function kidsCars() {
 }
 function kidsCarLook(i) {
   const c = CARS[i] || CARS[0], k = c.kind;
+  if (k === 'rickshaw') return ['🛺', T.kidsRickshaw || T.kidsSmall];
   if (c.role === 'taxi') return ['🚕', T.kidsTaxi];
   if (c.role === 'bus') return ['🚌', T.kidsBus];
   if (k === 'f1') return ['🏎️', T.kidsF1];

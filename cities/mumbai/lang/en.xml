@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Monsoon rain</string>
+    <string key="card.tag">22 KM LOOP</string>
+    <string key="card.name">Mumbai Loop</string>
+    <string key="card.text">The Gateway of India, CSMT station, Marine Drive, Chowpatty beach, Haji Ali out in the sea and the Sea Link. Keep left and mind the autos.</string>
+    <string key="card.alt">A black and yellow auto on Marine Drive, the sea beside it</string>
+    <string key="text.radio0">Filmi FM</string>
+    <string key="text.radio1">Bambai Bhangra</string>
+    <string key="text.radio2">Haji Ali Qawwali</string>
+    <string key="page.title">Mumbai Loop</string>
+    <string key="page.name">Mumbai Loop</string>
+    <string key="page.eyebrow">Mumbai · India</string>
+    <string key="page.alt">Driving through Mumbai</string>
+    <string key="page.blurb">From the Gateway of India past the old stone halls of the Fort and CSMT station, along Marine Drive to Chowpatty beach, up Malabar Hill, past Haji Ali in the sea to the towers of Worli and the Sea Link, and back through the busy middle of the city. India drives on the left.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Mumbai. India drives on the left, so the slow lane is on the left. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Mumbai landmarks, from the Gateway of India to Haji Ali to the Sea Link, and reach the end.</string>
+    <string key="text.bumpSign">SPEED BREAKERS</string>
+    <string key="text.rateTop">Ekdum jhakaas! Driving hero!</string>
+    <string key="text.rateBad">Chalega, but practise more</string>
+    <string key="text.bumpHit">Breaker! Dheere</string>
+    <string key="text.loadCity">Building Mumbai...</string>
+    <string key="text.currency">₹</string>
+    <string key="text.walkFalafel">Vada pav! One bump forgiven</string>
+    <string key="text.walkLemon">Nariyal pani! Walking faster</string>
+    <string key="text.walkCoffee">Cutting chai! Everyone makes way</string>
+    <string key="text.kidsBus">BEST bus</string>
+    <string key="text.kidsRickshaw">Auto</string>
+    <string key="car.0.name">Mahindra Scorpio</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">Strong, and the traffic moves over for it</string>
+    <string key="car.0.cons">Heavy and slow to turn</string>
+    <string key="car.1.name">Kaali-peeli taxi</string>
+    <string key="car.1.sub">Black and yellow taxi</string>
+    <string key="car.1.pros">Picks up fares, tough and cheap to run</string>
+    <string key="car.1.cons">Old and not quick</string>
+    <string key="car.2.name">Auto rickshaw</string>
+    <string key="car.2.sub">Three wheeler</string>
+    <string key="car.2.pros">Squeezes through anything, sips fuel and picks up fares</string>
+    <string key="car.2.cons">Slow, and it tips if you swerve hard</string>
+    <string key="car.3.name">Maruti Swift</string>
+    <string key="car.3.sub">Small car</string>
+    <string key="car.3.pros">Small and nimble, extra points for close passes</string>
+    <string key="car.3.cons">Not much power up top</string>
+    <string key="car.4.name">BEST double decker</string>
+    <string key="car.4.sub">City bus</string>
+    <string key="car.4.pros">Thirty seats for big fare bonuses, and a view from the top</string>
+    <string key="car.4.cons">Long, tall and slow to weave</string>
+    <string key="place.0">Gateway of India</string>
+    <string key="place.1">CSMT station</string>
+    <string key="place.2">Rajabai Clock Tower</string>
+    <string key="place.3">Wankhede Stadium</string>
+    <string key="place.4">Chowpatty</string>
+    <string key="place.5">Antilia</string>
+    <string key="place.6">Haji Ali</string>
+    <string key="place.7">Sea Link</string>
+    <string key="place.8">Worli</string>
+    <string key="text.mabrook">Badhai ho! +100</string>
+    <string key="tour.7.body">The white dot is you and the green dots are landmarks. Your destination shows bigger.</string>
+    <string key="page.T_R3S">Cameras flash above 90 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.fuelLow">Low fuel! Pull into the next left-lane station</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+  </city>
+</language>

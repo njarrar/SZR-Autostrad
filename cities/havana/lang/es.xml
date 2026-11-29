@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- havana: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Aguacero tropical</string>
+    <string key="card.tag">VUELTA DE 15 KM</string>
+    <string key="card.name">Vuelta por La Habana</string>
+    <string key="card.text">El Capitolio, la Catedral, El Morro sobre la bahía, el Malecón junto al mar, el Hotel Nacional y la Plaza de la Revolución. Por la derecha, en un carro de los años cincuenta.</string>
+    <string key="card.alt">Un carro rosado de los cincuenta en el Malecón, junto al mar</string>
+    <string key="text.radio0">Radio Son</string>
+    <string key="text.radio1">Piano del Malecón</string>
+    <string key="text.radio2">Reparto FM</string>
+    <string key="page.title">Vuelta por La Habana</string>
+    <string key="page.name">Vuelta por La Habana</string>
+    <string key="page.eyebrow">La Habana · Cuba</string>
+    <string key="page.alt">Manejando por La Habana</string>
+    <string key="page.blurb">Desde la plaza de la Catedral en La Habana Vieja por el Malecón, con El Morro al otro lado de la bahía y las olas en el muro, pasando el Hotel Nacional y el Habana Libre hasta el Vedado, alrededor de la Plaza de la Revolución, y de vuelta por Centro hasta la cúpula del Capitolio. En Cuba se maneja por la derecha.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de La Habana. En Cuba se maneja por la derecha, así que el carril lento es el derecho. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de La Habana, de la Catedral al Malecón o a la Plaza de la Revolución, y llega al final.</string>
+    <string key="text.bumpSign">POLICÍAS ACOSTADOS</string>
+    <string key="text.rateTop">¡Tremendo! ¡Campeón al timón!</string>
+    <string key="text.rateBad">Ahí, ahí, pero te falta práctica</string>
+    <string key="text.bumpHit">¡Policía acostado! Despacio</string>
+    <string key="text.loadCity">Construyendo La Habana...</string>
+    <string key="text.currency">pesos</string>
+    <string key="text.walkFalafel">¡Pan con lechón! Te perdonamos un golpe</string>
+    <string key="text.walkLemon">¡Guarapo! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Un cafecito! Todos te abren paso</string>
+    <string key="text.kidsBus">Guagua</string>
+    <string key="text.kidsRickshaw">Cocotaxi</string>
+    <string key="car.0.name">Chevrolet Bel Air</string>
+    <string key="car.0.sub">Clásico del 57</string>
+    <string key="car.0.pros">Grande y elegante, el tráfico se aparta</string>
+    <string key="car.0.cons">Largo y lento en las curvas</string>
+    <string key="car.1.name">Almendrón</string>
+    <string key="car.1.sub">Taxi colectivo</string>
+    <string key="car.1.pros">Cinco plazas y aguanta los golpes</string>
+    <string key="car.1.cons">Viejo y nada rápido</string>
+    <string key="car.2.name">Cocotaxi</string>
+    <string key="car.2.sub">Tres ruedas amarillo</string>
+    <string key="car.2.pros">Se cuela por todas partes, más puntos al pasar cerca</string>
+    <string key="car.2.cons">Lento, y se ladea si giras fuerte</string>
+    <string key="car.3.name">Lada 2107</string>
+    <string key="car.3.sub">Sedán soviético</string>
+    <string key="car.3.pros">Duro como un tanque, aguanta los golpes</string>
+    <string key="car.3.cons">Lento y pesado</string>
+    <string key="car.4.name">Guagua</string>
+    <string key="car.4.sub">Ómnibus</string>
+    <string key="car.4.pros">Muchas plazas para más tarifas</string>
+    <string key="car.4.cons">Largo, alto y lento para zigzaguear</string>
+    <string key="place.0">El Capitolio</string>
+    <string key="place.1">Catedral de La Habana</string>
+    <string key="place.2">El Morro</string>
+    <string key="place.3">Hotel Nacional</string>
+    <string key="place.4">Habana Libre</string>
+    <string key="place.5">Plaza de la Revolución</string>
+    <string key="place.6">Edificio FOCSA</string>
+    <string key="place.7">Universidad de La Habana</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="tour.7.body">El punto blanco eres tú y los verdes son lugares conocidos. Tu destino se ve más grande.</string>
+    <string key="page.T_R3S">Los radares disparan por encima de 90 km/h. Los badenes y los choques dañan el coche.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.bumpOk">Badén pasado con suavidad</string>
+    <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril derecho</string>
+    <string key="car.5.name">Coche de Fórmula 1</string>
+    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
+    <string key="car.5.cons">Frágil: cada choque duele</string>
+  </city>
+</language>

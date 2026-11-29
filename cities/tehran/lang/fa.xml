@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران پاییزی</string>
+    <string key="card.tag">دور ۲۸ کیلومتری</string>
+    <string key="card.name">دور تهران</string>
+    <string key="card.text">برج آزادی، بازار بزرگ، کاخ گلستان، پل طبیعت و برج میلاد، و البرز برفی پشت همه‌شان. از راست برانید.</string>
+    <string key="card.alt">یک تاکسی زرد در میدان آزادی، و برج سفید پشتش</string>
+    <string key="text.radio0">رادیو سنتور</string>
+    <string key="text.radio1">پاپ تهران</string>
+    <string key="text.radio2">بندری اف‌ام</string>
+    <string key="page.title">دور تهران</string>
+    <string key="page.name">دور تهران</string>
+    <string key="page.eyebrow">Tehran · تهران</string>
+    <string key="page.alt">رانندگی در خیابان‌های تهران</string>
+    <string key="page.blurb">از طاق سفید میدان آزادی به شرق در خیابان آزادی کنار تئاتر شهر، از سردر قدیمی باغ ملی تا کاخ گلستان و بازار بزرگ، به شمال در بزرگراه زیر پل طبیعت، به غرب تا برج میلاد، و برگشت به آزادی. البرز از شمال نگاه می‌کند. در ایران از راست رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی تهران می‌گذرد. در ایران از راست می‌رانند، پس لاین کند سمت راست است. بوق که بزنی ماشین جلویی کنار می‌رود.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی تهران انتخاب کن، از برج آزادی تا بازار و برج میلاد، و به آخرش برس.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.rateTop">دمت گرم! استاد رانندگی!</string>
+    <string key="text.rateBad">بد نیست، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! یواش</string>
+    <string key="text.loadCity">در حال ساختن تهران...</string>
+    <string key="text.currency">تومان</string>
+    <string key="text.walkFalafel">لبو! یک تنه بخشیده شد</string>
+    <string key="text.walkLemon">بستنی زعفرانی! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">چای داغ! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">وانت</string>
+    <string key="text.kidsRickshaw">ریکشا</string>
+    <string key="car.0.name">تویوتا لندکروزر</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی، و ماشین‌ها برایش کنار می‌روند</string>
+    <string key="car.0.cons">سنگین و در پیچ‌ها کند</string>
+    <string key="car.1.name">تاکسی سمند</string>
+    <string key="car.1.sub">تاکسی زرد</string>
+    <string key="car.1.pros">مسافر سوار می‌کند و همه می‌شناسندش</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">پژو ۴۰۵</string>
+    <string key="car.2.sub">سدان</string>
+    <string key="car.2.pros">سبک، امتیاز بیشتر برای لایی کشیدن</string>
+    <string key="car.2.cons">قدیمی است و تق‌تق می‌کند</string>
+    <string key="car.3.name">سایپا پراید</string>
+    <string key="car.3.sub">ماشین کوچک</string>
+    <string key="car.3.pros">کم‌خرج و راحت برای پارک</string>
+    <string key="car.3.cons">در سرعت بالا زور ندارد</string>
+    <string key="car.4.name">وانت زامیاد</string>
+    <string key="car.4.sub">وانت آبی</string>
+    <string key="car.4.pros">محکم، ضربه‌ها را تحمل می‌کند</string>
+    <string key="car.4.cons">کند و سنگین</string>
+    <string key="place.0">برج آزادی</string>
+    <string key="place.1">برج میلاد</string>
+    <string key="place.2">پل طبیعت</string>
+    <string key="place.3">کاخ گلستان</string>
+    <string key="place.4">بازار بزرگ</string>
+    <string key="place.5">باغ ملی</string>
+    <string key="place.6">تئاتر شهر</string>
+    <string key="place.7">کوه‌های البرز</string>
+    <string key="text.mabrook">مبارکه! +100</string>
+    <string key="tour.7.body">نقطه‌ی سفید شما هستید و نقطه‌های سبز جاهای دیدنی‌اند. مقصدتان بزرگ‌تر دیده می‌شود.</string>
+    <string key="page.T_R3S">دوربین بالای 90 کیلومتر بر ساعت عکس می‌گیرد. سرعت‌گیر و تصادف به ماشین آسیب می‌زند.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">جرثقیل خبر کنید</string>
+    <string key="text.bumpOk">آرام از سرعت‌گیر رد شدی</string>
+    <string key="text.fuelLow">بنزین دارد تمام می‌شود! از لاین راست وارد پمپ بنزین بعدی شو</string>
+    <string key="car.5.name">ماشین فرمول یک</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">سریع‌ترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">ظریف است، هر تصادف دردسر دارد</string>
+  </city>
+</language>

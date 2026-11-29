@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">पतझड़ की बारिश</string>
+    <string key="card.tag">28 किमी का चक्कर</string>
+    <string key="card.name">तेहरान का चक्कर</string>
+    <string key="card.text">आज़ादी टावर, बड़ा बाज़ार, गोलेस्तान महल, तबीअत पुल और मिलाद टावर, और सबके पीछे बर्फ़ से ढका अल्बोर्ज़। दाएँ चलें।</string>
+    <string key="card.alt">आज़ादी चौक पर पीली टैक्सी, पीछे सफ़ेद टावर</string>
+    <string key="text.radio0">रेडियो संतूर</string>
+    <string key="text.radio1">तेहरान पॉप</string>
+    <string key="text.radio2">बंदरी एफ़एम</string>
+    <string key="page.title">तेहरान का चक्कर</string>
+    <string key="page.name">तेहरान का चक्कर</string>
+    <string key="page.eyebrow">Tehran · तेहरान</string>
+    <string key="page.alt">तेहरान की सड़कों पर ड्राइविंग</string>
+    <string key="page.blurb">आज़ादी चौक के सफ़ेद मेहराब से पूरब में आज़ादी सड़क पर सिटी थिएटर के पास से, बाग़-ए-मेल्ली के पुराने दरवाज़े से गोलेस्तान महल और बड़े बाज़ार तक, उत्तर में हाईवे पर तबीअत पुल के नीचे से, पश्चिम में मिलाद टावर तक, और वापस आज़ादी। उत्तर से अल्बोर्ज़ पहाड़ दिखते हैं। ईरान में गाड़ियाँ दाईं ओर चलती हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क मोटे तौर पर तेहरान की असली जगहों से गुज़रती है। ईरान में दाईं ओर चलते हैं, इसलिए धीमी लेन दाईं है। हॉर्न देने पर आगे वाली गाड़ी जगह देती है।</string>
+    <string key="page.T_R1S">तेहरान की मशहूर जगहों के बीच एक सफ़र चुनें, आज़ादी टावर से बाज़ार या मिलाद टावर तक, और मंज़िल तक पहुँचें।</string>
+    <string key="text.bumpSign">स्पीड ब्रेकर</string>
+    <string key="text.rateTop">दमत गर्म! ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">बुरा नहीं, पर और अभ्यास करो</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.loadCity">तेहरान बन रहा है...</string>
+    <string key="text.currency">तोमान</string>
+    <string key="text.walkFalafel">गरम चुकंदर! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">केसर आइसक्रीम! अब तेज़ चलो</string>
+    <string key="text.walkCoffee">गरम चाय! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">पिकअप</string>
+    <string key="text.kidsRickshaw">रिक्शा</string>
+    <string key="car.0.name">टोयोटा लैंड क्रूज़र</string>
+    <string key="car.0.sub">एसयूवी</string>
+    <string key="car.0.pros">मज़बूत, और ट्रैफ़िक रास्ता देता है</string>
+    <string key="car.0.cons">भारी और मोड़ने में सुस्त</string>
+    <string key="car.1.name">समंद टैक्सी</string>
+    <string key="car.1.sub">पीली टैक्सी</string>
+    <string key="car.1.pros">सवारी उठाती है और सब इसे जानते हैं</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">प्यूज़ो 405</string>
+    <string key="car.2.sub">सेडान</string>
+    <string key="car.2.pros">हल्की, पास से निकलने पर ज़्यादा अंक</string>
+    <string key="car.2.cons">पुरानी है, खड़खड़ाती है</string>
+    <string key="car.3.name">साइपा प्राइड</string>
+    <string key="car.3.sub">छोटी कार</string>
+    <string key="car.3.pros">सस्ती और पार्क करना आसान</string>
+    <string key="car.3.cons">तेज़ रफ़्तार पर ज़्यादा दम नहीं</string>
+    <string key="car.4.name">ज़ामियाद पिकअप</string>
+    <string key="car.4.sub">नीला पिकअप</string>
+    <string key="car.4.pros">मज़बूत, टक्करें झेल लेता है</string>
+    <string key="car.4.cons">धीमा और भारी</string>
+    <string key="place.0">आज़ादी टावर</string>
+    <string key="place.1">मिलाद टावर</string>
+    <string key="place.2">तबीअत पुल</string>
+    <string key="place.3">गोलेस्तान महल</string>
+    <string key="place.4">बड़ा बाज़ार</string>
+    <string key="place.5">बाग़-ए-मेल्ली</string>
+    <string key="place.6">सिटी थिएटर</string>
+    <string key="place.7">अल्बोर्ज़ पहाड़</string>
+    <string key="text.mabrook">मुबारक! +100</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़ोटो खींचता है। स्पीड ब्रेकर और टक्कर से गाड़ी को नुक़सान होता है।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">क्रेन बुलाओ</string>
+    <string key="text.bumpOk">ब्रेकर आराम से पार</string>
+    <string key="text.fuelLow">पेट्रोल ख़त्म होने वाला है! अगले पंप पर दाईं लेन से मुड़ें</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">गेम की सबसे तेज़ कार, सड़क को गोंद की तरह पकड़ती है</string>
+    <string key="car.5.cons">नाज़ुक है, हर टक्कर भारी पड़ती है</string>
+  </city>
+</language>

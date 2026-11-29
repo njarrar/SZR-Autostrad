@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- havana: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">उष्णकटिबंधीय बौछार</string>
+    <string key="card.tag">15 किमी का चक्कर</string>
+    <string key="card.name">हवाना का चक्कर</string>
+    <string key="card.text">कैपिटोलियो, गिरजाघर, बंदरगाह पर एल मोरो, समंदर किनारे मालेकॉन, होटल नासियोनल और क्रांति चौक। दाएँ चलें, पचास के दशक की गाड़ी में।</string>
+    <string key="card.alt">मालेकॉन पर पचास के दशक की गुलाबी गाड़ी, बगल में समंदर</string>
+    <string key="text.radio0">रेडियो सोन</string>
+    <string key="text.radio1">मालेकॉन पियानो</string>
+    <string key="text.radio2">रेपार्तो एफ़एम</string>
+    <string key="page.title">हवाना का चक्कर</string>
+    <string key="page.name">हवाना का चक्कर</string>
+    <string key="page.eyebrow">Havana · हवाना</string>
+    <string key="page.alt">हवाना की सड़कों पर ड्राइविंग</string>
+    <string key="page.blurb">पुराने हवाना में गिरजाघर के चौक से मालेकॉन पर, बंदरगाह के पार एल मोरो और समुद्री दीवार पर लहरें, होटल नासियोनल और हवाना लिब्रे के पास से वेदादो तक, क्रांति चौक के चारों ओर, और सेंट्रो होते हुए कैपिटोलियो के गुंबद तक वापसी। क्यूबा में गाड़ियाँ दाईं ओर चलती हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क मोटे तौर पर हवाना की असली जगहों से गुज़रती है। क्यूबा में दाईं ओर चलते हैं, इसलिए धीमी लेन दाईं है। हॉर्न देने पर आगे वाली गाड़ी जगह देती है।</string>
+    <string key="page.T_R1S">हवाना की मशहूर जगहों के बीच एक सफ़र चुनें, गिरजाघर से मालेकॉन या क्रांति चौक तक, और मंज़िल तक पहुँचें।</string>
+    <string key="text.bumpSign">स्पीड ब्रेकर</string>
+    <string key="text.rateTop">त्रेमेंदो! ड्राइविंग चैंपियन!</string>
+    <string key="text.rateBad">ठीक है, पर और अभ्यास करो</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.loadCity">हवाना बन रहा है...</string>
+    <string key="text.currency">पेसो</string>
+    <string key="text.walkFalafel">क्यूबन सैंडविच! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">गन्ने का रस! अब तेज़ चलो</string>
+    <string key="text.walkCoffee">क्यूबन कॉफ़ी! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">बस</string>
+    <string key="text.kidsRickshaw">कोको टैक्सी</string>
+    <string key="car.0.name">शेवरले बेल एयर</string>
+    <string key="car.0.sub">1957 की क्लासिक</string>
+    <string key="car.0.pros">बड़ी और शानदार, ट्रैफ़िक रास्ता देता है</string>
+    <string key="car.0.cons">लंबी और मोड़ने में सुस्त</string>
+    <string key="car.1.name">अलमेंद्रोन</string>
+    <string key="car.1.sub">शेयर टैक्सी</string>
+    <string key="car.1.pros">पाँच सवारियाँ, और टक्करें झेल लेती है</string>
+    <string key="car.1.cons">पुरानी और तेज़ नहीं</string>
+    <string key="car.2.name">कोको टैक्सी</string>
+    <string key="car.2.sub">पीला तीन पहिया</string>
+    <string key="car.2.pros">हर जगह से निकल जाता है, पास से निकलने पर ज़्यादा अंक</string>
+    <string key="car.2.cons">धीमा है, और तेज़ मोड़ पर झुक जाता है</string>
+    <string key="car.3.name">लाडा 2107</string>
+    <string key="car.3.sub">सोवियत सेडान</string>
+    <string key="car.3.pros">टैंक जैसी, टक्करें झेल लेती है</string>
+    <string key="car.3.cons">धीमी और भारी</string>
+    <string key="car.4.name">गुआगुआ</string>
+    <string key="car.4.sub">सिटी बस</string>
+    <string key="car.4.pros">कई सीटें यानी ज़्यादा किराया</string>
+    <string key="car.4.cons">लंबी, ऊँची और लेन बदलने में सुस्त</string>
+    <string key="place.0">कैपिटोलियो</string>
+    <string key="place.1">हवाना गिरजाघर</string>
+    <string key="place.2">एल मोरो</string>
+    <string key="place.3">होटल नासियोनल</string>
+    <string key="place.4">हवाना लिब्रे</string>
+    <string key="place.5">क्रांति चौक</string>
+    <string key="place.6">फ़ोकसा</string>
+    <string key="place.7">हवाना विश्वविद्यालय</string>
+    <string key="text.mabrook">बधाई हो! +100</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़ोटो खींचता है। स्पीड ब्रेकर और टक्कर से गाड़ी को नुक़सान होता है।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">क्रेन बुलाओ</string>
+    <string key="text.bumpOk">ब्रेकर आराम से पार</string>
+    <string key="text.fuelLow">पेट्रोल ख़त्म होने वाला है! अगले पंप पर दाईं लेन से मुड़ें</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">गेम की सबसे तेज़ कार, सड़क को गोंद की तरह पकड़ती है</string>
+    <string key="car.5.cons">नाज़ुक है, हर टक्कर भारी पड़ती है</string>
+  </city>
+</language>

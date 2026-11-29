@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">বর্ষার বৃষ্টি</string>
+    <string key="card.tag">২২ কিমি চক্কর</string>
+    <string key="card.name">ঢাকা চক্কর</string>
+    <string key="card.text">লেকের ধারে সংসদ ভবন, শহীদ মিনার, কার্জন হল, হাতিরঝিল, আহসান মঞ্জিল আর লালবাগ কেল্লা। বাঁ দিক দিয়ে চালান, সবুজ সিএনজিকে জায়গা দিন।</string>
+    <string key="card.alt">ঢাকার জ্যামে সবুজ সিএনজি, পেছনে সংসদ ভবন</string>
+    <string key="text.radio0">বাউল রেডিও</string>
+    <string key="text.radio1">ব্যান্ড এফএম</string>
+    <string key="text.radio2">নজরুলগীতি</string>
+    <string key="page.title">ঢাকা চক্কর</string>
+    <string key="page.name">ঢাকা চক্কর</string>
+    <string key="page.eyebrow">Dhaka · ঢাকা</string>
+    <string key="page.alt">ঢাকার রাস্তায় গাড়ি চালানো</string>
+    <string key="page.blurb">পুরান ঢাকার লালবাগ কেল্লার লাল ইট আর নদীর ধারের আহসান মঞ্জিল থেকে, মতিঝিলের সাদা শাপলা আর বায়তুল মোকাররমের পাশ দিয়ে, হাতিরঝিল ধরে গুলশানের উঁচু ভবন পর্যন্ত, লেকের ধারের সংসদ ভবন ঘুরে, বিশ্ববিদ্যালয় আর শহীদ মিনার হয়ে ফেরা। বাংলাদেশে গাড়ি চলে বাঁ দিকে।</string>
+    <string key="page.T_MAPNOTE">রাস্তাটা মোটামুটি ঢাকার আসল জায়গাগুলো ধরে গেছে। বাংলাদেশে বাঁ দিকে চলে, তাই ধীর লেন বাঁয়ে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">ঢাকার দর্শনীয় জায়গাগুলোর মধ্যে একটা যাত্রা বেছে নিন, লালবাগ কেল্লা থেকে হাতিরঝিল বা সংসদ ভবন, শেষ পর্যন্ত পৌঁছান।</string>
+    <string key="text.bumpSign">স্পিড ব্রেকার</string>
+    <string key="text.rateTop">জোস! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">ঠিক আছে, তবে আরও অনুশীলন লাগবে</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.loadCity">ঢাকা তৈরি হচ্ছে...</string>
+    <string key="text.currency">টাকা</string>
+    <string key="text.walkFalafel">ফুচকা! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">ডাবের পানি! এখন দ্রুত হাঁটছেন</string>
+    <string key="text.walkCoffee">দুধ চা! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">মিনিবাস</string>
+    <string key="text.kidsRickshaw">সিএনজি</string>
+    <string key="car.0.name">টয়োটা প্রাডো</string>
+    <string key="car.0.sub">এসইউভি</string>
+    <string key="car.0.pros">শক্তপোক্ত, আর ট্রাফিক পথ ছেড়ে দেয়</string>
+    <string key="car.0.cons">ভারী, মোড় নিতে ধীর</string>
+    <string key="car.1.name">সিএনজি অটোরিকশা</string>
+    <string key="car.1.sub">সবুজ তিন চাকার</string>
+    <string key="car.1.pros">যেকোনো ফাঁক দিয়ে বেরোয়, গ্যাস কম খায়, যাত্রী তোলে; খাঁচাটা শক্ত রাখে</string>
+    <string key="car.1.cons">ধীর, জোরে মোড় নিলে কাত হয়</string>
+    <string key="car.2.name">টয়োটা প্রিমিও</string>
+    <string key="car.2.sub">সেডান</string>
+    <string key="car.2.pros">ফ্লাইওভারে দ্রুত আর মসৃণ</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">টয়োটা এক্সিও</string>
+    <string key="car.3.sub">ছোট গাড়ি</string>
+    <string key="car.3.pros">ছোট আর চটপটে, কাছ ঘেঁষে পার হলে বাড়তি পয়েন্ট</string>
+    <string key="car.3.cons">বেশি গতিতে তেমন জোর নেই</string>
+    <string key="car.4.name">রঙিন মিনিবাস</string>
+    <string key="car.4.sub">মিনিবাস</string>
+    <string key="car.4.pros">অনেক আসন মানে বেশি ভাড়া, আর প্রতিটা পাশে নকশা</string>
+    <string key="car.4.cons">লম্বা, উঁচু, লেন বদলাতে ধীর</string>
+    <string key="place.0">সংসদ ভবন</string>
+    <string key="place.1">শহীদ মিনার</string>
+    <string key="place.2">কার্জন হল</string>
+    <string key="place.3">হাতিরঝিল</string>
+    <string key="place.4">গুলশান</string>
+    <string key="place.5">বায়তুল মোকাররম</string>
+    <string key="place.6">আহসান মঞ্জিল</string>
+    <string key="place.7">লালবাগ কেল্লা</string>
+    <string key="place.8">শাপলা চত্বর</string>
+    <string key="text.mabrook">অভিনন্দন! +100</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি, সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় করে দেখায়।</string>
+    <string key="page.T_R3S">ঘণ্টায় 90 কিমির বেশি হলে ক্যামেরা ছবি তোলে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রেকার ডাকুন</string>
+    <string key="text.bumpOk">ব্রেকার আস্তে পার হলেন</string>
+    <string key="text.fuelLow">তেল প্রায় শেষ! সামনের পাম্পে বাঁ লেন দিয়ে ঢুকুন</string>
+    <string key="car.5.name">ফর্মুলা ওয়ান গাড়ি</string>
+    <string key="car.5.sub">রেসিং গাড়ি</string>
+    <string key="car.5.pros">গেমের সবচেয়ে দ্রুত গাড়ি, রাস্তা আঠার মতো ধরে রাখে</string>
+    <string key="car.5.cons">নাজুক, প্রতিটা ধাক্কায় ক্ষতি</string>
+  </city>
+</language>
