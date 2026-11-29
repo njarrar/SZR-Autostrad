@@ -45,7 +45,7 @@
     <string key="page.T_PAUSED">En pausa</string>
     <string key="page.T_RESUME">Seguir</string>
     <string key="page.T_QUIT">Volver al menú</string>
-    <string key="page.T_CITIES">Todas las ciudades</string>
+    <string key="page.T_CITIES">Ciudades</string>
     <string key="page.T_CITIES_S">Ciudades</string>
     <string key="page.T_AGAIN">Otra vez</string>
     <string key="page.T_NEWTRIP">Otro viaje</string>
