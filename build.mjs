@@ -109,20 +109,38 @@ for (const id of CITIES) {
   const S = landingOf(langs[DEFAULT_LANG]);
   const pack = Object.fromEntries(Object.values(langs).map((l) => [l.code, { name: l.name, dir: l.dir, s: landingOf(l) }]));
   const cfg = Object.fromEntries(CITIES.map((id) => { const sb = {}; new Function('window', fs.readFileSync(here + `cities/${id}/city.js`, 'utf8'))(sb); return [id, sb.CITY]; }));
-  const cards = CITIES.map((id) => `    <a class="city c-${id}" href="${id}/" data-game>
-      <img src="img/${id}.png" alt="${esc(S[id + '.alt'])}" data-t-alt="${id}.alt">
-      <div class="txt">
-        <span class="en" data-t="${id}.tag">${S[id + '.tag']}</span>
-        <h2 data-t="${id}.name">${S[id + '.name']}</h2>
-        <p data-t="${id}.text">${S[id + '.text']}</p>
-        <span class="play" data-t="play">${S.play}</span>
-        <span class="ver">${STAMP}</span>
+  // cities sit under a region heading; city.js may set `region`, else this map, else 'more'
+  const REGIONS = ['mideast', 'africa', 'asia', 'europe', 'americas', 'more'];
+  const REGION_OF = { amman: 'mideast', dubai: 'mideast', riyadh: 'mideast', tehran: 'mideast', nairobi: 'africa', johannesburg: 'africa',
+    karachi: 'asia', mumbai: 'asia', dhaka: 'asia', paris: 'europe', madrid: 'europe', milan: 'europe', havana: 'americas', losangeles: 'americas', newyork: 'americas' };
+  const regionOf = (id) => { const r = cfg[id].region || REGION_OF[id] || 'more'; if (!REGIONS.includes(r)) throw new Error(`cities/${id}/city.js: unknown region '${r}'`); return r; };
+  // the search box matches a city by its name and tag in every language, so a name typed in any script finds it
+  const findText = (id) => [id, ...Object.values(langs).flatMap((l) => [l.cities[id]['card.name'], l.cities[id]['card.tag'], l.cities[id]['page.name']])].join(' ').replace(/<[^>]*>/g, ' ');
+  const card = (id) => `      <a class="city c-${id}" href="${id}/" data-game data-id="${id}" data-find="${esc(findText(id))}">
+        <img src="img/${id}.png" alt="${esc(S[id + '.alt'])}" data-t-alt="${id}.alt" loading="lazy">
+        <div class="txt">
+          <span class="en" data-t="${id}.tag">${S[id + '.tag']}</span>
+          <h3 data-t="${id}.name">${S[id + '.name']}</h3>
+          <p data-t="${id}.text">${S[id + '.text']}</p>
+          <span class="play" data-t="play">${S.play}</span>
+          <span class="ver">${STAMP}</span>
+        </div>
+      </a>`;
+  const used = REGIONS.filter((r) => CITIES.some((id) => regionOf(id) === r));
+  for (const r of used) if (!(('rg_' + r) in S)) throw new Error('missing landing string rg_' + r);
+  const cards = used.map((r) => `    <section class="region" data-region="${r}" aria-labelledby="rg-${r}">
+      <h2 class="rgh" id="rg-${r}" data-t="rg_${r}">${S['rg_' + r]}</h2>
+      <div class="cities">
+${CITIES.filter((id) => regionOf(id) === r).map(card).join('\n')}
       </div>
-    </a>`).join('\n');
+    </section>`).join('\n');
+  const count = (r) => CITIES.filter((id) => !r || regionOf(id) === r).length;
+  const chips = [`<button type="button" class="chip" data-chip="all" aria-pressed="true"><span data-t="all">${S.all}</span> <b>${count()}</b></button>`]
+    .concat(used.length > 1 ? used.map((r) => `<button type="button" class="chip" data-chip="${r}" aria-pressed="false"><span data-t="rg_${r}">${S['rg_' + r]}</span> <b>${count(r)}</b></button>`) : []).join('');
   const colors = (k) => CITIES.map((id) => `.c-${id} { --c: ${(cfg[id].card || {})[k] || (cfg[id].card || {}).color || 'var(--ink)'}; }`).join(' ');
   let html = fs.readFileSync(here + 'src/landing.html', 'utf8');
-  html = html.replace('__CARDS__', () => cards).replace('__CARD_COLORS__', () => colors('color')).replace('__CARD_COLORS_DARK__', () => colors('dark'));
-  html = html.replace(/__L_([a-zA-Z0-9]+)__/g, (m, k) => { if (!(k in S)) throw new Error('missing landing string ' + k); return S[k]; });
+  html = html.replace('__CARDS__', () => cards).replace('__CHIPS__', () => chips).replace('__CARD_COLORS__', () => colors('color')).replace('__CARD_COLORS_DARK__', () => colors('dark'));
+  html = html.replace(/__L_([a-zA-Z0-9_]+)__/g, (m, k) => { if (!(k in S)) throw new Error('missing landing string ' + k); return S[k]; });
   html = html.replace('__LANG__', DEFAULT_LANG).replace('__DIR__', langs[DEFAULT_LANG].dir).replace('__LANGS__', () => 'window.LANGS = ' + json(pack) + ';');
   fs.writeFileSync(here + 'dist/index.html', html);
   // each city's cover picture

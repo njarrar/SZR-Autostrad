@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>SZR Autostrad</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f16'/%3E%3Cpath d='M18 52 L28 12 H36 L46 52 Z' fill='%23253041'/%3E%3Crect x='30.5' y='16' width='3' height='10' rx='1.5' fill='%23f5b83d'/%3E%3Crect x='30.5' y='34' width='3' height='12' rx='1.5' fill='%23f5b83d'/%3E%3C/svg%3E">
-<meta name="description" content="Five 3D driving games in the browser, set on real roads in Amman, Dubai, Riyadh, Nairobi and Johannesburg.">
+<meta name="description" content="3D driving games in the browser, set on real roads in cities around the world.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Lalezar&display=swap">
 <style>
-/* Layout: one column, a title, then a card per city, side by side, that stack on phones. */
+/* Layout: one column, a title, a sticky bar to find a city (search box and region chips), then the cities under region headings. */
 :root {
   --bg: #efe7d8; --ink: #22190f; --muted: #6c5f4f; --card: #fbf7ef; --line: #ddd0b8;
   --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
@@ -35,19 +35,45 @@ header { display: flex; flex-direction: column; gap: 8px; }
 .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
 h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 9vw, 92px); line-height: 1; margin: 0; text-wrap: balance; }
 header p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
-.cities { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.picker { position: sticky; top: 0; z-index: 10; background: var(--bg); margin: -12px 0 -18px; padding: max(12px, env(safe-area-inset-top, 0px)) 0 12px; display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 10px; align-items: center; }
+.find { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 0 16px; min-height: 48px; cursor: text; }
+.find:focus-within { border-color: var(--ink); }
+.find svg { flex: none; color: var(--muted); }
+.find input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 500 17px var(--body); padding: 10px 0; outline: none; -webkit-appearance: none; appearance: none; }
+.find input::placeholder { color: var(--muted); opacity: 1; }
+.find kbd { flex: none; }
+.again { flex: none; display: inline-flex; align-items: center; gap: 6px; max-width: 45%; background: var(--ink); color: var(--bg); text-decoration: none; border-radius: 999px; padding: 0 18px; min-height: 48px; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.again b { overflow: hidden; text-overflow: ellipsis; }
+[dir="rtl"] .again svg { transform: scaleX(-1); }
+.again:focus-visible, .chip:focus-visible { outline: 3px solid var(--muted); outline-offset: 2px; }
+.again[hidden] { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { flex: none; font: 600 15px var(--body); color: var(--ink); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 6px 14px; min-height: 40px; cursor: pointer; white-space: nowrap; }
+.chip b { font-weight: 600; color: var(--muted); margin-inline-start: 2px; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.chip[aria-pressed="true"] b { color: inherit; opacity: .7; }
+.list { display: flex; flex-direction: column; gap: 30px; }
+.region { display: flex; flex-direction: column; gap: 12px; }
+.region[hidden], .city[hidden], .none[hidden] { display: none; }
+.rgh { margin: 0; font: 700 14px var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+[dir="rtl"] .rgh { letter-spacing: 0; }
+.none { margin: 0; color: var(--muted); font-size: 17px; }
+.cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
 .city { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; color: inherit; text-decoration: none; transition: transform .15s; }
 .city:hover { transform: translateY(-3px); }
 .city:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
 .city img { display: block; width: 100%; aspect-ratio: 1280 / 760; object-fit: cover; }
-.city .txt { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.city h2 { font-family: var(--display); font-weight: 400; font-size: 44px; line-height: 1; margin: 0; color: var(--c); }
+.city .txt { flex: 1; padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.city h3 { font-family: var(--display); font-weight: 400; font-size: 38px; line-height: 1; margin: 0; color: var(--c); }
 .city .en { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--muted); }
-[dir="rtl"] h1, [dir="rtl"] .city h2 { line-height: 1.22; }
+[dir="rtl"] h1, [dir="rtl"] .city h3 { line-height: 1.22; }
 [dir="rtl"] .eyebrow, [dir="rtl"] .city .en { letter-spacing: 0; }
-.city p { margin: 0; color: var(--muted); }
+/* Bengali and Hindi letters reach above and below the line */
+:lang(bn) h1, :lang(hi) h1 { line-height: 1.25; }
+.city p { margin: 0 0 6px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 .city .ver { font-size: 12px; color: var(--muted); direction: ltr; unicode-bidi: isolate; }
-.play { margin-top: 10px; align-self: flex-start; background: var(--c); color: var(--card); font-family: var(--display); font-size: 24px; padding: 8px 22px 4px; border-radius: 12px; }
+.play { margin-top: auto; align-self: flex-start; background: var(--c); color: var(--card); font-family: var(--display); font-size: 24px; padding: 8px 22px 4px; border-radius: 12px; }
 /* each city's color comes from its city.js */
 __CARD_COLORS__
 @media (prefers-color-scheme: dark) { __CARD_COLORS_DARK__ }
@@ -58,21 +84,36 @@ kbd { font: 600 12px var(--body); background: var(--card); border: 1px solid var
 footer { font-size: 13px; color: var(--muted); }
 footer a { color: inherit; }
 .introShort, .app .web, .app footer a { display: none; }
-/* phones: a short intro and the cities as slim rows, so every Play button fits on the first screen */
-@media (max-width: 560px) {
+/* phones, and short screens such as a phone held sideways: a short intro and the cities as small tiles,
+   so many fit on one screen; the whole tile is the link */
+@media (max-width: 560px), (max-height: 520px) {
   .wrap { padding-top: max(24px, calc(env(safe-area-inset-top, 0px) + 12px)); gap: 22px; }
   h1 { font-size: 30px; }
   .intro { display: none; }
   .introShort { display: block; font-size: 15px; }
-  .cities { grid-template-columns: 1fr; gap: 8px; }
-  .city { flex-direction: row; }
-  .city img { width: 104px; aspect-ratio: auto; flex: none; }
-  .city .txt { padding: 8px 12px; gap: 0; }
-  .city .en { font-size: 11px; }
-  .city h2 { font-size: 28px; }
-  .city p, .city .ver { display: none; }
-  .play { margin-top: 6px; font-size: 18px; padding: 6px 16px 3px; }
+  .list { gap: 22px; }
+  .region { gap: 8px; }
+  .cities { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .city { border-radius: 14px; }
+  .city img { aspect-ratio: 16 / 10; }
+  .city .txt { padding: 8px 10px 10px; gap: 0; }
+  .city .en { font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .city h3 { font-size: 24px; }
+  .city p, .city .ver, .city .play { display: none; }
+  /* the chips scroll sideways in one line instead of taking two */
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -20px; padding-inline: 20px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .find { min-height: 44px; }
+  .again { min-height: 44px; padding: 0 14px; }
+  .again span { display: none; }
 }
+/* sideways phone: search and chips share one line to leave room for the cities */
+@media (max-height: 520px) and (min-width: 600px) {
+  .picker { flex-direction: row; align-items: center; }
+  .bar { flex: 0 0 42%; }
+  .chips { flex: 1; min-width: 0; margin-inline: 0; padding-inline: 0; }
+}
+@media (hover: none) { .find kbd { display: none; } }
 @media (prefers-reduced-motion: reduce) { .city { transition: none; } .city:hover { transform: none; } }
 </style>
 </head>
@@ -84,9 +125,17 @@ footer a { color: inherit; }
     <p class="intro"><span data-t="intro">__L_intro__</span> <span class="web" data-t="introWeb">__L_introWeb__</span></p>
     <p class="introShort" data-t="introShort">__L_introShort__</p>
   </header>
-  <section class="cities">
+  <div class="picker" role="search">
+    <div class="bar">
+      <label class="find"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="find" data-t-ph="find" placeholder="__L_find__" aria-label="__L_find__" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><kbd>/</kbd></label>
+      <a class="again" href="./" data-again hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-t="last">__L_last__</span> <b></b></a>
+    </div>
+    <div class="chips" role="group">__CHIPS__</div>
+  </div>
+  <div class="list">
 __CARDS__
-  </section>
+    <p class="none" data-t="none" role="status" hidden>__L_none__</p>
+  </div>
   <section class="how">
     <div><h3 data-t="how1t">__L_how1t__</h3><p data-t="how1">__L_how1__</p></div>
     <div><h3 data-t="how2t">__L_how2t__</h3><p data-t="how2">__L_how2__</p></div>
@@ -112,6 +161,8 @@ __LANGS__
     if (L.s.title) document.title = L.s.title;
     document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = L.s[el.dataset.t]; });
     document.querySelectorAll('[data-t-alt]').forEach(function (el) { el.alt = L.s[el.dataset.tAlt]; });
+    document.querySelectorAll('[data-t-ph]').forEach(function (el) { el.placeholder = L.s[el.dataset.tPh]; el.setAttribute('aria-label', L.s[el.dataset.tPh]); });
+    showAgain();
     document.querySelectorAll('a[data-game]').forEach(function (a) { a.href = a.getAttribute('href').split('?')[0] + '?lang=' + l; });
     var b = document.querySelector('[data-lang-switch]'); b.textContent = L.name; b.lang = l;
     b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
@@ -134,6 +185,68 @@ __LANGS__
       b.after(pop); b.setAttribute('aria-expanded', 'true');
     };
   }
+  // ---------- finding a city: search box, region chips, and the last city played ----------
+  var find = document.getElementById('find'), list = document.querySelector('.list'), picker = document.querySelector('.picker');
+  var none = document.querySelector('.none'), again = document.querySelector('[data-again]');
+  var chips = [].slice.call(document.querySelectorAll('[data-chip]')), sections = [].slice.call(document.querySelectorAll('.region'));
+  var cards = [].slice.call(document.querySelectorAll('.city'));
+  var region = 'all', last = null;
+  try { region = localStorage.getItem('szr:region') || 'all'; last = localStorage.getItem('szr:last'); } catch (e) {}
+  if (!document.querySelector('[data-chip="' + region + '"]')) region = 'all';
+  // lower case, no accents or Arabic vowel marks, one form of each Arabic/Persian letter, no spaces or dashes
+  function norm(t) {
+    t = String(t).toLowerCase();
+    try { t = t.normalize('NFD'); } catch (e) {}
+    return t.replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/[ىیي]/g, 'ي').replace(/[کك]/g, 'ك').replace(/[\s\-.'’·]+/g, '');
+  }
+  cards.forEach(function (a) { a._f = norm(a.dataset.find); });
+  function update() {
+    var q = norm(find.value), any = false;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.chip === (q ? 'all' : region))); });
+    sections.forEach(function (sec) {
+      var n = 0;
+      sec.querySelectorAll('.city').forEach(function (a) { var ok = q ? a._f.indexOf(q) >= 0 : (region === 'all' || sec.dataset.region === region); a.hidden = !ok; if (ok) n++; });
+      sec.hidden = !n; if (n) any = true;
+    });
+    none.hidden = any;
+  }
+  // after a change, bring the top of the list back under the bar if the page was scrolled past it
+  function toTop() { var y = list.getBoundingClientRect().top + window.scrollY - picker.offsetHeight - 12; if (window.scrollY > y) window.scrollTo(0, y); }
+  chips.forEach(function (c) {
+    c.onclick = function () {
+      region = c.dataset.chip; find.value = '';
+      try { localStorage.setItem('szr:region', region); } catch (e) {}
+      update(); toTop();
+    };
+  });
+  find.addEventListener('input', function () { update(); toTop(); });
+  find.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { if (find.value) { find.value = ''; update(); } else find.blur(); e.preventDefault(); }
+    if (e.key === 'Enter') { var a = cards.filter(function (c) { return !c.hidden; })[0]; if (a) { remember(a.dataset.id); location.href = a.href; } e.preventDefault(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== find && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); find.focus(); }
+  });
+  function remember(id) { try { localStorage.setItem('szr:last', id); } catch (e) {} }
+  cards.forEach(function (a) { a.addEventListener('click', function () { remember(a.dataset.id); }); });
+  // "Play again" opens the city played last time, named in the language shown
+  function showAgain() {
+    var card = last && document.querySelector('.city[data-id="' + last + '"]');
+    if (!card) { again.hidden = true; return; }
+    var name = card.querySelector('h3').textContent;
+    again.hidden = false; again.querySelector('b').textContent = name;
+    again.href = card.getAttribute('href').split('?')[0] + '?lang=' + l; again.title = name;
+  }
+  update();
+  // a region chosen last time may sit past the edge of the chip row on a phone: scroll the row to it
+  (function () { var c = document.querySelector('[data-chip="' + region + '"]'), row = c && c.parentNode; if (c && row.scrollWidth > row.clientWidth) row.scrollLeft += c.getBoundingClientRect().left - row.getBoundingClientRect().left - 20; })();
+  // Android back: close the language list, or clear the search, before leaving the app
+  window.autostradBack = function () {
+    var p = document.querySelector('.langpop');
+    if (p) { p.remove(); return true; }
+    if (find.value) { find.value = ''; update(); find.blur(); return true; }
+    return false;
+  };
   apply();
   document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.langpop, [data-lang-switch]')) { var p = document.querySelector('.langpop'); if (p) p.remove(); } });
   // inside the phone apps: no talk of browsers, and on iPhone the clock and battery show

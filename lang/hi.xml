@@ -307,11 +307,21 @@
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
-    <string key="h1">अम्मान, दुबई, रियाद, नैरोबी और जोहान्सबर्ग की सड़कों पर गाड़ी चलाएँ</string>
-    <string key="intro">असली सड़कों पर पाँच 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और बिना टक्कर और बिना स्पीड कैमरे में पकड़े गाड़ियों से आगे निकलें।</string>
+    <string key="h1">दुनिया भर के शहरों की असली सड़कों पर गाड़ी चलाएँ</string>
+    <string key="intro">असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और बिना टक्कर और बिना स्पीड कैमरे में पकड़े गाड़ियों से आगे निकलें।</string>
     <string key="introWeb">कंप्यूटर या फ़ोन के ब्राउज़र में खेलें।</string>
-    <string key="introShort">असली सड़कों पर पाँच 3D ड्राइविंग खेल। शहर चुनें और चल पड़ें।</string>
+    <string key="introShort">असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें और चल पड़ें।</string>
     <string key="play">खेलें</string>
+    <string key="find">शहर खोजें</string>
+    <string key="all">सब</string>
+    <string key="rg_mideast">मध्य पूर्व</string>
+    <string key="rg_africa">अफ़्रीका</string>
+    <string key="rg_asia">एशिया</string>
+    <string key="rg_europe">यूरोप</string>
+    <string key="rg_americas">अमेरिका</string>
+    <string key="rg_more">और शहर</string>
+    <string key="none">इस नाम का कोई शहर नहीं। कोई और नाम आज़माएँ।</string>
+    <string key="last">फिर से खेलें</string>
     <string key="how1t">चलाना</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> रेस, <kbd>↓</kbd> ब्रेक, <kbd>←</kbd> <kbd>→</kbd> लेन बदलें, <kbd>Space</kbd> हॉर्न, <kbd>N</kbd> नाइट्रो। फ़ोन पर स्क्रीन के बटन इस्तेमाल करें।]]></string>
     <string key="how2t">अंक</string>
