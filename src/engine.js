@@ -1218,7 +1218,8 @@ function carParts(kind, body, extra, noWheels) {
     for (let k = -2; k <= 2; k++) P.push(box(0x22262b, k * wid * 0.10, y0 + bh + 0.205, -0.3, 0.08, 0.015, len * 0.28));
     // Panoramic front windshield + rear window + individual framed side windows with black mullions
     P.push(box(GLASS, 0, y0 + bh * 0.62, -len / 2 + 0.05, wid * 0.90, bh * 0.40, 0.08, { rx: 0.10 }));
-    P.push(box(GLASS, 0, y0 + bh * 0.66, len / 2 - 0.03, wid * 0.84, bh * 0.32, 0.06));
+    P.push(box(GLASS, 0, y0 + bh * 0.66, len / 2 + (deck ? 0.1 : -0.03), wid * 0.84, bh * 0.32, 0.06));
+    if (deck) P.push(box(GLASS, 0, y0 + bh * 0.34, len / 2 + 0.1, wid * 0.8, bh * 0.18, 0.06));
     P.push(box(GLASS, 0, y0 + bh * 0.67, 0.18, wid - 0.01, bh * 0.33, len * 0.86));
     const nBay = big ? 7 : 5, bayL = (len * 0.82) / nBay;
     for (let k = 0; k <= nBay; k++) {

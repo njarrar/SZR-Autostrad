@@ -1,16 +1,21 @@
 # SZR Autostrad
 
-Five 3D driving games that run in the browser, set on real roads in three Arab cities and two African ones:
+Ten 3D driving games that run in the browser, set on real roads in three Arab cities, two African ones, four in South Asia and Iran, and one in the Caribbean:
 
 - **لفّة عمّان (Amman Loop):** a 22 km loop over the hills of Amman, past Abdali, the King Abdullah I Mosque, the Citadel, the Raghadan flagpole, the Roman Theatre, Rainbow Street, Abdoun Bridge, the 7th Circle and Mecca Mall.
 - **لفّة دبي (Dubai Loop):** a 47 km loop at sunset, down Sheikh Zayed Road past the Dubai Frame, the Museum of the Future, Emirates Towers, Burj Khalifa and Mall of the Emirates to the Marina and Ain Dubai, then back along Jumeirah past Burj Al Arab and Jumeirah Mosque.
 - **لفّة الرياض (Riyadh Loop):** a 43 km loop on a hot, hazy afternoon, from Masmak Fort and the Grand Mosque in the old town past Murabba Palace, the Water Tower and the TV Tower, up King Fahd Road past Al Faisaliah and Kingdom Centre to the financial district, then west past Riyadh Park and Boulevard City to old Diriyah and back.
 - **Nairobi Loop:** a 32 km loop under the jacaranda trees, from KICC and Uhuru Park past Nyayo Stadium and Wilson Airport, along the edge of Nairobi National Park with its giraffes and acacias, out to Bomas of Kenya and The Junction, then up through Upper Hill and Westlands to the National Museum.
 - **Johannesburg Loop:** a 46 km loop on the highveld, from the Carlton Centre over Nelson Mandela Bridge past Hillbrow Tower and Ponte, north to Sandton and Mandela Square, then south west to Soweto's painted Orlando Towers, FNB Stadium, Gold Reef City and the yellow mine dumps.
+- **Karachi Loop:** a 27 km loop in the dusty sea wind, from Empress Market past the white Mazar-e-Quaid, down Shahrah-e-Faisal to Defence and the dome of Masjid-e-Tooba, along the sea at Clifton where camels walk the sand, and back by Teen Talwar, Mohatta Palace and Frere Hall.
+- **Mumbai Loop:** a 22 km loop in the monsoon, from the Gateway of India and the Taj past CSMT station and the Rajabai Clock Tower, along Marine Drive to Chowpatty beach, up Malabar Hill past Antilia, past Haji Ali out in the sea to Worli and the Sea Link.
+- **Dhaka Loop:** a 22 km loop, from Lalbagh Fort and the Pink Palace in Old Dhaka past the white lily of Shapla Chattar and Baitul Mukarram, along Hatirjheel lake to Gulshan, round Louis Kahn's Parliament on its lake, and back by Curzon Hall and the Shaheed Minar.
+- **Tehran Loop:** a 28 km loop under the Alborz mountains, from the Azadi Tower past the City Theatre and the Bagh-e Melli gate to Golestan Palace and the Grand Bazaar, north under the Tabiat Bridge, and west past the Milad Tower.
+- **Havana Loop:** a 15 km loop in a 1950s car, from the Cathedral square along the Malecón with El Morro across the harbour, past the Hotel Nacional, the Habana Libre and FOCSA, round the Plaza de la Revolución, and back to El Capitolio.
 
-Each city has its own look. Amman has white and beige stone houses stacked up the hills on both sides of the road, with balconies, black and white water tanks, solar heaters and dishes on the roofs, and steel bars left on top for the next floor. Dubai has a wall of glass towers along Sheikh Zayed Road that mirror the sunset sky, the Metro running beside the road on its raised track with gold stations and a moving train, and green lawns and palms along the road. Riyadh has low mud colored Najdi walls with pointed tops in the old town, glass and stone towers along King Fahd Road with the blue Metro line on its raised track beside it, walled beige villas with palms, and the mud brick lanes of Diriyah. Nairobi has red tin roofs, purple jacaranda trees, flat topped acacias and loud matatus with art down their sides. Johannesburg has rows of small Soweto houses with tin roofs, glass towers in Sandton, white minibus taxis and flat yellow mine dumps.
+Each city has its own look. Amman has white and beige stone houses stacked up the hills on both sides of the road, with balconies, black and white water tanks, solar heaters and dishes on the roofs, and steel bars left on top for the next floor. Dubai has a wall of glass towers along Sheikh Zayed Road that mirror the sunset sky, the Metro running beside the road on its raised track with gold stations and a moving train, and green lawns and palms along the road. Riyadh has low mud colored Najdi walls with pointed tops in the old town, glass and stone towers along King Fahd Road with the blue Metro line on its raised track beside it, walled beige villas with palms, and the mud brick lanes of Diriyah. Nairobi has red tin roofs, purple jacaranda trees, flat topped acacias and loud matatus with art down their sides. Johannesburg has rows of small Soweto houses with tin roofs, glass towers in Sandton, white minibus taxis and flat yellow mine dumps. Karachi has painted trucks and minibuses with chains and bright panels, and rickshaws everywhere. Mumbai has black and yellow autos and taxis, red BEST double deckers and Art Deco blocks along the sea. Dhaka has green CNG rickshaws in their steel cages and packed brick lanes in the old town. Tehran has yellow taxis, blue Zamyad pickups and the snowy Alborz wall behind the city. Havana has old American cars in every colour, yellow coco taxis and pastel houses along the Malecón.
 
-In Nairobi and Johannesburg you drive on the left, so the slow lane, the stops and the fuel stations are on the left too.
+In Nairobi, Johannesburg, Karachi, Mumbai and Dhaka you drive on the left, so the slow lane, the stops and the fuel stations are on the left too. Road signs in the new cities are in the local language over English: Urdu in Karachi, Hindi in Mumbai, Bengali in Dhaka, Persian in Tehran and Spanish in Havana.
 
 The cars have shiny paint that reflects the sky, rounded bodies, wheel arches and five spoke wheels.
 
@@ -49,13 +54,18 @@ The page lets you pick a city. Each game also has its own address:
 - Riyadh: https://njarrar.github.io/SZR-Autostrad/riyadh/
 - Nairobi: https://njarrar.github.io/SZR-Autostrad/nairobi/
 - Johannesburg: https://njarrar.github.io/SZR-Autostrad/johannesburg/
+- Karachi: https://njarrar.github.io/SZR-Autostrad/karachi/
+- Mumbai: https://njarrar.github.io/SZR-Autostrad/mumbai/
+- Dhaka: https://njarrar.github.io/SZR-Autostrad/dhaka/
+- Tehran: https://njarrar.github.io/SZR-Autostrad/tehran/
+- Havana: https://njarrar.github.io/SZR-Autostrad/havana/
 
 They work on a computer or a phone, upright or sideways.
 
 To play offline:
 
 1. Download or clone this repo.
-2. Open `dist/amman.html`, `dist/dubai.html`, `dist/riyadh.html`, `dist/nairobi.html` or `dist/johannesburg.html` in Chrome, Edge, Safari or Firefox.
+2. Open a city page such as `dist/amman.html`, `dist/nairobi.html` or `dist/karachi.html` in Chrome, Edge, Safari or Firefox.
 
 That's it. Each game is one file. It needs an internet connection the first time to load three.js and the fonts.
 
@@ -325,10 +335,14 @@ If damage reaches 100% the car breaks down and the trip ends. In free drive, the
 
 ### 2.37 (November 2026)
 
+- **Five new cities.** Karachi, Mumbai, Dhaka, Tehran and Havana, each with its own landmarks, cars, radio stations, street phrases, fines in local money, number plates and pixel postcards. Karachi, Mumbai and Dhaka drive on the left.
+- **New cars.** The auto rickshaw (`kind: 'rickshaw'`, with `extra.cage` for Dhaka's CNG bars) and the 1950s American car (`kind: 'classic'`). Buses can be double deckers (`extra.deck`) and buses and trucks can carry painted panels (`extra.art`).
+- **Local road signs.** `signs` in `city.js` takes any language code, so signs show that language over English, in one line for English and Spanish.
+- **New music.** Raga scales (Yaman, Bhairav, Kafi) and the Persian Shur, keherwa, bhangra, qawwali, 6/8, son and dembow rhythms, and sitar, santur, harmonium and trumpet leads.
 - **Finding a city.** The city list has a search box and a row of region buttons (Middle East, Africa, Asia, Europe, Americas), with the cities under a heading for each region. The search finds a city by its name in any of the game's languages. Press <kbd>/</kbd> to jump to it, <kbd>Enter</kbd> to open the first match and <kbd>Esc</kbd> to clear it. A **Play again** button opens the city you played last. On phones the cities show as small tiles so more fit on screen. A city's region comes from `region` in its `city.js`.
 - **Five new languages.** Urdu, Bengali, Spanish, Persian and Hindi join English and Arabic, for players in Pakistan, Bangladesh, Cuba, Iran and India. Urdu and Persian read right to left like Arabic. Each language has its own files: `lang/<code>.xml` and `cities/<city>/lang/<code>.xml`.
 - **Language list.** The language button at the top of the menu now opens a list of every language instead of switching to the next one. The game also picks the first of your browser's languages that it has.
-- **Fonts.** Bengali and Hindi text use Noto Sans Bengali and Noto Sans Devanagari. Road signs stay in Arabic and English like the real ones, with the metre mark in Arabic only when the game is in Arabic.
+- **Fonts.** Bengali and Hindi text use Noto Sans Bengali and Noto Sans Devanagari. Road signs in the first five cities stay in Arabic and English like the real ones, with the metre mark in Arabic only when the game is in Arabic.
 - **Google Play pages.** `store-play/upload.mjs` sends the store text and screenshots in `store-play/` for each language that has a folder there. Tick **listing** when you run the Play Store workflow. Release notes for the new languages live in `store-notes/<code>.txt`.
 
 ### 2.36 (November 2026)
