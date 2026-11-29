@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">বর্ষার বৃষ্টি</string>
+    <string key="card.tag">২২ কিমি চক্কর</string>
+    <string key="card.name">মুম্বাই চক্কর</string>
+    <string key="card.text">গেটওয়ে অফ ইন্ডিয়া, সিএসএমটি স্টেশন, মেরিন ড্রাইভ, চৌপাটি সৈকত, সমুদ্রের মাঝে হাজি আলি আর সি লিংক। বাঁ দিক দিয়ে চালান, অটোর দিকে খেয়াল রাখুন।</string>
+    <string key="card.alt">মেরিন ড্রাইভে কালো-হলুদ অটো, পাশে সমুদ্র</string>
+    <string key="text.radio0">ফিল্মি এফএম</string>
+    <string key="text.radio1">বোম্বাই ভাংড়া</string>
+    <string key="text.radio2">হাজি আলি কাওয়ালি</string>
+    <string key="page.title">মুম্বাই চক্কর</string>
+    <string key="page.name">মুম্বাই চক্কর</string>
+    <string key="page.eyebrow">Mumbai · মুম্বাই</string>
+    <string key="page.alt">মুম্বাইয়ের রাস্তায় গাড়ি চালানো</string>
+    <string key="page.blurb">গেটওয়ে অফ ইন্ডিয়া থেকে ফোর্টের পুরনো পাথরের দালান আর সিএসএমটি স্টেশন পেরিয়ে, মেরিন ড্রাইভ ধরে চৌপাটি, মালাবার হিলে উঠে, সমুদ্রের হাজি আলি পেরিয়ে ওরলির উঁচু ভবন আর সি লিংক, তারপর শহরের ভিড়ের মাঝ দিয়ে ফেরা। ভারতে গাড়ি চলে বাঁ দিকে।</string>
+    <string key="page.T_MAPNOTE">রাস্তাটা মোটামুটি মুম্বাইয়ের আসল জায়গাগুলো ধরে গেছে। ভারতে বাঁ দিকে চলে, তাই ধীর লেন বাঁয়ে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">মুম্বাইয়ের দর্শনীয় জায়গাগুলোর মধ্যে একটা যাত্রা বেছে নিন, গেটওয়ে অফ ইন্ডিয়া থেকে হাজি আলি বা সি লিংক, শেষ পর্যন্ত পৌঁছান।</string>
+    <string key="text.bumpSign">স্পিড ব্রেকার</string>
+    <string key="text.rateTop">একদম ঝাক্কাস! ড্রাইভিংয়ের হিরো!</string>
+    <string key="text.rateBad">চলবে, তবে আরও অনুশীলন লাগবে</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.loadCity">মুম্বাই তৈরি হচ্ছে...</string>
+    <string key="text.currency">রুপি</string>
+    <string key="text.walkFalafel">বড়া পাও! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">ডাবের পানি! এখন দ্রুত হাঁটছেন</string>
+    <string key="text.walkCoffee">কাটিং চা! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">বেস্ট বাস</string>
+    <string key="text.kidsRickshaw">অটো</string>
+    <string key="car.0.name">মাহিন্দ্রা স্করপিও</string>
+    <string key="car.0.sub">এসইউভি</string>
+    <string key="car.0.pros">শক্তপোক্ত, আর ট্রাফিক পথ ছেড়ে দেয়</string>
+    <string key="car.0.cons">ভারী, মোড় নিতে ধীর</string>
+    <string key="car.1.name">কালি-পিলি ট্যাক্সি</string>
+    <string key="car.1.sub">কালো-হলুদ ট্যাক্সি</string>
+    <string key="car.1.pros">যাত্রী তোলে, শক্ত আর খরচ কম</string>
+    <string key="car.1.cons">পুরনো, দ্রুত নয়</string>
+    <string key="car.2.name">অটোরিকশা</string>
+    <string key="car.2.sub">তিন চাকার</string>
+    <string key="car.2.pros">যেকোনো ফাঁক দিয়ে বেরোয়, তেল কম খায়, যাত্রী তোলে</string>
+    <string key="car.2.cons">ধীর, জোরে মোড় নিলে কাত হয়</string>
+    <string key="car.3.name">মারুতি সুইফট</string>
+    <string key="car.3.sub">ছোট গাড়ি</string>
+    <string key="car.3.pros">ছোট আর চটপটে, কাছ ঘেঁষে পার হলে বাড়তি পয়েন্ট</string>
+    <string key="car.3.cons">বেশি গতিতে তেমন জোর নেই</string>
+    <string key="car.4.name">বেস্ট দোতলা বাস</string>
+    <string key="car.4.sub">শহরের বাস</string>
+    <string key="car.4.pros">ত্রিশ আসন মানে বেশি ভাড়া, আর ওপর থেকে দৃশ্য</string>
+    <string key="car.4.cons">লম্বা, উঁচু, লেন বদলাতে ধীর</string>
+    <string key="place.0">গেটওয়ে অফ ইন্ডিয়া</string>
+    <string key="place.1">সিএসএমটি স্টেশন</string>
+    <string key="place.2">রাজাবাই ক্লক টাওয়ার</string>
+    <string key="place.3">ওয়াংখেড়ে স্টেডিয়াম</string>
+    <string key="place.4">চৌপাটি</string>
+    <string key="place.5">অ্যান্টিলিয়া</string>
+    <string key="place.6">হাজি আলি</string>
+    <string key="place.7">সি লিংক</string>
+    <string key="place.8">ওরলি</string>
+    <string key="text.mabrook">অভিনন্দন! +100</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি, সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় করে দেখায়।</string>
+    <string key="page.T_R3S">ঘণ্টায় 90 কিমির বেশি হলে ক্যামেরা ছবি তোলে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রেকার ডাকুন</string>
+    <string key="text.bumpOk">ব্রেকার আস্তে পার হলেন</string>
+    <string key="text.fuelLow">তেল প্রায় শেষ! সামনের পাম্পে বাঁ লেন দিয়ে ঢুকুন</string>
+    <string key="car.5.name">ফর্মুলা ওয়ান গাড়ি</string>
+    <string key="car.5.sub">রেসিং গাড়ি</string>
+    <string key="car.5.pros">গেমের সবচেয়ে দ্রুত গাড়ি, রাস্তা আঠার মতো ধরে রাখে</string>
+    <string key="car.5.cons">নাজুক, প্রতিটা ধাক্কায় ক্ষতি</string>
+  </city>
+</language>

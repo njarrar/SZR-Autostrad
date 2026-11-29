@@ -1,5 +1,5 @@
 window.CITY = {
-  id: 'karachi', order: 102, seed: 71, hills: false, lanes: 3, limit: 80, tolerance: 10,
+  id: 'karachi', order: 102, region: 'asia', seed: 71, hills: false, lanes: 3, limit: 80, tolerance: 10,
   // Pakistan drives on the left; road signs carry Urdu over English
   drive: 'left', signs: 'ur',
   // speeding fines grow with how far over you are: [km/h over, rupees]; a crash is fined as rash driving
@@ -53,11 +53,11 @@ window.CITY = {
   landmarks: [
     { lat: 24.8753, lon: 67.0410, build: 'mazar', clear: 110, view: 220 },
     { lat: 24.8605, lon: 67.0283, build: 'empressMarket', clear: 60, view: 140 },
-    { lat: 24.8475, lon: 67.0300, build: 'frereHall', clear: 70, view: 140 },
-    { lat: 24.8120, lon: 67.0330, build: 'mohatta', clear: 60, view: 140 },
-    { lat: 24.8300, lon: 67.0335, build: 'teenTalwar', clear: 30, view: 120 },
-    { lat: 24.8180, lon: 67.0265, build: 'bahriaIcon', clear: 80, view: 260 },
-    { lat: 24.7930, lon: 67.0540, build: 'seaView', clear: 30, view: 160 },
+    { lat: 24.8465, lon: 67.0283, build: 'frereHall', clear: 70, view: 140 },
+    { lat: 24.8112, lon: 67.0321, build: 'mohatta', clear: 60, view: 140 },
+    { lat: 24.8300, lon: 67.0325, build: 'teenTalwar', clear: 30, view: 120 },
+    { lat: 24.8178, lon: 67.0295, build: 'bahriaIcon', clear: 80, view: 260 },
+    { lat: 24.7965, lon: 67.0540, build: 'seaView', clear: 20, view: 160 },
     { lat: 24.8230, lon: 67.0650, build: 'tooba', clear: 90, view: 180 },
     { lat: 24.8525, lon: 66.9990, build: 'merewether', clear: 40, view: 140 }
   ],

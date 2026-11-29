@@ -3616,7 +3616,7 @@ LB.teenTalwar = (g) => {
     sw.add(mesh(new THREE.BoxGeometry(4.2, 0.7, 0.9), white, 0, 3.4, 0));
     sw.add(mesh(CYL(0.45, 0.45, 2.8, 8), white, 0, 1.6, 0));
     sw.position.set(x, 1, z); sw.rotation.y = a; sw.rotation.z = Math.sin(a) * 0.06; sw.rotation.x = -Math.cos(a) * 0.06; g.add(sw);
-  }
+  }  g.scale.setScalar(1.6);
 };
 LB.bahriaIcon = (g) => {
   // Bahria Icon Tower: the tallest building in Pakistan, a slim glass tower that narrows as it climbs, by the sea at Clifton
@@ -3666,9 +3666,148 @@ LB.merewether = (g) => {
   const sp = mesh(new THREE.ConeGeometry(4.6, 10, 4), stone, 0, 35, 0); sp.rotation.y = Math.PI / 4; g.add(sp);
 };
 
+// ---------- Mumbai ----------
+LB.gateway = (g) => {
+  // the Gateway of India: a great yellow basalt arch on the harbour front, with the red domes of the Taj hotel behind
+  const stone = lam(0xd8b87e), dark = lam(0x6a5440), water = lam(0x3f7a8a, { emissive: 0x0d2630 }), plaza = lam(0xcfc6b4);
+  g.add(mesh(new THREE.BoxGeometry(160, 0.6, 70), plaza, 0, 0.3, 10));
+  g.add(mesh(new THREE.BoxGeometry(420, 0.4, 200), water, 0, 0.35, -130));
+  g.add(mesh(new THREE.BoxGeometry(30, 26, 14), stone, 30, 13, -10));
+  archSlot(g, dark, 30, 0, -2.9, 11, 18);
+  for (const s of [-1, 1]) {
+    g.add(mesh(CYL(2.4, 2.6, 30, 8), stone, 30 + s * 15, 15, -3)); g.add(domeMesh(2.6, stone, 30 + s * 15, 30, -3, 1.4));
+    archSlot(g, dark, 30 + s * 9.5, 3, -2.9, 3, 7);
+  }
+  g.add(domeMesh(5, stone, 30, 26, -10, 0.8));
+  // the Taj Mahal Palace: grey and cream stone, many floors of arched windows, and red domes
+  const taj = lam(0xd8ccb4), red = lam(0xb0402e), win = lam(0x5a5048);
+  g.add(mesh(new THREE.BoxGeometry(90, 30, 26), taj, -40, 15, -30));
+  for (let y = 4; y < 28; y += 5) for (let x = -82; x <= 2; x += 6) g.add(mesh(new THREE.BoxGeometry(2.2, 2.8, 0.3), win, x, y, -16.8));
+  g.add(mesh(CYL(9, 9, 6, 16), taj, -40, 33, -30)); g.add(domeMesh(9, red, -40, 36, -30, 1.25));
+  for (const x of [-80, -60, -20, 0]) { g.add(mesh(CYL(3.6, 3.6, 3, 10), taj, x, 31.5, -22)); g.add(domeMesh(3.6, red, x, 33, -22, 1.2)); }
+};
+LB.csmt = (g) => {
+  // Chhatrapati Shivaji Maharaj Terminus: the great Gothic station, a ribbed stone dome over the middle and turrets on every corner
+  const stone = lam(0xd8bc8e), band = lam(0x9a5a3a), dark = lam(0x5a4638), dome = lam(0xc0a888);
+  g.add(mesh(new THREE.BoxGeometry(40, 30, 30), stone, 0, 15, -6));
+  for (const s of [-1, 1]) {
+    g.add(mesh(new THREE.BoxGeometry(46, 20, 18), stone, s * 43, 10, -2));
+    g.add(mesh(new THREE.BoxGeometry(16, 24, 22), stone, s * 70, 12, 6));
+    for (const y of [7, 14]) g.add(mesh(new THREE.BoxGeometry(46.4, 0.8, 18.4), band, s * 43, y, -2));
+    for (let x = 4; x < 44; x += 5) { archSlot(g, dark, s * (20 + x), 2, 7.1, 2.2, 3.6); archSlot(g, dark, s * (20 + x), 9.5, 7.1, 1.8, 2.6); }
+    for (const dx of [-7, 7]) { g.add(mesh(CYL(1.4, 1.4, 30, 8), stone, s * 70 + dx, 15, 17)); g.add(mesh(new THREE.ConeGeometry(1.6, 5, 8), dome, s * 70 + dx, 32.5, 17)); }
+    const hip = mesh(new THREE.ConeGeometry(9, 9, 4), band, s * 70, 28.5, 6); hip.rotation.y = Math.PI / 4; g.add(hip);
+  }
+  for (const y of [10, 20]) g.add(mesh(new THREE.BoxGeometry(40.4, 0.8, 30.4), band, 0, y, -6));
+  archSlot(g, dark, 0, 2, 9.1, 8, 10); archSlot(g, dark, 0, 21, 9.1, 6, 5);
+  g.add(mesh(CYL(9, 10, 10, 8), stone, 0, 35, -6));
+  g.add(domeMesh(9, dome, 0, 40, -6, 1.35));
+  for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, rib = mesh(new THREE.BoxGeometry(0.5, 12, 0.5), band, Math.sin(a) * 8.2, 44, -6 + Math.cos(a) * 8.2); rib.rotation.set(Math.cos(a) * 0.6, 0, -Math.sin(a) * 0.6); g.add(rib); }
+  g.add(mesh(CYL(0.6, 0.9, 6, 8), lam(0x8a7a60), 0, 55, -6));
+  for (const [x, z] of [[-20, 9], [20, 9], [-20, -21], [20, -21]]) { g.add(mesh(CYL(1.6, 1.6, 36, 8), stone, x, 18, z)); g.add(mesh(new THREE.ConeGeometry(1.8, 6, 8), dome, x, 39, z)); }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.rajabai = (g) => {
+  // Rajabai Clock Tower: a slim Gothic tower over the university gardens, with a lantern and spire on top
+  const stone = lam(0xd8c8a0), band = lam(0xa88a5a), dark = lam(0x5a4c3c);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 60), lam(0x5f8a3a), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(70, 14, 16), stone, -20, 7, -14));
+  for (let x = -52; x <= 12; x += 6) archSlot(g, dark, x, 2, -5.9, 2, 4);
+  g.add(mesh(new THREE.BoxGeometry(12, 50, 12), stone, 30, 25, -6));
+  for (const y of [14, 28, 42]) g.add(mesh(new THREE.BoxGeometry(12.6, 0.8, 12.6), band, 30, y, -6));
+  clockFaces(g, 30, 46, -6, 12);
+  g.add(mesh(new THREE.BoxGeometry(9, 12, 9), stone, 30, 56, -6));
+  for (let k = 0; k < 4; k++) { const f = new THREE.Group(); f.position.set(30, 0, -6); f.rotation.y = k * Math.PI / 2; g.add(f); archSlot(f, dark, 0, 51, 4.6, 3, 6); }
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(mesh(new THREE.ConeGeometry(0.9, 7, 6), stone, 30 + a * 5.5, 65, -6 + b * 5.5));
+  const sp = mesh(new THREE.ConeGeometry(5.8, 20, 8), band, 30, 72, -6); g.add(sp);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.wankhede = (g) => {
+  // Wankhede Stadium: the cricket ground by Marine Drive, its white sail roofs over the stands and tall floodlights
+  const stand = lam(0xd8d4cc), seat = lam(0x1f5fa8), field = lam(0x4f8f3a), roof = lam(0xf4f4f0);
+  const og = new THREE.Group(); og.scale.set(1.1, 1, 1); g.add(og);
+  og.add(mesh(CYL(62, 62, 0.4, 40), field, 0, 0.3, 0));
+  og.add(mesh(new THREE.BoxGeometry(4, 0.5, 22), lam(0xc8b48a), 0, 0.5, 0));
+  const st = new THREE.Mesh(new THREE.CylinderGeometry(84, 64, 22, 48, 1, true), new THREE.MeshLambertMaterial({ color: 0x1f5fa8, side: THREE.DoubleSide })); st.position.y = 11; og.add(st);
+  const outer = new THREE.Mesh(new THREE.CylinderGeometry(85, 85, 24, 48, 1, true), new THREE.MeshLambertMaterial({ color: 0xd8d4cc, side: THREE.DoubleSide })); outer.position.y = 12; og.add(outer);
+  for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2, r = mesh(new THREE.ConeGeometry(14, 8, 3), roof, Math.sin(a) * 80, 27, Math.cos(a) * 80); r.rotation.y = a; r.rotation.x = Math.PI / 2.4; og.add(r); }
+  for (const [x, z] of [[-90, -60], [90, -60], [-90, 60], [90, 60]]) { g.add(mesh(CYL(0.9, 1.3, 55, 8), stand, x, 27.5, z)); g.add(mesh(new THREE.BoxGeometry(10, 5, 1), new THREE.MeshBasicMaterial({ color: 0xfff6d8 }), x, 56, z)); }
+  void seat;
+};
+LB.chowpatty = (g) => {
+  // Girgaum Chowpatty: the city beach at the end of Marine Drive, bhel puri stalls, kites, and families at the water
+  const sand = lam(0xd8c49a), wet = lam(0xb8a47a);
+  g.add(mesh(new THREE.BoxGeometry(260, 1, 110), sand, 0, 0.5, -25));
+  g.add(mesh(new THREE.BoxGeometry(260, 1.1, 24), wet, 0, 0.5, -86));
+  const cols = [0xc8102e, 0xf2c400, 0x1f6b3a, 0x1f4e9c, 0xff9933, 0xe83e8c];
+  for (let k = 0; k < 9; k++) {
+    const x = -88 + k * 22, c = cols[k % cols.length];
+    g.add(mesh(new THREE.BoxGeometry(6, 2.4, 4), lam(0xe8e2d6), x, 1.2, 10));
+    g.add(mesh(new THREE.BoxGeometry(7, 0.3, 5.2), lam(c), x, 3.0, 10.4));
+    g.add(mesh(new THREE.ConeGeometry(2.4, 1.2, 8), lam(cols[(k + 2) % cols.length]), x + 8, 2.6, -20)); g.add(mesh(CYL(0.06, 0.06, 2.4, 4), lam(0x5a4632), x + 8, 1.2, -20));
+  }
+  // kites up over the sand
+  for (const [x, y, z, c] of [[-40, 34, -40, 0xc8102e], [10, 42, -55, 0xf2c400], [50, 30, -35, 0x1f6b3a]]) { const kt = mesh(new THREE.BoxGeometry(2.4, 2.4, 0.1), lam(c), x, y, z); kt.rotation.z = Math.PI / 4; g.add(kt); }
+  for (const x of [-120, -100, 105, 125]) palmTree(g, x, 18, 10);
+};
+LB.antilia = (g) => {
+  // Antilia: the odd tower on Altamount Road, floors stacked out of line with gardens hanging off the terraces
+  const conc = lam(0xb8b0a0), glass = windowMaterial(C.look.windows, true), green = lam(0x4f7f32);
+  glass.color.set(0x8a9aa6);
+  let y = 0;
+  for (let k = 0; k < 9; k++) {
+    const h = 12 + (k % 3) * 4, w = 30 - (k % 2) * 6, dx = ((k * 7) % 5 - 2) * 2.4, dz = ((k * 3) % 4 - 1.5) * 2.4;
+    g.add(mesh(new THREE.BoxGeometry(w, h, 24), glass, dx, y + h / 2, dz));
+    g.add(mesh(new THREE.BoxGeometry(w + 6, 1.2, 28), conc, dx, y + h + 0.6, dz));
+    if (k % 2) g.add(mesh(new THREE.BoxGeometry(w + 4, 1.6, 4), green, dx, y + h + 1.8, dz + 12));
+    y += h + 1.2;
+  }
+  g.add(mesh(new THREE.BoxGeometry(8, 22, 8), conc, 18, y / 2, -10));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hajiAli = (g) => {
+  // Haji Ali Dargah: the white shrine with its domes and minaret on a rock in the sea, reached by a long low causeway
+  const white = lam(0xf4f2ea), rock = lam(0x6b6560), path = lam(0xb8b0a0);
+  g.add(mesh(CYL(34, 40, 4, 16), rock, 0, 0.5, 0));
+  g.add(mesh(new THREE.BoxGeometry(5, 1.2, 420), path, 0, 0.4, 230));
+  g.add(mesh(new THREE.BoxGeometry(40, 10, 28), white, 0, 7, 0));
+  g.add(mesh(CYL(7, 7, 5, 16), white, 0, 14.5, 0)); g.add(domeMesh(7, white, 0, 17, 0, 1.35));
+  for (const [x, z] of [[-14, -8], [14, -8], [-14, 8], [14, 8]]) g.add(domeMesh(3, white, x, 12, z, 1.3));
+  g.add(mesh(CYL(1.6, 2, 34, 10), white, 18, 17, -10)); g.add(mesh(CYL(2.4, 2.4, 1.2, 10), white, 18, 28, -10)); g.add(mesh(new THREE.ConeGeometry(1.6, 5, 10), white, 18, 36.5, -10));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.seaLink = (g) => {
+  // the Bandra Worli Sea Link: a long road bridge over the bay, its cables fanning out from tall concrete towers
+  const conc = lam(0xd8d4cc), cable = lam(0xe8e4dc);
+  g.add(mesh(new THREE.BoxGeometry(1400, 2.4, 24), conc, 0, 22, 0));
+  for (let x = -680; x <= 680; x += 50) g.add(mesh(CYL(1.6, 2, 22, 8), conc, x, 11, 0));
+  for (const px of [-160, 160]) {
+    // an upside down Y: two legs that meet above the deck and carry on up as one
+    for (const s of [-1, 1]) { const leg = mesh(new THREE.BoxGeometry(3, 70, 3), conc, px, 35, s * 9); leg.rotation.x = -s * 0.14; g.add(leg); }
+    g.add(mesh(new THREE.BoxGeometry(4, 60, 4), conc, px, 98, 0));
+    for (let k = 1; k <= 9; k++) for (const d of [-1, 1]) {
+      const bx = px + d * k * 15, top = 120 - k * 3, dx = bx - px, dy = 23.5 - top;
+      const c = mesh(new THREE.BoxGeometry(Math.hypot(dx, dy), 0.3, 0.3), cable, (px + bx) / 2, (top + 23.5) / 2, 0);
+      c.rotation.z = Math.atan2(dy, dx); g.add(c);
+    }
+  }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.worliTowers = (g) => {
+  // Worli: the new supertall apartment towers, white and glass, standing over the old mill district
+  const cols = [0xf2f0ea, 0xa9bccb, 0xe8e4dc, 0x8fa9bf];
+  [[0, 0, 30, 280], [44, -24, 26, 230], [-40, -18, 26, 190], [20, 40, 22, 150]].forEach(([x, z, w, h], i) => {
+    const m = windowMaterial(C.look.windows, i % 2 === 1); m.color.set(cols[i]);
+    g.add(mesh(new THREE.BoxGeometry(w, h, w * 0.8), m, x, h / 2, z));
+    g.add(mesh(new THREE.BoxGeometry(w * 0.6, 14, w * 0.5), lam(0xd8d4cc), x, h + 7, z));
+  });
+  g.add(mesh(new THREE.BoxGeometry(120, 12, 80), lam(0xd8d0c0), 0, 6, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
 function buildLandmarks() {
   for (const lm of LMS) {
-    const g = new THREE.Group();
+    const g = new THREE.Group(); g.name = 'lm:' + lm.build;
     (LB[lm.build] || LB.fountain)(g, lm);
     let x = lm.x, z = lm.z;
     const minOff = HW + (lm.clear || 60);
