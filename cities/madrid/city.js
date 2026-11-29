@@ -1,7 +1,7 @@
 window.CITY = {
   id: 'madrid', order: 301, region: 'europe', seed: 73, hills: true, lanes: 3, limit: 70, tolerance: 10,
   // Spain drives on the right; road signs show the Spanish names
-  signs: 'en',
+  signs: 'es',
   // speed camera fines in euros, by how far over you are: [km/h over, €]; a crash is fined as reckless driving
   fines: { radar: [[10, 100], [30, 300], [40, 400], [50, 500], [60, 600]], crash: 200 }, tripHop: 3,
   origin: [40.44, -3.69],

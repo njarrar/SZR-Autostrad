@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Autumn rain</string>
+    <string key="card.tag">28 KM LOOP</string>
+    <string key="card.name">Tehran Loop</string>
+    <string key="card.text">Azadi Tower, the Grand Bazaar, Golestan Palace, the Tabiat Bridge and the Milad Tower, with the snowy Alborz behind it all. Keep right.</string>
+    <string key="card.alt">A yellow taxi at Azadi Square, the white tower behind it</string>
+    <string key="text.radio0">Radio Santur</string>
+    <string key="text.radio1">Tehran Pop</string>
+    <string key="text.radio2">Bandari FM</string>
+    <string key="page.title">Tehran Loop</string>
+    <string key="page.name">Tehran Loop</string>
+    <string key="page.eyebrow">Tehran · Iran</string>
+    <string key="page.alt">Driving through Tehran</string>
+    <string key="page.blurb">From the white arch of Azadi Square east along Azadi Street past the City Theatre, through the old gate of Bagh-e Melli to Golestan Palace and the Grand Bazaar, north up the highway under the Tabiat Bridge, west to the Milad Tower, and back to Azadi. The Alborz mountains watch from the north. Iran drives on the right.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Tehran. Iran drives on the right, so the slow lane is on the right. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Tehran landmarks, from Azadi Tower to the Bazaar to the Milad Tower, and reach the end.</string>
+    <string key="text.bumpSign">SPEED BUMPS</string>
+    <string key="text.rateTop">Damet garm! Driving ustad!</string>
+    <string key="text.rateBad">Not bad, but practise more</string>
+    <string key="text.bumpHit">Bump! Yavash</string>
+    <string key="text.loadCity">Building Tehran...</string>
+    <string key="text.currency">toman</string>
+    <string key="text.walkFalafel">Hot beetroot! One bump forgiven</string>
+    <string key="text.walkLemon">Saffron ice cream! Walking faster</string>
+    <string key="text.walkCoffee">Hot tea! Everyone makes way</string>
+    <string key="text.kidsBus">Pickup</string>
+    <string key="text.kidsRickshaw">Rickshaw</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">Strong, and the traffic moves over for it</string>
+    <string key="car.0.cons">Heavy and slow to turn</string>
+    <string key="car.1.name">Samand taxi</string>
+    <string key="car.1.sub">Yellow taxi</string>
+    <string key="car.1.pros">Picks up fares and the traffic knows it</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Peugeot 405</string>
+    <string key="car.2.sub">Sedan</string>
+    <string key="car.2.pros">Light on its feet, extra points for close passes</string>
+    <string key="car.2.cons">Old, so it rattles</string>
+    <string key="car.3.name">Saipa Pride</string>
+    <string key="car.3.sub">Small car</string>
+    <string key="car.3.pros">Cheap to run and easy to park</string>
+    <string key="car.3.cons">Not much power up top</string>
+    <string key="car.4.name">Zamyad pickup</string>
+    <string key="car.4.sub">Blue pickup</string>
+    <string key="car.4.pros">Built tough, shrugs off knocks</string>
+    <string key="car.4.cons">Slow and heavy</string>
+    <string key="place.0">Azadi Tower</string>
+    <string key="place.1">Milad Tower</string>
+    <string key="place.2">Tabiat Bridge</string>
+    <string key="place.3">Golestan Palace</string>
+    <string key="place.4">Grand Bazaar</string>
+    <string key="place.5">Bagh-e Melli</string>
+    <string key="place.6">City Theatre</string>
+    <string key="place.7">Alborz mountains</string>
+    <string key="text.mabrook">Mobarak! +100</string>
+    <string key="tour.7.body">The white dot is you and the green dots are landmarks. Your destination shows bigger.</string>
+    <string key="page.T_R3S">Cameras flash above 90 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.fuelLow">Low fuel! Pull into the next right-lane station</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+  </city>
+</language>

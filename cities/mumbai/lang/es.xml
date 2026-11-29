@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvia del monzón</string>
+    <string key="card.tag">VUELTA DE 22 KM</string>
+    <string key="card.name">Vuelta por Mumbai</string>
+    <string key="card.text">La Puerta de la India, la estación CSMT, Marine Drive, la playa de Chowpatty, Haji Ali en el mar y el Sea Link. Por la izquierda, y ojo con los autos.</string>
+    <string key="card.alt">Un auto negro y amarillo en Marine Drive, junto al mar</string>
+    <string key="text.radio0">Filmi FM</string>
+    <string key="text.radio1">Bambai Bhangra</string>
+    <string key="text.radio2">Qawwali Haji Ali</string>
+    <string key="page.title">Vuelta por Mumbai</string>
+    <string key="page.name">Vuelta por Mumbai</string>
+    <string key="page.eyebrow">Mumbai · India</string>
+    <string key="page.alt">Conduciendo por Mumbai</string>
+    <string key="page.blurb">Desde la Puerta de la India, junto a los viejos edificios de piedra del Fort y la estación CSMT, por Marine Drive hasta la playa de Chowpatty, subiendo Malabar Hill, junto a Haji Ali en el mar hasta las torres de Worli y el Sea Link, y de vuelta por el centro lleno de vida. En la India se conduce por la izquierda.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Mumbai. En la India se circula por la izquierda, así que el carril lento es el izquierdo. El claxon hace que el coche de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Mumbai, de la Puerta de la India a Haji Ali o al Sea Link, y llega al final.</string>
+    <string key="text.bumpSign">BADENES</string>
+    <string key="text.rateTop">¡Ekdum jhakaas! ¡Héroe al volante!</string>
+    <string key="text.rateBad">Vale, pero te falta práctica</string>
+    <string key="text.bumpHit">¡Badén! Despacito</string>
+    <string key="text.loadCity">Construyendo Mumbai...</string>
+    <string key="text.currency">rupias</string>
+    <string key="text.walkFalafel">¡Vada pav! Te perdonamos un golpe</string>
+    <string key="text.walkLemon">¡Agua de coco! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Cutting chai! Todos te abren paso</string>
+    <string key="text.kidsBus">Bus BEST</string>
+    <string key="text.kidsRickshaw">Auto</string>
+    <string key="car.0.name">Mahindra Scorpio</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, y el tráfico se aparta</string>
+    <string key="car.0.cons">Pesado y lento en las curvas</string>
+    <string key="car.1.name">Taxi kaali-peeli</string>
+    <string key="car.1.sub">Taxi negro y amarillo</string>
+    <string key="car.1.pros">Lleva pasajeros, duro y barato</string>
+    <string key="car.1.cons">Viejo y nada rápido</string>
+    <string key="car.2.name">Autorickshaw</string>
+    <string key="car.2.sub">Tres ruedas</string>
+    <string key="car.2.pros">Se cuela por todas partes, gasta poco y lleva pasajeros</string>
+    <string key="car.2.cons">Lento, y se ladea si giras fuerte</string>
+    <string key="car.3.name">Maruti Swift</string>
+    <string key="car.3.sub">Coche pequeño</string>
+    <string key="car.3.pros">Pequeño y ágil, más puntos al pasar cerca</string>
+    <string key="car.3.cons">Poca potencia a alta velocidad</string>
+    <string key="car.4.name">Bus BEST de dos pisos</string>
+    <string key="car.4.sub">Autobús urbano</string>
+    <string key="car.4.pros">Treinta plazas para más tarifas, y vistas desde arriba</string>
+    <string key="car.4.cons">Largo, alto y lento para zigzaguear</string>
+    <string key="place.0">Puerta de la India</string>
+    <string key="place.1">Estación CSMT</string>
+    <string key="place.2">Torre del reloj Rajabai</string>
+    <string key="place.3">Estadio Wankhede</string>
+    <string key="place.4">Chowpatty</string>
+    <string key="place.5">Antilia</string>
+    <string key="place.6">Haji Ali</string>
+    <string key="place.7">Sea Link</string>
+    <string key="place.8">Worli</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="tour.7.body">El punto blanco eres tú y los verdes son lugares conocidos. Tu destino se ve más grande.</string>
+    <string key="page.T_R3S">Los radares disparan por encima de 90 km/h. Los badenes y los choques dañan el coche.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.bumpOk">Badén pasado con suavidad</string>
+    <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril izquierdo</string>
+    <string key="car.5.name">Coche de Fórmula 1</string>
+    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
+    <string key="car.5.cons">Frágil: cada choque duele</string>
+  </city>
+</language>

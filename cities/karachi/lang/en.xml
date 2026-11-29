@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karachi: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Dusty wind</string>
+    <string key="card.tag">27 KM LOOP</string>
+    <string key="card.name">Karachi Loop</string>
+    <string key="card.text">Mazar-e-Quaid, Empress Market, Frere Hall, Clifton, camels on Sea View and the great dome of Tooba. Keep left and give the rickshaws room.</string>
+    <string key="card.alt">A painted rickshaw on Shahrah-e-Faisal, the white Mazar-e-Quaid behind it</string>
+    <string key="text.radio0">Qawwali FM</string>
+    <string key="text.radio1">Saahil Radio</string>
+    <string key="text.radio2">Lyari Beats</string>
+    <string key="page.title">Karachi Loop</string>
+    <string key="page.name">Karachi Loop</string>
+    <string key="page.eyebrow">Karachi · Pakistan</string>
+    <string key="page.alt">Driving through Karachi</string>
+    <string key="page.blurb">From Empress Market past the white tomb of Mazar-e-Quaid, down Shahrah-e-Faisal to Defence and the dome of Tooba, along the sea at Clifton where camels walk the sand, and back by Frere Hall and the old port. Pakistan drives on the left.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Karachi. Pakistan drives on the left, so the slow lane is on the left. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Karachi landmarks, from Mazar-e-Quaid to Sea View to the port, and reach the end.</string>
+    <string key="text.bumpSign">SPEED BREAKERS</string>
+    <string key="text.rateTop">Kya baat hai! Driving ustad!</string>
+    <string key="text.rateBad">Theek hai, but practise more</string>
+    <string key="text.bumpHit">Breaker! Aaram se</string>
+    <string key="text.loadCity">Building Karachi...</string>
+    <string key="text.currency">Rs</string>
+    <string key="text.walkFalafel">Bun kebab! One bump forgiven</string>
+    <string key="text.walkLemon">Gola ganda! Walking faster</string>
+    <string key="text.walkCoffee">Doodh patti! Everyone makes way</string>
+    <string key="text.kidsBus">Minibus</string>
+    <string key="text.kidsRickshaw">Rickshaw</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">Strong, and the traffic moves over for it</string>
+    <string key="car.0.cons">Heavy and slow to turn</string>
+    <string key="car.1.name">Auto rickshaw</string>
+    <string key="car.1.sub">Three wheeler</string>
+    <string key="car.1.pros">Squeezes through anything, sips fuel and picks up fares</string>
+    <string key="car.1.cons">Slow, and it tips if you swerve hard</string>
+    <string key="car.2.name">Painted minibus</string>
+    <string key="car.2.sub">Minibus</string>
+    <string key="car.2.pros">Eighteen seats for big fare bonuses, and art on every panel</string>
+    <string key="car.2.cons">Long, tall and slow to weave</string>
+    <string key="car.3.name">Suzuki Mehran</string>
+    <string key="car.3.sub">Small car</string>
+    <string key="car.3.pros">Tiny and nimble, extra points for close passes</string>
+    <string key="car.3.cons">Not much power up top</string>
+    <string key="car.4.name">Honda Civic</string>
+    <string key="car.4.sub">Sedan</string>
+    <string key="car.4.pros">Quick and smooth on the long roads</string>
+    <string key="car.4.cons"></string>
+    <string key="place.0">Mazar-e-Quaid</string>
+    <string key="place.1">Empress Market</string>
+    <string key="place.2">Frere Hall</string>
+    <string key="place.3">Mohatta Palace</string>
+    <string key="place.4">Teen Talwar</string>
+    <string key="place.5">Bahria Icon Tower</string>
+    <string key="place.6">Sea View</string>
+    <string key="place.7">Masjid-e-Tooba</string>
+    <string key="place.8">Merewether Tower</string>
+    <string key="text.mabrook">Mubarak ho! +100</string>
+    <string key="tour.7.body">The white dot is you and the green dots are landmarks. Your destination shows bigger.</string>
+    <string key="page.T_R3S">Cameras flash above 90 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.fuelLow">Low fuel! Pull into the next left-lane station</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+  </city>
+</language>

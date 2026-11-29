@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران موسمی</string>
+    <string key="card.tag">دور ۲۲ کیلومتری</string>
+    <string key="card.name">دور داکا</string>
+    <string key="card.text">پارلمان روی دریاچه‌اش، شهید منار، کرزن هال، هاتیرجیل، کاخ صورتی و قلعه‌ی لال‌باغ. از چپ برانید و به ریکشاهای سبز راه بدهید.</string>
+    <string key="card.alt">یک ریکشای سبز CNG در ترافیک داکا، و پارلمان پشتش</string>
+    <string key="text.radio0">رادیو باول</string>
+    <string key="text.radio1">بند اف‌ام</string>
+    <string key="text.radio2">آوازهای نذرالاسلام</string>
+    <string key="page.title">دور داکا</string>
+    <string key="page.name">دور داکا</string>
+    <string key="page.eyebrow">Dhaka · داکا</string>
+    <string key="page.alt">رانندگی در خیابان‌های داکا</string>
+    <string key="page.blurb">از آجر سرخ قلعه‌ی لال‌باغ و کاخ صورتی کنار رود در داکای قدیم، کنار نیلوفر سفید موتیجیل و مکعب بیت‌المکرم، کنار دریاچه‌ی هاتیرجیل تا برج‌های گلشن، دور پارلمان روی دریاچه‌اش، و برگشت از دانشگاه و شهید منار. در بنگلادش از چپ رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی داکا می‌گذرد. در بنگلادش از چپ می‌رانند، پس لاین کند سمت چپ است. بوق که بزنی ماشین جلویی کنار می‌رود.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی داکا انتخاب کن، از قلعه‌ی لال‌باغ تا هاتیرجیل و پارلمان، و به آخرش برس.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.rateTop">جوش! استاد رانندگی!</string>
+    <string key="text.rateBad">بد نیست، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! یواش</string>
+    <string key="text.loadCity">در حال ساختن داکا...</string>
+    <string key="text.currency">تاکا</string>
+    <string key="text.walkFalafel">فوچکا! یک تنه بخشیده شد</string>
+    <string key="text.walkLemon">آب نارگیل! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">چای شیر! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">مینی‌بوس</string>
+    <string key="text.kidsRickshaw">ریکشا</string>
+    <string key="car.0.name">تویوتا پرادو</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی، و ماشین‌ها برایش کنار می‌روند</string>
+    <string key="car.0.cons">سنگین و در پیچ‌ها کند</string>
+    <string key="car.1.name">ریکشای CNG</string>
+    <string key="car.1.sub">سه‌چرخه‌ی سبز</string>
+    <string key="car.1.pros">از هر جایی رد می‌شود، کم‌مصرف است و مسافر سوار می‌کند؛ قفسش محکمش می‌کند</string>
+    <string key="car.1.cons">کند است و در پیچ تند کج می‌شود</string>
+    <string key="car.2.name">تویوتا پرمیو</string>
+    <string key="car.2.sub">سدان</string>
+    <string key="car.2.pros">روی پل‌ها سریع و نرم</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">تویوتا اکسیو</string>
+    <string key="car.3.sub">ماشین کوچک</string>
+    <string key="car.3.pros">کوچک و چابک، امتیاز بیشتر برای لایی کشیدن</string>
+    <string key="car.3.cons">در سرعت بالا زور ندارد</string>
+    <string key="car.4.name">مینی‌بوس نقاشی‌شده</string>
+    <string key="car.4.sub">مینی‌بوس</string>
+    <string key="car.4.pros">صندلی‌های زیاد یعنی کرایه‌ی بیشتر، و نقاشی روی هر طرفش</string>
+    <string key="car.4.cons">دراز و بلند و در لایی کشیدن کند</string>
+    <string key="place.0">ساختمان پارلمان</string>
+    <string key="place.1">شهید منار</string>
+    <string key="place.2">کرزن هال</string>
+    <string key="place.3">هاتیرجیل</string>
+    <string key="place.4">گلشن</string>
+    <string key="place.5">بیت‌المکرم</string>
+    <string key="place.6">احسن منزل</string>
+    <string key="place.7">قلعه‌ی لال‌باغ</string>
+    <string key="place.8">میدان شاپلا</string>
+    <string key="text.mabrook">تبریک! +100</string>
+    <string key="tour.7.body">نقطه‌ی سفید شما هستید و نقطه‌های سبز جاهای دیدنی‌اند. مقصدتان بزرگ‌تر دیده می‌شود.</string>
+    <string key="page.T_R3S">دوربین بالای 90 کیلومتر بر ساعت عکس می‌گیرد. سرعت‌گیر و تصادف به ماشین آسیب می‌زند.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">جرثقیل خبر کنید</string>
+    <string key="text.bumpOk">آرام از سرعت‌گیر رد شدی</string>
+    <string key="text.fuelLow">بنزین دارد تمام می‌شود! از لاین چپ وارد پمپ بنزین بعدی شو</string>
+    <string key="car.5.name">ماشین فرمول یک</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">سریع‌ترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">ظریف است، هر تصادف دردسر دارد</string>
+  </city>
+</language>

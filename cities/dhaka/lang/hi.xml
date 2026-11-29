@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">मानसून की बारिश</string>
+    <string key="card.tag">22 किमी का चक्कर</string>
+    <string key="card.name">ढाका का चक्कर</string>
+    <string key="card.text">झील पर संसद भवन, शहीद मीनार, कर्ज़न हॉल, हातिरझील, गुलाबी महल और लालबाग़ क़िला। बाएँ चलें और हरे सीएनजी को जगह दें।</string>
+    <string key="card.alt">ढाका के ट्रैफ़िक में हरा सीएनजी, पीछे संसद भवन</string>
+    <string key="text.radio0">बाउल रेडियो</string>
+    <string key="text.radio1">बैंड एफ़एम</string>
+    <string key="text.radio2">नज़रुल गीति</string>
+    <string key="page.title">ढाका का चक्कर</string>
+    <string key="page.name">ढाका का चक्कर</string>
+    <string key="page.eyebrow">Dhaka · ढाका</string>
+    <string key="page.alt">ढाका की सड़कों पर ड्राइविंग</string>
+    <string key="page.blurb">पुरानी ढाका में लालबाग़ क़िले की लाल ईंटों और नदी किनारे गुलाबी महल से, मोतीझील के सफ़ेद कमल और बैतुल मुकर्रम के पास से, हातिरझील के साथ गुलशन के टावरों तक, झील पर संसद भवन के चारों ओर, और विश्वविद्यालय व शहीद मीनार से वापसी। बांग्लादेश में गाड़ियाँ बाईं ओर चलती हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क मोटे तौर पर ढाका की असली जगहों से गुज़रती है। बांग्लादेश में बाईं ओर चलते हैं, इसलिए धीमी लेन बाईं है। हॉर्न देने पर आगे वाली गाड़ी जगह देती है।</string>
+    <string key="page.T_R1S">ढाका की मशहूर जगहों के बीच एक सफ़र चुनें, लालबाग़ क़िले से हातिरझील या संसद भवन तक, और मंज़िल तक पहुँचें।</string>
+    <string key="text.bumpSign">स्पीड ब्रेकर</string>
+    <string key="text.rateTop">जोश! ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">ठीक है, पर और अभ्यास करो</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.loadCity">ढाका बन रहा है...</string>
+    <string key="text.currency">टका</string>
+    <string key="text.walkFalafel">फुचका! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">नारियल पानी! अब तेज़ चलो</string>
+    <string key="text.walkCoffee">दूध वाली चाय! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">मिनीबस</string>
+    <string key="text.kidsRickshaw">सीएनजी</string>
+    <string key="car.0.name">टोयोटा प्राडो</string>
+    <string key="car.0.sub">एसयूवी</string>
+    <string key="car.0.pros">मज़बूत, और ट्रैफ़िक रास्ता देता है</string>
+    <string key="car.0.cons">भारी और मोड़ने में सुस्त</string>
+    <string key="car.1.name">सीएनजी ऑटो रिक्शा</string>
+    <string key="car.1.sub">हरा तीन पहिया</string>
+    <string key="car.1.pros">हर जगह से निकल जाता है, कम गैस पीता है और सवारी उठाता है; जाली इसे मज़बूत रखती है</string>
+    <string key="car.1.cons">धीमा है, और तेज़ मोड़ पर झुक जाता है</string>
+    <string key="car.2.name">टोयोटा प्रीमियो</string>
+    <string key="car.2.sub">सेडान</string>
+    <string key="car.2.pros">फ़्लाईओवर पर तेज़ और आरामदेह</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">टोयोटा एक्सियो</string>
+    <string key="car.3.sub">छोटी कार</string>
+    <string key="car.3.pros">छोटी और फुर्तीली, पास से निकलने पर ज़्यादा अंक</string>
+    <string key="car.3.cons">तेज़ रफ़्तार पर ज़्यादा दम नहीं</string>
+    <string key="car.4.name">रंगीन मिनीबस</string>
+    <string key="car.4.sub">मिनीबस</string>
+    <string key="car.4.pros">कई सीटें यानी ज़्यादा किराया, और हर तरफ़ नक़्क़ाशी</string>
+    <string key="car.4.cons">लंबी, ऊँची और लेन बदलने में सुस्त</string>
+    <string key="place.0">संसद भवन</string>
+    <string key="place.1">शहीद मीनार</string>
+    <string key="place.2">कर्ज़न हॉल</string>
+    <string key="place.3">हातिरझील</string>
+    <string key="place.4">गुलशन</string>
+    <string key="place.5">बैतुल मुकर्रम</string>
+    <string key="place.6">अहसान मंज़िल</string>
+    <string key="place.7">लालबाग़ क़िला</string>
+    <string key="place.8">शापला चत्तर</string>
+    <string key="text.mabrook">बधाई हो! +100</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़ोटो खींचता है। स्पीड ब्रेकर और टक्कर से गाड़ी को नुक़सान होता है।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">क्रेन बुलाओ</string>
+    <string key="text.bumpOk">ब्रेकर आराम से पार</string>
+    <string key="text.fuelLow">पेट्रोल ख़त्म होने वाला है! अगले पंप पर बाईं लेन से मुड़ें</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">गेम की सबसे तेज़ कार, सड़क को गोंद की तरह पकड़ती है</string>
+    <string key="car.5.cons">नाज़ुक है, हर टक्कर भारी पड़ती है</string>
+  </city>
+</language>

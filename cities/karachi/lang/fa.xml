@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karachi: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باد غبارآلود</string>
+    <string key="card.tag">دور ۲۷ کیلومتری</string>
+    <string key="card.name">دور کراچی</string>
+    <string key="card.text">مزار قائد، بازار امپرس، فریر هال، کلیفتون، شترهای ساحل سی‌ویو و گنبد بزرگ مسجد طوبی. از چپ برانید و به ریکشاها راه بدهید.</string>
+    <string key="card.alt">یک ریکشای رنگی در شاهراه فیصل، و مزار سفید قائد پشتش</string>
+    <string key="text.radio0">قوالی اف‌ام</string>
+    <string key="text.radio1">رادیو ساحل</string>
+    <string key="text.radio2">ریتم لیاری</string>
+    <string key="page.title">دور کراچی</string>
+    <string key="page.name">دور کراچی</string>
+    <string key="page.eyebrow">Karachi · کراچی</string>
+    <string key="page.alt">رانندگی در خیابان‌های کراچی</string>
+    <string key="page.blurb">از بازار امپرس، کنار آرامگاه سفید قائد، در شاهراه فیصل تا دیفنس و گنبد طوبی، کنار دریا در کلیفتون که شترها روی شن راه می‌روند، و برگشت از فریر هال و بندر قدیمی. در پاکستان از چپ رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی کراچی می‌گذرد. در پاکستان از چپ می‌رانند، پس لاین کند سمت چپ است. بوق که بزنی ماشین جلویی کنار می‌رود.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی کراچی انتخاب کن، از مزار قائد تا سی‌ویو و بندر، و به آخرش برس.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.rateTop">کیا بات هِه! استاد رانندگی!</string>
+    <string key="text.rateBad">بد نیست، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! یواش</string>
+    <string key="text.loadCity">در حال ساختن کراچی...</string>
+    <string key="text.currency">روپیه</string>
+    <string key="text.walkFalafel">بن کباب! یک تنه بخشیده شد</string>
+    <string key="text.walkLemon">گولا گاندا! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">چای شیر! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">مینی‌بوس</string>
+    <string key="text.kidsRickshaw">ریکشا</string>
+    <string key="car.0.name">تویوتا لندکروزر</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی، و ماشین‌ها برایش کنار می‌روند</string>
+    <string key="car.0.cons">سنگین و در پیچ‌ها کند</string>
+    <string key="car.1.name">ریکشای موتوری</string>
+    <string key="car.1.sub">سه‌چرخه</string>
+    <string key="car.1.pros">از هر جایی رد می‌شود، کم‌مصرف است و مسافر سوار می‌کند</string>
+    <string key="car.1.cons">کند است و در پیچ تند کج می‌شود</string>
+    <string key="car.2.name">مینی‌بوس نقاشی‌شده</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">هجده صندلی یعنی کرایه‌ی بیشتر، و نقاشی روی هر طرفش</string>
+    <string key="car.2.cons">دراز و بلند و در لایی کشیدن کند</string>
+    <string key="car.3.name">سوزوکی مهران</string>
+    <string key="car.3.sub">ماشین کوچک</string>
+    <string key="car.3.pros">کوچک و چابک، امتیاز بیشتر برای لایی کشیدن</string>
+    <string key="car.3.cons">در سرعت بالا زور ندارد</string>
+    <string key="car.4.name">هوندا سیویک</string>
+    <string key="car.4.sub">سدان</string>
+    <string key="car.4.pros">در جاده‌های بلند سریع و نرم</string>
+    <string key="car.4.cons"></string>
+    <string key="place.0">مزار قائد</string>
+    <string key="place.1">بازار امپرس</string>
+    <string key="place.2">فریر هال</string>
+    <string key="place.3">کاخ موهاتا</string>
+    <string key="place.4">سه شمشیر</string>
+    <string key="place.5">برج بحریه آیکون</string>
+    <string key="place.6">سی‌ویو</string>
+    <string key="place.7">مسجد طوبی</string>
+    <string key="place.8">برج مری‌وِدر</string>
+    <string key="text.mabrook">مبارکه! +100</string>
+    <string key="tour.7.body">نقطه‌ی سفید شما هستید و نقطه‌های سبز جاهای دیدنی‌اند. مقصدتان بزرگ‌تر دیده می‌شود.</string>
+    <string key="page.T_R3S">دوربین بالای 90 کیلومتر بر ساعت عکس می‌گیرد. سرعت‌گیر و تصادف به ماشین آسیب می‌زند.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">جرثقیل خبر کنید</string>
+    <string key="text.bumpOk">آرام از سرعت‌گیر رد شدی</string>
+    <string key="text.fuelLow">بنزین دارد تمام می‌شود! از لاین چپ وارد پمپ بنزین بعدی شو</string>
+    <string key="car.5.name">ماشین فرمول یک</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">سریع‌ترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">ظریف است، هر تصادف دردسر دارد</string>
+  </city>
+</language>

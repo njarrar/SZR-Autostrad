@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">मानसून की बारिश</string>
+    <string key="card.tag">22 किमी का चक्कर</string>
+    <string key="card.name">मुंबई का चक्कर</string>
+    <string key="card.text">गेटवे ऑफ़ इंडिया, सीएसएमटी स्टेशन, मरीन ड्राइव, चौपाटी, समंदर में हाजी अली और सी लिंक। बाएँ चलें और ऑटो वालों का ध्यान रखें।</string>
+    <string key="card.alt">मरीन ड्राइव पर काला-पीला ऑटो, बगल में समंदर</string>
+    <string key="text.radio0">फ़िल्मी एफ़एम</string>
+    <string key="text.radio1">बंबई भांगड़ा</string>
+    <string key="text.radio2">हाजी अली क़व्वाली</string>
+    <string key="page.title">मुंबई का चक्कर</string>
+    <string key="page.name">मुंबई का चक्कर</string>
+    <string key="page.eyebrow">Mumbai · मुंबई</string>
+    <string key="page.alt">मुंबई की सड़कों पर ड्राइविंग</string>
+    <string key="page.blurb">गेटवे ऑफ़ इंडिया से फ़ोर्ट की पुरानी पत्थर की इमारतों और सीएसएमटी स्टेशन के पास से, मरीन ड्राइव होते हुए चौपाटी तक, मालाबार हिल चढ़कर, समंदर में हाजी अली के पास से वर्ली के टावरों और सी लिंक तक, और शहर के भीड़ भरे बीच से वापसी। भारत में गाड़ियाँ बाईं ओर चलती हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क मोटे तौर पर मुंबई की असली जगहों से गुज़रती है। भारत में बाईं ओर चलते हैं, इसलिए धीमी लेन बाईं है। हॉर्न देने पर आगे वाली गाड़ी जगह देती है।</string>
+    <string key="page.T_R1S">मुंबई की मशहूर जगहों के बीच एक सफ़र चुनें, गेटवे ऑफ़ इंडिया से हाजी अली या सी लिंक तक, और मंज़िल तक पहुँचें।</string>
+    <string key="text.bumpSign">स्पीड ब्रेकर</string>
+    <string key="text.rateTop">एकदम झक्कास! ड्राइविंग का हीरो!</string>
+    <string key="text.rateBad">चलेगा, पर और अभ्यास करो</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.loadCity">मुंबई बन रहा है...</string>
+    <string key="text.currency">₹</string>
+    <string key="text.walkFalafel">वड़ा पाव! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">नारियल पानी! अब तेज़ चलो</string>
+    <string key="text.walkCoffee">कटिंग चाय! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">बेस्ट बस</string>
+    <string key="text.kidsRickshaw">ऑटो</string>
+    <string key="car.0.name">महिंद्रा स्कॉर्पियो</string>
+    <string key="car.0.sub">एसयूवी</string>
+    <string key="car.0.pros">मज़बूत, और ट्रैफ़िक रास्ता देता है</string>
+    <string key="car.0.cons">भारी और मोड़ने में सुस्त</string>
+    <string key="car.1.name">काली-पीली टैक्सी</string>
+    <string key="car.1.sub">काली-पीली टैक्सी</string>
+    <string key="car.1.pros">सवारी उठाती है, मज़बूत और सस्ती</string>
+    <string key="car.1.cons">पुरानी और तेज़ नहीं</string>
+    <string key="car.2.name">ऑटो रिक्शा</string>
+    <string key="car.2.sub">तीन पहिया</string>
+    <string key="car.2.pros">हर जगह से निकल जाता है, कम पेट्रोल पीता है और सवारी उठाता है</string>
+    <string key="car.2.cons">धीमा है, और तेज़ मोड़ पर झुक जाता है</string>
+    <string key="car.3.name">मारुति स्विफ़्ट</string>
+    <string key="car.3.sub">छोटी कार</string>
+    <string key="car.3.pros">छोटी और फुर्तीली, पास से निकलने पर ज़्यादा अंक</string>
+    <string key="car.3.cons">तेज़ रफ़्तार पर ज़्यादा दम नहीं</string>
+    <string key="car.4.name">बेस्ट डबल डेकर</string>
+    <string key="car.4.sub">सिटी बस</string>
+    <string key="car.4.pros">तीस सीटें यानी ज़्यादा किराया, और ऊपर से नज़ारा</string>
+    <string key="car.4.cons">लंबी, ऊँची और लेन बदलने में सुस्त</string>
+    <string key="place.0">गेटवे ऑफ़ इंडिया</string>
+    <string key="place.1">सीएसएमटी स्टेशन</string>
+    <string key="place.2">राजाबाई क्लॉक टावर</string>
+    <string key="place.3">वानखेड़े स्टेडियम</string>
+    <string key="place.4">चौपाटी</string>
+    <string key="place.5">एंटीलिया</string>
+    <string key="place.6">हाजी अली</string>
+    <string key="place.7">सी लिंक</string>
+    <string key="place.8">वर्ली</string>
+    <string key="text.mabrook">बधाई हो! +100</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़ोटो खींचता है। स्पीड ब्रेकर और टक्कर से गाड़ी को नुक़सान होता है।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">क्रेन बुलाओ</string>
+    <string key="text.bumpOk">ब्रेकर आराम से पार</string>
+    <string key="text.fuelLow">पेट्रोल ख़त्म होने वाला है! अगले पंप पर बाईं लेन से मुड़ें</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">गेम की सबसे तेज़ कार, सड़क को गोंद की तरह पकड़ती है</string>
+    <string key="car.5.cons">नाज़ुक है, हर टक्कर भारी पड़ती है</string>
+  </city>
+</language>

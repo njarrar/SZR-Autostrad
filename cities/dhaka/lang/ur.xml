@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">مون سون کی بارش</string>
+    <string key="card.tag">ڈھاکہ کا چکر · 22 کلومیٹر</string>
+    <string key="card.name">ڈھاکہ کا چکر</string>
+    <string key="card.text">جھیل پر پارلیمنٹ، شہید مینار، کرزن ہال، ہاتیر جھیل، گلابی محل اور لال باغ قلعہ۔ بائیں چلیں اور ہرے سی این جی رکشوں کو جگہ دیں۔</string>
+    <string key="card.alt">ڈھاکہ کے ٹریفک میں ہرا سی این جی رکشہ، پیچھے پارلیمنٹ</string>
+    <string key="text.radio0">باؤل ریڈیو</string>
+    <string key="text.radio1">بینڈ ایف ایم</string>
+    <string key="text.radio2">نذرل گیتی</string>
+    <string key="page.title">ڈھاکہ کا چکر</string>
+    <string key="page.name">ڈھاکہ کا چکر</string>
+    <string key="page.eyebrow">Dhaka · ڈھاکہ</string>
+    <string key="page.alt">ڈھاکہ کی سڑکوں پر ڈرائیونگ</string>
+    <string key="page.blurb">پرانے ڈھاکہ میں لال باغ قلعے کی سرخ اینٹوں اور دریا کنارے گلابی محل سے، موتی جھیل کے سفید کنول اور بیت المکرم کے مکعب کے پاس سے، ہاتیر جھیل کے ساتھ گلشن کے ٹاوروں تک، جھیل پر پارلیمنٹ کے گرد، اور یونیورسٹی اور شہید مینار سے واپسی۔ بنگلہ دیش میں بائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک ڈھاکہ کی اصل جگہوں کے لگ بھگ ساتھ چلتی ہے۔ بنگلہ دیش میں بائیں طرف چلتے ہیں، اس لیے آہستہ لین بائیں ہے۔ ہارن دینے سے آگے والی گاڑی جگہ دیتی ہے۔</string>
+    <string key="page.T_R1S">ڈھاکہ کے مشہور مقامات میں سے سفر چنیں، لال باغ قلعے سے ہاتیر جھیل اور پارلیمنٹ تک، اور منزل پر پہنچیں۔</string>
+    <string key="text.bumpSign">اسپیڈ بریکر</string>
+    <string key="text.rateTop">جوش! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">ٹھیک ہے، مگر اور مشق کرو</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.loadCity">ڈھاکہ بن رہا ہے...</string>
+    <string key="text.currency">ٹکا</string>
+    <string key="text.walkFalafel">پھچکا! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">ناریل پانی! اب تیز چلو</string>
+    <string key="text.walkCoffee">دودھ چائے! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">منی بس</string>
+    <string key="text.kidsRickshaw">سی این جی</string>
+    <string key="car.0.name">ٹویوٹا پراڈو</string>
+    <string key="car.0.sub">جیپ</string>
+    <string key="car.0.pros">مضبوط، اور ٹریفک اسے راستہ دیتا ہے</string>
+    <string key="car.0.cons">بھاری اور مڑنے میں سست</string>
+    <string key="car.1.name">سی این جی رکشہ</string>
+    <string key="car.1.sub">ہرا تین پہیوں والا</string>
+    <string key="car.1.pros">ہر جگہ سے نکل جاتا ہے، گیس کم پیتا ہے اور سواری اٹھاتا ہے؛ جالی اسے مضبوط رکھتی ہے</string>
+    <string key="car.1.cons">سست ہے، اور تیز موڑ پر جھک جاتا ہے</string>
+    <string key="car.2.name">ٹویوٹا پریمیو</string>
+    <string key="car.2.sub">سیڈان</string>
+    <string key="car.2.pros">فلائی اوور پر تیز اور ہموار</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">ٹویوٹا ایکسیو</string>
+    <string key="car.3.sub">چھوٹی گاڑی</string>
+    <string key="car.3.pros">چھوٹی اور پھرتیلی، قریب سے گزرنے پر اضافی پوائنٹس</string>
+    <string key="car.3.cons">تیز رفتار پر زیادہ طاقت نہیں</string>
+    <string key="car.4.name">رنگین منی بس</string>
+    <string key="car.4.sub">منی بس</string>
+    <string key="car.4.pros">بہت سیٹیں یعنی زیادہ کرایہ، اور ہر طرف نقش و نگار</string>
+    <string key="car.4.cons">لمبی، اونچی اور لین بدلنے میں سست</string>
+    <string key="place.0">پارلیمنٹ ہاؤس</string>
+    <string key="place.1">شہید مینار</string>
+    <string key="place.2">کرزن ہال</string>
+    <string key="place.3">ہاتیر جھیل</string>
+    <string key="place.4">گلشن</string>
+    <string key="place.5">بیت المکرم</string>
+    <string key="place.6">احسن منزل</string>
+    <string key="place.7">لال باغ قلعہ</string>
+    <string key="place.8">شاپلا چتر</string>
+    <string key="text.mabrook">مبارک ہو! +100</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سبز نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="page.T_R3S">90 کلومیٹر فی گھنٹہ سے اوپر کیمرا تصویر لیتا ہے۔ اسپیڈ بریکر اور ٹکر گاڑی کو نقصان دیتے ہیں۔</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">کرین بلاؤ</string>
+    <string key="text.bumpOk">بریکر آرام سے پار</string>
+    <string key="text.fuelLow">پیٹرول ختم ہونے والا ہے! اگلے پمپ پر بائیں لین سے مڑیں</string>
+    <string key="car.5.name">فارمولا ون کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">گیم کی سب سے تیز گاڑی، اور سڑک کو گوند کی طرح پکڑتی ہے</string>
+    <string key="car.5.cons">نازک ہے، ہر ٹکر چبھتی ہے</string>
+  </city>
+</language>

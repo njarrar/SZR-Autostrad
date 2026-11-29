@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karachi: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Viento con polvo</string>
+    <string key="card.tag">VUELTA DE 27 KM</string>
+    <string key="card.name">Vuelta por Karachi</string>
+    <string key="card.text">Mazar-e-Quaid, Empress Market, Frere Hall, Clifton, camellos en Sea View y la gran cúpula de Tooba. Por la izquierda, y deja sitio a los rickshaws.</string>
+    <string key="card.alt">Un rickshaw pintado en Shahrah-e-Faisal, con el blanco Mazar-e-Quaid detrás</string>
+    <string key="text.radio0">Qawwali FM</string>
+    <string key="text.radio1">Radio Saahil</string>
+    <string key="text.radio2">Lyari Beats</string>
+    <string key="page.title">Vuelta por Karachi</string>
+    <string key="page.name">Vuelta por Karachi</string>
+    <string key="page.eyebrow">Karachi · Pakistán</string>
+    <string key="page.alt">Conduciendo por Karachi</string>
+    <string key="page.blurb">Desde Empress Market, junto a la tumba blanca de Mazar-e-Quaid, por Shahrah-e-Faisal hasta Defence y la cúpula de Tooba, a lo largo del mar en Clifton, donde los camellos pasean por la arena, y de vuelta por Frere Hall y el viejo puerto. En Pakistán se conduce por la izquierda.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Karachi. En Pakistán se circula por la izquierda, así que el carril lento es el izquierdo. El claxon hace que el coche de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Karachi, de Mazar-e-Quaid a Sea View o al puerto, y llega al final.</string>
+    <string key="text.bumpSign">BADENES</string>
+    <string key="text.rateTop">¡Kya baat hai! ¡Maestro al volante!</string>
+    <string key="text.rateBad">Bien, pero te falta práctica</string>
+    <string key="text.bumpHit">¡Badén! Despacito</string>
+    <string key="text.loadCity">Construyendo Karachi...</string>
+    <string key="text.currency">rupias</string>
+    <string key="text.walkFalafel">¡Bun kebab! Te perdonamos un golpe</string>
+    <string key="text.walkLemon">¡Gola ganda! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Doodh patti! Todos te abren paso</string>
+    <string key="text.kidsBus">Microbús</string>
+    <string key="text.kidsRickshaw">Rickshaw</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, y el tráfico se aparta</string>
+    <string key="car.0.cons">Pesado y lento en las curvas</string>
+    <string key="car.1.name">Autorickshaw</string>
+    <string key="car.1.sub">Tres ruedas</string>
+    <string key="car.1.pros">Se cuela por todas partes, gasta poco y lleva pasajeros</string>
+    <string key="car.1.cons">Lento, y se ladea si giras fuerte</string>
+    <string key="car.2.name">Microbús pintado</string>
+    <string key="car.2.sub">Microbús</string>
+    <string key="car.2.pros">Dieciocho plazas para más tarifas, y arte en cada lado</string>
+    <string key="car.2.cons">Largo, alto y lento para zigzaguear</string>
+    <string key="car.3.name">Suzuki Mehran</string>
+    <string key="car.3.sub">Coche pequeño</string>
+    <string key="car.3.pros">Pequeño y ágil, más puntos al pasar cerca</string>
+    <string key="car.3.cons">Poca potencia a alta velocidad</string>
+    <string key="car.4.name">Honda Civic</string>
+    <string key="car.4.sub">Sedán</string>
+    <string key="car.4.pros">Rápido y suave en las avenidas largas</string>
+    <string key="car.4.cons"></string>
+    <string key="place.0">Mazar-e-Quaid</string>
+    <string key="place.1">Empress Market</string>
+    <string key="place.2">Frere Hall</string>
+    <string key="place.3">Palacio Mohatta</string>
+    <string key="place.4">Teen Talwar</string>
+    <string key="place.5">Torre Bahria Icon</string>
+    <string key="place.6">Sea View</string>
+    <string key="place.7">Mezquita Tooba</string>
+    <string key="place.8">Torre Merewether</string>
+    <string key="text.mabrook">¡Mubarak! +100</string>
+    <string key="tour.7.body">El punto blanco eres tú y los verdes son lugares conocidos. Tu destino se ve más grande.</string>
+    <string key="page.T_R3S">Los radares disparan por encima de 90 km/h. Los badenes y los choques dañan el coche.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.bumpOk">Badén pasado con suavidad</string>
+    <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril izquierdo</string>
+    <string key="car.5.name">Coche de Fórmula 1</string>
+    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
+    <string key="car.5.cons">Frágil: cada choque duele</string>
+  </city>
+</language>

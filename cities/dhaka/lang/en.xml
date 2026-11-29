@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Monsoon rain</string>
+    <string key="card.tag">22 KM LOOP</string>
+    <string key="card.name">Dhaka Loop</string>
+    <string key="card.text">The Parliament on its lake, Shaheed Minar, Curzon Hall, Hatirjheel, the Pink Palace and Lalbagh Fort. Keep left and give the green CNGs room.</string>
+    <string key="card.alt">A green CNG auto in Dhaka traffic, the Parliament behind it</string>
+    <string key="text.radio0">Baul Radio</string>
+    <string key="text.radio1">Band FM</string>
+    <string key="text.radio2">Nazrul Geeti</string>
+    <string key="page.title">Dhaka Loop</string>
+    <string key="page.name">Dhaka Loop</string>
+    <string key="page.eyebrow">Dhaka · Bangladesh</string>
+    <string key="page.alt">Driving through Dhaka</string>
+    <string key="page.blurb">From the red brick of Lalbagh Fort and the Pink Palace on the river in Old Dhaka, past the white lily of Motijheel and the cube of Baitul Mukarram, along Hatirjheel lake to the towers of Gulshan, round the Parliament on its lake, and back by the university and the Shaheed Minar. Bangladesh drives on the left.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Dhaka. Bangladesh drives on the left, so the slow lane is on the left. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Dhaka landmarks, from Lalbagh Fort to Hatirjheel to the Parliament, and reach the end.</string>
+    <string key="text.bumpSign">SPEED BREAKERS</string>
+    <string key="text.rateTop">Josh! Driving ustad!</string>
+    <string key="text.rateBad">Thik ache, but practise more</string>
+    <string key="text.bumpHit">Breaker! Aste</string>
+    <string key="text.loadCity">Building Dhaka...</string>
+    <string key="text.currency">Tk</string>
+    <string key="text.walkFalafel">Fuchka! One bump forgiven</string>
+    <string key="text.walkLemon">Dab water! Walking faster</string>
+    <string key="text.walkCoffee">Milk tea! Everyone makes way</string>
+    <string key="text.kidsBus">Minibus</string>
+    <string key="text.kidsRickshaw">CNG</string>
+    <string key="car.0.name">Toyota Land Cruiser Prado</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">Strong, and the traffic moves over for it</string>
+    <string key="car.0.cons">Heavy and slow to turn</string>
+    <string key="car.1.name">CNG auto rickshaw</string>
+    <string key="car.1.sub">Green three wheeler</string>
+    <string key="car.1.pros">Squeezes through anything, sips gas and picks up fares; the cage keeps it tough</string>
+    <string key="car.1.cons">Slow, and it tips if you swerve hard</string>
+    <string key="car.2.name">Toyota Premio</string>
+    <string key="car.2.sub">Sedan</string>
+    <string key="car.2.pros">Quick and smooth on the flyovers</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Axio</string>
+    <string key="car.3.sub">Small car</string>
+    <string key="car.3.pros">Small and nimble, extra points for close passes</string>
+    <string key="car.3.cons">Not much power up top</string>
+    <string key="car.4.name">Painted minibus</string>
+    <string key="car.4.sub">Minibus</string>
+    <string key="car.4.pros">Lots of seats for big fare bonuses, and art on every side</string>
+    <string key="car.4.cons">Long, tall and slow to weave</string>
+    <string key="place.0">Parliament House</string>
+    <string key="place.1">Shaheed Minar</string>
+    <string key="place.2">Curzon Hall</string>
+    <string key="place.3">Hatirjheel</string>
+    <string key="place.4">Gulshan</string>
+    <string key="place.5">Baitul Mukarram</string>
+    <string key="place.6">Ahsan Manzil</string>
+    <string key="place.7">Lalbagh Fort</string>
+    <string key="place.8">Shapla Chattar</string>
+    <string key="text.mabrook">Obhinondon! +100</string>
+    <string key="tour.7.body">The white dot is you and the green dots are landmarks. Your destination shows bigger.</string>
+    <string key="page.T_R3S">Cameras flash above 90 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.fuelLow">Low fuel! Pull into the next left-lane station</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+  </city>
+</language>

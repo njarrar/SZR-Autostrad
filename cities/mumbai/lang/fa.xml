@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mumbai: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران موسمی</string>
+    <string key="card.tag">دور ۲۲ کیلومتری</string>
+    <string key="card.name">دور بمبئی</string>
+    <string key="card.text">دروازه‌ی هند، ایستگاه CSMT، مرین درایو، ساحل چوپاتی، حاجی علی وسط دریا و پل سی‌لینک. از چپ برانید و حواستان به ریکشاها باشد.</string>
+    <string key="card.alt">یک ریکشای سیاه و زرد در مرین درایو، کنار دریا</string>
+    <string key="text.radio0">فیلمی اف‌ام</string>
+    <string key="text.radio1">بمبئی بانگرا</string>
+    <string key="text.radio2">قوالی حاجی علی</string>
+    <string key="page.title">دور بمبئی</string>
+    <string key="page.name">دور بمبئی</string>
+    <string key="page.eyebrow">Mumbai · بمبئی</string>
+    <string key="page.alt">رانندگی در خیابان‌های بمبئی</string>
+    <string key="page.blurb">از دروازه‌ی هند، کنار ساختمان‌های سنگی قدیمی فورت و ایستگاه CSMT، در مرین درایو تا ساحل چوپاتی، بالای تپه‌ی مالابار، کنار حاجی علی وسط دریا تا برج‌های وورلی و پل سی‌لینک، و برگشت از مرکز شلوغ شهر. در هند از چپ رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی بمبئی می‌گذرد. در هند از چپ می‌رانند، پس لاین کند سمت چپ است. بوق که بزنی ماشین جلویی کنار می‌رود.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی بمبئی انتخاب کن، از دروازه‌ی هند تا حاجی علی و سی‌لینک، و به آخرش برس.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.rateTop">اِکدم جهکاس! قهرمان رانندگی!</string>
+    <string key="text.rateBad">قبول، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! یواش</string>
+    <string key="text.loadCity">در حال ساختن بمبئی...</string>
+    <string key="text.currency">روپیه</string>
+    <string key="text.walkFalafel">وادا پاو! یک تنه بخشیده شد</string>
+    <string key="text.walkLemon">آب نارگیل! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">نصف استکان چای! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس BEST</string>
+    <string key="text.kidsRickshaw">ریکشا</string>
+    <string key="car.0.name">ماهیندرا اسکورپیو</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی، و ماشین‌ها برایش کنار می‌روند</string>
+    <string key="car.0.cons">سنگین و در پیچ‌ها کند</string>
+    <string key="car.1.name">تاکسی کالی‌پیلی</string>
+    <string key="car.1.sub">تاکسی سیاه و زرد</string>
+    <string key="car.1.pros">مسافر سوار می‌کند، محکم و کم‌خرج</string>
+    <string key="car.1.cons">قدیمی و نه چندان سریع</string>
+    <string key="car.2.name">ریکشای موتوری</string>
+    <string key="car.2.sub">سه‌چرخه</string>
+    <string key="car.2.pros">از هر جایی رد می‌شود، کم‌مصرف است و مسافر سوار می‌کند</string>
+    <string key="car.2.cons">کند است و در پیچ تند کج می‌شود</string>
+    <string key="car.3.name">ماروتی سوئیفت</string>
+    <string key="car.3.sub">ماشین کوچک</string>
+    <string key="car.3.pros">کوچک و چابک، امتیاز بیشتر برای لایی کشیدن</string>
+    <string key="car.3.cons">در سرعت بالا زور ندارد</string>
+    <string key="car.4.name">اتوبوس دوطبقه BEST</string>
+    <string key="car.4.sub">اتوبوس شهری</string>
+    <string key="car.4.pros">سی صندلی یعنی کرایه‌ی بیشتر، و منظره از بالا</string>
+    <string key="car.4.cons">دراز و بلند و در لایی کشیدن کند</string>
+    <string key="place.0">دروازه‌ی هند</string>
+    <string key="place.1">ایستگاه CSMT</string>
+    <string key="place.2">برج ساعت راجابای</string>
+    <string key="place.3">ورزشگاه وانکهده</string>
+    <string key="place.4">چوپاتی</string>
+    <string key="place.5">آنتیلیا</string>
+    <string key="place.6">حاجی علی</string>
+    <string key="place.7">سی‌لینک</string>
+    <string key="place.8">وورلی</string>
+    <string key="text.mabrook">تبریک! +100</string>
+    <string key="tour.7.body">نقطه‌ی سفید شما هستید و نقطه‌های سبز جاهای دیدنی‌اند. مقصدتان بزرگ‌تر دیده می‌شود.</string>
+    <string key="page.T_R3S">دوربین بالای 90 کیلومتر بر ساعت عکس می‌گیرد. سرعت‌گیر و تصادف به ماشین آسیب می‌زند.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">جرثقیل خبر کنید</string>
+    <string key="text.bumpOk">آرام از سرعت‌گیر رد شدی</string>
+    <string key="text.fuelLow">بنزین دارد تمام می‌شود! از لاین چپ وارد پمپ بنزین بعدی شو</string>
+    <string key="car.5.name">ماشین فرمول یک</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">سریع‌ترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">ظریف است، هر تصادف دردسر دارد</string>
+  </city>
+</language>

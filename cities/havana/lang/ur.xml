@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- havana: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">گرم علاقے کی بارش</string>
+    <string key="card.tag">ہوانا کا چکر · 15 کلومیٹر</string>
+    <string key="card.name">ہوانا کا چکر</string>
+    <string key="card.text">کیپیٹولیو، گرجا گھر، بندرگاہ پر ال مورو، سمندر کنارے مالیکون، ہوٹل ناسیونال اور انقلاب چوک۔ دائیں چلیں، پچاس کی دہائی کی گاڑی میں۔</string>
+    <string key="card.alt">مالیکون پر پچاس کی دہائی کی گلابی گاڑی، ساتھ میں سمندر</string>
+    <string key="text.radio0">ریڈیو سون</string>
+    <string key="text.radio1">مالیکون پیانو</string>
+    <string key="text.radio2">ریپارتو ایف ایم</string>
+    <string key="page.title">ہوانا کا چکر</string>
+    <string key="page.name">ہوانا کا چکر</string>
+    <string key="page.eyebrow">Havana · ہوانا</string>
+    <string key="page.alt">ہوانا کی سڑکوں پر ڈرائیونگ</string>
+    <string key="page.blurb">پرانے ہوانا میں گرجا گھر کے چوک سے مالیکون پر، بندرگاہ کے پار ال مورو اور سمندری دیوار پر لہریں، ہوٹل ناسیونال اور ہوانا لیبرے کے پاس سے ویدادو تک، انقلاب چوک کے گرد، اور سینٹرو سے کیپیٹولیو کے گنبد تک واپسی۔ کیوبا میں دائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک ہوانا کی اصل جگہوں کے لگ بھگ ساتھ چلتی ہے۔ کیوبا میں دائیں طرف چلتے ہیں، اس لیے آہستہ لین دائیں ہے۔ ہارن دینے سے آگے والی گاڑی جگہ دیتی ہے۔</string>
+    <string key="page.T_R1S">ہوانا کے مشہور مقامات میں سے سفر چنیں، گرجا گھر سے مالیکون اور انقلاب چوک تک، اور منزل پر پہنچیں۔</string>
+    <string key="text.bumpSign">اسپیڈ بریکر</string>
+    <string key="text.rateTop">ٹریمینڈو! ڈرائیونگ چیمپئن!</string>
+    <string key="text.rateBad">ٹھیک ہے، مگر اور مشق کرو</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.loadCity">ہوانا بن رہا ہے...</string>
+    <string key="text.currency">پیسو</string>
+    <string key="text.walkFalafel">کیوبن سینڈوچ! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">گنے کا رس! اب تیز چلو</string>
+    <string key="text.walkCoffee">کیوبن کافی! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بس</string>
+    <string key="text.kidsRickshaw">کوکو ٹیکسی</string>
+    <string key="car.0.name">شیورلیٹ بیل ایئر</string>
+    <string key="car.0.sub">1957 کی کلاسک</string>
+    <string key="car.0.pros">بڑی اور شاندار، ٹریفک اسے راستہ دیتا ہے</string>
+    <string key="car.0.cons">لمبی اور مڑنے میں سست</string>
+    <string key="car.1.name">المیندرون</string>
+    <string key="car.1.sub">شیئرڈ ٹیکسی</string>
+    <string key="car.1.pros">پانچ سواریاں، اور ٹکریں سہہ لیتی ہے</string>
+    <string key="car.1.cons">پرانی اور تیز نہیں</string>
+    <string key="car.2.name">کوکو ٹیکسی</string>
+    <string key="car.2.sub">پیلا تین پہیوں والا</string>
+    <string key="car.2.pros">ہر جگہ سے نکل جاتا ہے، قریب سے گزرنے پر اضافی پوائنٹس</string>
+    <string key="car.2.cons">سست ہے، اور تیز موڑ پر جھک جاتا ہے</string>
+    <string key="car.3.name">لاڈا 2107</string>
+    <string key="car.3.sub">سوویت سیڈان</string>
+    <string key="car.3.pros">ٹینک جیسی، ٹکریں سہہ لیتی ہے</string>
+    <string key="car.3.cons">سست اور بھاری</string>
+    <string key="car.4.name">گواگوا</string>
+    <string key="car.4.sub">شہری بس</string>
+    <string key="car.4.pros">بہت سیٹیں یعنی زیادہ کرایہ</string>
+    <string key="car.4.cons">لمبی، اونچی اور لین بدلنے میں سست</string>
+    <string key="place.0">کیپیٹولیو</string>
+    <string key="place.1">ہوانا کا گرجا</string>
+    <string key="place.2">ال مورو</string>
+    <string key="place.3">ہوٹل ناسیونال</string>
+    <string key="place.4">ہوانا لیبرے</string>
+    <string key="place.5">انقلاب چوک</string>
+    <string key="place.6">فوکسا ٹاور</string>
+    <string key="place.7">ہوانا یونیورسٹی</string>
+    <string key="text.mabrook">مبارک ہو! +100</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سبز نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="page.T_R3S">90 کلومیٹر فی گھنٹہ سے اوپر کیمرا تصویر لیتا ہے۔ اسپیڈ بریکر اور ٹکر گاڑی کو نقصان دیتے ہیں۔</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">کرین بلاؤ</string>
+    <string key="text.bumpOk">بریکر آرام سے پار</string>
+    <string key="text.fuelLow">پیٹرول ختم ہونے والا ہے! اگلے پمپ پر دائیں لین سے مڑیں</string>
+    <string key="car.5.name">فارمولا ون کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">گیم کی سب سے تیز گاڑی، اور سڑک کو گوند کی طرح پکڑتی ہے</string>
+    <string key="car.5.cons">نازک ہے، ہر ٹکر چبھتی ہے</string>
+  </city>
+</language>

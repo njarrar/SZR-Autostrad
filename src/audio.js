@@ -111,6 +111,9 @@ const SND = (() => {
     boxer:  { base: 29, span: 108, bite: 1.5, biteG: 0.46, fire: 2, fireWave: 'triangle', depth: 0.56, lp: 740, lpSpan: 2800, peak: 340, peakQ: 1.7, peakG: 6, comb: 0.0024, vol: 0.095, rum: 0.048, rumF: 4, whine: 9, whineG: 0.028, gears: 6 },
     // kids mode race cars: a soft, round toy hum with no gear changes, in place of a screaming race engine
     toy:    { base: 52, span: 60, bite: 1, biteG: 0.12, fire: 1, fireWave: 'sine', depth: 0.3, lp: 380, lpSpan: 520, peak: 300, peakQ: 0.8, peakG: 2, comb: 0.0015, vol: 0.06, rum: 0.006, rumF: 3, whine: 0, whineG: 0, gears: 1, drive: 0.35 },
+    // the auto rickshaw's small two stroke putt, and the slow lazy burble of an old American V8
+    rickshaw: { base: 36, span: 64, bite: 3, biteG: 0.5, fire: 1, fireWave: 'square', depth: 0.62, lp: 900, lpSpan: 1900, peak: 520, peakQ: 1.6, peakG: 7, comb: 0.0015, vol: 0.075, rum: 0.03, rumF: 9, whine: 0, whineG: 0, gears: 4 },
+    classic: { base: 16, span: 52, bite: 2, biteG: 0.5, fire: 4, fireWave: 'triangle', depth: 0.6, lp: 420, lpSpan: 1200, peak: 200, peakQ: 1.5, peakG: 7, comb: 0.0036, vol: 0.11, rum: 0.07, rumF: 4, whine: 0, whineG: 0, gears: 3 },
     coaster:{ base: 19, span: 48, bite: 2.5, biteG: 0.42, fire: 3, fireWave: 'triangle', depth: 0.52, lp: 460, lpSpan: 1400, peak: 250, peakQ: 1.4, peakG: 6, comb: 0.0031, vol: 0.105, rum: 0.055, rumF: 6, whine: 5, whineG: 0.025, gears: 6 }
   };
   let eng = null;
@@ -425,7 +428,10 @@ const SND = (() => {
     hijaz: [0, 100, 400, 500, 700, 800, 1000], nahawand: [0, 200, 300, 500, 700, 800, 1100], bayati: [0, 150, 300, 500, 700, 800, 1000],
     ajam: [0, 200, 400, 500, 700, 900, 1100], kurd: [0, 100, 300, 500, 700, 800, 1000], rast: [0, 200, 350, 500, 700, 900, 1050], saba: [0, 150, 300, 400, 700, 800, 1000],
     // plain western scales for the African stations: the bright major, its bluesy cousin, and the five note scale
-    major: [0, 200, 400, 500, 700, 900, 1100], mixo: [0, 200, 400, 500, 700, 900, 1000], penta: [0, 200, 400, 700, 900], minor: [0, 200, 300, 500, 700, 800, 1000]
+    major: [0, 200, 400, 500, 700, 900, 1100], mixo: [0, 200, 400, 500, 700, 900, 1000], penta: [0, 200, 400, 700, 900], minor: [0, 200, 300, 500, 700, 800, 1000],
+    // ragas for the South Asian stations: bright Yaman, morning Bhairav, folk Kafi; and Persian Shur with its neutral second
+    yaman: [0, 200, 400, 600, 700, 900, 1100], bhairav: [0, 100, 400, 500, 700, 800, 1100], kafi: [0, 200, 300, 500, 700, 900, 1000],
+    shur: [0, 150, 300, 500, 700, 800, 1000]
   };
   // D = deep drum, T = sharp drum, k = soft hit, C = hand clap, . = rest; sixteen steps a bar
   const RHYTHM = {
@@ -434,7 +440,11 @@ const SND = (() => {
     // Najd: samri leans on hand claps, ardah is the slow march of the big drums
     samri: 'D.C..CT.D.C..CT.', ardah: 'D...D...D.TTD...',
     // Kenya: benga runs fast on the hi hat, gengetone bounces; South Africa: the amapiano log drum (L) and kwaito's slow house beat
-    benga: 'D.TkD.TkD.TkD.Tk', gengetone: 'D..TD.k.D.kTD.k.', amapiano: 'D..L..L.D.kL..L.', kwaito: 'D.k.T.k.D.k.T.kC'
+    benga: 'D.TkD.TkD.TkD.Tk', gengetone: 'D..TD.k.D.kTD.k.', amapiano: 'D..L..L.D.kL..L.', kwaito: 'D.k.T.k.D.k.T.kC',
+    // South Asia: the keherwa of film songs, bhangra's dhol, qawwali clapping; Iran: the 6/8 of shesh-o-hasht;
+    // Cuba: son over the clave, and the dembow of reggaeton
+    keherwa: 'D.kTk.T.D.kTk.T.', bhangra: 'D.TkD.T.DkT.D.TT', qawwali: 'D.C.T.CkD.C.T.Ck', shesh: 'D..T.TD..T.TD.T.',
+    son: 'D..C..C.D.C.C...', dembow: 'D..TD.T.D..TD.T.'
   };
   // Europe and America: Paris musette and house, Madrid rumba, Italian pop, West Coast hip hop, New York swing
   Object.assign(RHYTHM, {
@@ -510,6 +520,28 @@ const SND = (() => {
         const og = gainN(kind === 'oud' ? 0.6 : 0.35); o2.connect(og); og.connect(lp); o.connect(lp); lp.connect(g);
         g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.12, t + 0.004); g.gain.setTargetAtTime(0, t + 0.02, kind === 'oud' ? 0.22 : 0.16);
         oscs.push(o, o2); len = Math.max(len, 0.9);
+      } else if (kind === 'sitar' || kind === 'santur') {
+        // sitar: a bright buzzing pluck that slides up into the note; santur: a hammered string struck twice
+        const si = kind === 'sitar';
+        const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.setValueAtTime(f * (si ? 0.97 : 1), t); o.frequency.setTargetAtTime(f, t, 0.04);
+        const o2 = ac.createOscillator(); o2.type = si ? 'sawtooth' : 'triangle'; o2.frequency.value = f * (si ? 2 : 3); o2.detune.value = 7;
+        const buzz = filt('peaking', f * 6, 4, si ? 9 : 2), lp = filt('lowpass', 5000, 1); lp.frequency.setValueAtTime(si ? 5200 : 6500, t); lp.frequency.setTargetAtTime(si ? 1400 : 1600, t, si ? 0.18 : 0.1);
+        const og = gainN(si ? 0.4 : 0.3); o2.connect(og); og.connect(buzz); o.connect(buzz); chain(buzz, lp, g);
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.1, t + 0.004); g.gain.setTargetAtTime(0, t + 0.02, si ? 0.3 : 0.14);
+        if (!si) { g.gain.setValueAtTime(0.07, t + 0.07); g.gain.setTargetAtTime(0, t + 0.08, 0.2); }
+        oscs.push(o, o2); len = Math.max(len, 1.2);
+      } else if (kind === 'harmonium' || kind === 'trumpet') {
+        // harmonium: the steady reed behind every qawwali; trumpet: the brass of a Havana son band, opening up as it blows
+        const hm = kind === 'harmonium';
+        const o = ac.createOscillator(); o.type = hm ? 'square' : 'sawtooth'; o.frequency.value = f;
+        const o2 = ac.createOscillator(); o2.type = 'sawtooth'; o2.frequency.value = hm ? f * 2 : f; o2.detune.value = hm ? 3 : 6;
+        const vib = ac.createOscillator(); vib.frequency.value = hm ? 4.5 : 5.5; const vg = gainN(0); vg.gain.setValueAtTime(0, t); vg.gain.linearRampToValueAtTime(f * (hm ? 0.004 : 0.01), t + len * 0.7);
+        vib.connect(vg); vg.connect(o.frequency); vg.connect(o2.frequency);
+        const lp = filt('lowpass', hm ? 1800 : 700, 1.2); if (!hm) { lp.frequency.setValueAtTime(700, t); lp.frequency.linearRampToValueAtTime(2900, t + 0.06); }
+        const og = gainN(hm ? 0.35 : 0.5); o2.connect(og); og.connect(lp); o.connect(lp); lp.connect(g);
+        const v = hm ? 0.05 : 0.07;
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v, t + (hm ? 0.04 : 0.025)); g.gain.setValueAtTime(v, t + len * 0.8); g.gain.exponentialRampToValueAtTime(0.0001, t + len + 0.08);
+        oscs.push(o, o2, vib);
       } else if (kind === 'nay') {
         // breathy flute: soft tone, a little air, and a vibrato that grows in
         const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f;

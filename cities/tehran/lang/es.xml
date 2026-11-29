@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvia de otoño</string>
+    <string key="card.tag">VUELTA DE 28 KM</string>
+    <string key="card.name">Vuelta por Teherán</string>
+    <string key="card.text">La torre Azadi, el Gran Bazar, el palacio de Golestán, el puente Tabiat y la torre Milad, con el Alborz nevado detrás de todo. Por la derecha.</string>
+    <string key="card.alt">Un taxi amarillo en la plaza Azadi, con la torre blanca detrás</string>
+    <string key="text.radio0">Radio Santur</string>
+    <string key="text.radio1">Tehran Pop</string>
+    <string key="text.radio2">Bandari FM</string>
+    <string key="page.title">Vuelta por Teherán</string>
+    <string key="page.name">Vuelta por Teherán</string>
+    <string key="page.eyebrow">Teherán · Irán</string>
+    <string key="page.alt">Conduciendo por Teherán</string>
+    <string key="page.blurb">Desde el arco blanco de la plaza Azadi hacia el este por la avenida Azadi, junto al Teatro de la Ciudad, por la vieja puerta de Bagh-e Melli hasta el palacio de Golestán y el Gran Bazar, al norte por la autopista bajo el puente Tabiat, al oeste hasta la torre Milad, y de vuelta a Azadi. El Alborz vigila desde el norte. En Irán se conduce por la derecha.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Teherán. En Irán se circula por la derecha, así que el carril lento es el derecho. El claxon hace que el coche de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Teherán, de la torre Azadi al Bazar o a la torre Milad, y llega al final.</string>
+    <string key="text.bumpSign">BADENES</string>
+    <string key="text.rateTop">¡Damet garm! ¡Maestro al volante!</string>
+    <string key="text.rateBad">No está mal, pero te falta práctica</string>
+    <string key="text.bumpHit">¡Badén! Despacito</string>
+    <string key="text.loadCity">Construyendo Teherán...</string>
+    <string key="text.currency">tomanes</string>
+    <string key="text.walkFalafel">¡Remolacha caliente! Te perdonamos un golpe</string>
+    <string key="text.walkLemon">¡Helado de azafrán! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Té caliente! Todos te abren paso</string>
+    <string key="text.kidsBus">Camioneta</string>
+    <string key="text.kidsRickshaw">Rickshaw</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, y el tráfico se aparta</string>
+    <string key="car.0.cons">Pesado y lento en las curvas</string>
+    <string key="car.1.name">Taxi Samand</string>
+    <string key="car.1.sub">Taxi amarillo</string>
+    <string key="car.1.pros">Lleva pasajeros y todos lo conocen</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Peugeot 405</string>
+    <string key="car.2.sub">Sedán</string>
+    <string key="car.2.pros">Ligero, más puntos al pasar cerca</string>
+    <string key="car.2.cons">Viejo, y se nota</string>
+    <string key="car.3.name">Saipa Pride</string>
+    <string key="car.3.sub">Coche pequeño</string>
+    <string key="car.3.pros">Barato y fácil de aparcar</string>
+    <string key="car.3.cons">Poca potencia a alta velocidad</string>
+    <string key="car.4.name">Camioneta Zamyad</string>
+    <string key="car.4.sub">Camioneta azul</string>
+    <string key="car.4.pros">Muy duro, aguanta los golpes</string>
+    <string key="car.4.cons">Lento y pesado</string>
+    <string key="place.0">Torre Azadi</string>
+    <string key="place.1">Torre Milad</string>
+    <string key="place.2">Puente Tabiat</string>
+    <string key="place.3">Palacio de Golestán</string>
+    <string key="place.4">Gran Bazar</string>
+    <string key="place.5">Bagh-e Melli</string>
+    <string key="place.6">Teatro de la Ciudad</string>
+    <string key="place.7">Montes Alborz</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="tour.7.body">El punto blanco eres tú y los verdes son lugares conocidos. Tu destino se ve más grande.</string>
+    <string key="page.T_R3S">Los radares disparan por encima de 90 km/h. Los badenes y los choques dañan el coche.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.bumpOk">Badén pasado con suavidad</string>
+    <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril derecho</string>
+    <string key="car.5.name">Coche de Fórmula 1</string>
+    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
+    <string key="car.5.cons">Frágil: cada choque duele</string>
+  </city>
+</language>
