@@ -99,7 +99,7 @@
     <string key="text.workshop">تعمیر: ماشینت مثل نو شد</string>
     <string key="text.weave">سبقت نزدیک</string>
     <string key="text.loadRoad">در حال کشیدن جاده...</string>
-    <string key="tour.tryIt">همین حالا امتحان کن</string>
+    <string key="tour.tryIt">امتحان کن</string>
     <string key="tour.nice">آفرین!</string>
     <string key="tour.0.title">گاز بده</string>
     <string key="tour.0.keys"><![CDATA[<kbd>↑</kbd> یا <kbd>W</kbd> را نگه دار تا سرعت از ۴۵ بگذرد. رها کنی، ماشین با همان سرعت می‌رود.]]></string>

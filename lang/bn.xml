@@ -99,7 +99,7 @@
     <string key="text.workshop">মেরামত: গাড়ি নতুনের মতো</string>
     <string key="text.weave">কাছ দিয়ে পেরোলেন</string>
     <string key="text.loadRoad">রাস্তা আঁকা হচ্ছে...</string>
-    <string key="tour.tryIt">এখনই চেষ্টা করুন</string>
+    <string key="tour.tryIt">চেষ্টা করুন</string>
     <string key="tour.nice">দারুণ!</string>
     <string key="tour.0.title">গতি দিন</string>
     <string key="tour.0.keys"><![CDATA[<kbd>↑</kbd> বা <kbd>W</kbd> চেপে রাখুন যতক্ষণ না গতি 45 পেরোয়। ছেড়ে দিলে গাড়ি সেই গতিতেই চলবে।]]></string>
@@ -128,7 +128,7 @@
     <string key="page.T_SET_CONTROLS">কন্ট্রোল</string>
     <string key="page.T_SET_SOUND">শব্দ</string>
     <string key="page.T_SET_DISPLAY">ডিসপ্লে</string>
-    <string key="page.T_CLOSE">হয়ে গেছে</string>
+    <string key="page.T_CLOSE">ঠিক আছে</string>
     <string key="page.T_CTRL">টাচ স্ক্রিনে কীভাবে চালাবেন</string>
     <string key="page.T_C_STICK">স্টিক</string>
     <string key="page.T_C_ONE">এক হাত</string>
@@ -185,7 +185,7 @@
     <string key="tour.0.touch">স্টিক ওপরে ঠেলুন যতক্ষণ না গতি 45 পেরোয়। ছেড়ে দিলে গাড়ি সেই গতিতেই চলবে।</string>
     <string key="page.tryCity">{city} চেষ্টা করুন</string>
     <string key="page.T_TOD">দিনের সময়</string>
-    <string key="page.T_TAUTO">নিজে থেকে</string>
+    <string key="page.T_TAUTO">অটো</string>
     <string key="page.T_TMORN">সকাল</string>
     <string key="page.T_TNOON">দুপুর</string>
     <string key="page.T_TSUN">সূর্যাস্ত</string>

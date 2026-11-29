@@ -99,7 +99,7 @@
     <string key="text.workshop">Arreglo: tu carro está como nuevo</string>
     <string key="text.weave">Pase cerrado</string>
     <string key="text.loadRoad">Dibujando la carretera...</string>
-    <string key="tour.tryIt">Pruébalo ya</string>
+    <string key="tour.tryIt">¡Prueba!</string>
     <string key="tour.nice">¡Bien!</string>
     <string key="tour.0.title">Acelera</string>
     <string key="tour.0.keys"><![CDATA[Aguanta <kbd>↑</kbd> o <kbd>W</kbd> hasta pasar de 45. Suelta y el carro sigue a esa velocidad.]]></string>
