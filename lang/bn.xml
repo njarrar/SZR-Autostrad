@@ -307,11 +307,21 @@
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
-    <string key="h1">আম্মান, দুবাই, রিয়াদ, নাইরোবি আর জোহানেসবার্গের রাস্তায় গাড়ি চালান</string>
-    <string key="intro">আসল রাস্তায় পাঁচটা 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর ধাক্কা না খেয়ে আর স্পিড ক্যামেরায় ধরা না পড়ে গাড়ি পেরিয়ে যান।</string>
+    <string key="h1">সারা দুনিয়ার শহরের আসল রাস্তায় গাড়ি চালান</string>
+    <string key="intro">আসল রাস্তায় 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর ধাক্কা না খেয়ে আর স্পিড ক্যামেরায় ধরা না পড়ে গাড়ি পেরিয়ে যান।</string>
     <string key="introWeb">কম্পিউটার বা ফোনের ব্রাউজারে খেলুন।</string>
-    <string key="introShort">আসল রাস্তায় পাঁচটা 3D ড্রাইভিং খেলা। শহর বাছুন আর বেরিয়ে পড়ুন।</string>
+    <string key="introShort">আসল রাস্তায় 3D ড্রাইভিং খেলা। শহর বাছুন আর বেরিয়ে পড়ুন।</string>
     <string key="play">খেলুন</string>
+    <string key="find">শহর খুঁজুন</string>
+    <string key="all">সব</string>
+    <string key="rg_mideast">মধ্যপ্রাচ্য</string>
+    <string key="rg_africa">আফ্রিকা</string>
+    <string key="rg_asia">এশিয়া</string>
+    <string key="rg_europe">ইউরোপ</string>
+    <string key="rg_americas">আমেরিকা</string>
+    <string key="rg_more">আরও শহর</string>
+    <string key="none">এই নামে কোনো শহর নেই। অন্য নাম দিয়ে দেখুন।</string>
+    <string key="last">আবার খেলুন</string>
     <string key="how1t">চালানো</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> গতি, <kbd>↓</kbd> ব্রেক, <kbd>←</kbd> <kbd>→</kbd> লেন বদল, <kbd>Space</kbd> হর্ন, <kbd>N</kbd> নাইট্রো। ফোনে স্ক্রিনের বোতাম ব্যবহার করুন।]]></string>
     <string key="how2t">পয়েন্ট</string>

@@ -325,6 +325,7 @@ If damage reaches 100% the car breaks down and the trip ends. In free drive, the
 
 ### 2.37 (November 2026)
 
+- **Finding a city.** The city list has a search box and a row of region buttons (Middle East, Africa, Asia, Europe, Americas), with the cities under a heading for each region. The search finds a city by its name in any of the game's languages. Press <kbd>/</kbd> to jump to it, <kbd>Enter</kbd> to open the first match and <kbd>Esc</kbd> to clear it. A **Play again** button opens the city you played last. On phones the cities show as small tiles so more fit on screen. A city's region comes from `region` in its `city.js`.
 - **Five new languages.** Urdu, Bengali, Spanish, Persian and Hindi join English and Arabic, for players in Pakistan, Bangladesh, Cuba, Iran and India. Urdu and Persian read right to left like Arabic. Each language has its own files: `lang/<code>.xml` and `cities/<city>/lang/<code>.xml`.
 - **Language list.** The language button at the top of the menu now opens a list of every language instead of switching to the next one. The game also picks the first of your browser's languages that it has.
 - **Fonts.** Bengali and Hindi text use Noto Sans Bengali and Noto Sans Devanagari. Road signs stay in Arabic and English like the real ones, with the metre mark in Arabic only when the game is in Arabic.

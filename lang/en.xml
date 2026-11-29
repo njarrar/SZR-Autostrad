@@ -309,11 +309,21 @@
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
-    <string key="h1">Drive the roads of Amman, Dubai, Riyadh, Nairobi and Johannesburg</string>
-    <string key="intro">Five 3D driving games on real roads. Pick a city, pick a trip between its landmarks, and pass cars without crashing or getting caught by a speed camera.</string>
+    <string key="h1">Drive real roads in cities around the world</string>
+    <string key="intro">3D driving games on real roads. Pick a city, pick a trip between its landmarks, and pass cars without crashing or getting caught by a speed camera.</string>
     <string key="introWeb">Plays in the browser on a computer or a phone.</string>
-    <string key="introShort">Five 3D driving games on real roads. Pick a city and go.</string>
+    <string key="introShort">3D driving games on real roads. Pick a city and go.</string>
     <string key="play">Play</string>
+    <string key="find">Find a city</string>
+    <string key="all">All</string>
+    <string key="rg_mideast">Middle East</string>
+    <string key="rg_africa">Africa</string>
+    <string key="rg_asia">Asia</string>
+    <string key="rg_europe">Europe</string>
+    <string key="rg_americas">Americas</string>
+    <string key="rg_more">More cities</string>
+    <string key="none">No city has that name. Try another one.</string>
+    <string key="last">Play again</string>
     <string key="how1t">Driving</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> gas, <kbd>↓</kbd> brake, <kbd>←</kbd> <kbd>→</kbd> change lane, <kbd>Space</kbd> horn, <kbd>N</kbd> nitro. On a phone, use the buttons on screen.]]></string>
     <string key="how2t">Points</string>
