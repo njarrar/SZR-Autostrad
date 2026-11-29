@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dubai: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">ریت کا طوفان</string>
+    <string key="card.tag">47 کلو میٹر کا چکر</string>
+    <string key="card.name">دبئی چکر</string>
+    <string key="card.text">دبئی فریم، میوزیم آف دی فیوچر، برج خلیفہ، مرینا اور عین دبئی، پھر جمیرا سے برج العرب کے پاس سے واپس۔ اسپیڈ کیمرے اور سالک گیٹ۔</string>
+    <string key="card.alt">شام کو دبئی کے ٹاورز کے بیچ شیخ زاید روڈ پر ایک گاڑی</string>
+    <string key="text.radio0">کریک FM</string>
+    <string key="text.radio1">مرینا نائٹس</string>
+    <string key="text.radio2">صحرائی ہوا</string>
+    <string key="page.title">دبئی چکر</string>
+    <string key="page.name">دبئی چکر</string>
+    <string key="page.eyebrow">دبئی · دبي</string>
+    <string key="page.alt">دبئی میں گاڑی چلانا</string>
+    <string key="page.blurb">دبئی فریم سے شیخ زاید روڈ ہوتے ہوئے مرینا تک، پھر جمیرا سے واپس۔ کیمرے کوئی رعایت نہیں کرتے اور سالک گیٹ کا خرچ بڑھتا جاتا ہے۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً دبئی کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">دبئی کے مقامات کے درمیان سفر چنیں، فریم سے برج خلیفہ یا مرینا تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">120 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے، سالک گیٹ پیسے کاٹتے ہیں، اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName">سالک</string>
+    <string key="text.tollPrice">4 AED</string>
+    <string key="text.wreckedSub">ریکوری ٹرک بلاؤ</string>
+    <string key="text.rateTop">شاباش!</string>
+    <string key="text.rateBad">تھوڑی اور مشق چاہیے</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">دبئی بن رہا ہے...</string>
+    <string key="text.currency">AED</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور سنہرے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Nissan Patrol</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.0.cons">بھاری اور موڑنا مشکل</string>
+    <string key="car.1.name">Lamborghini Huracán</string>
+    <string key="car.1.sub">سپر کار</string>
+    <string key="car.1.pros">بجلی جیسی تیز، بالکل درست اور مستحکم</string>
+    <string key="car.1.cons">ایک ٹکر میں چکنا چور</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">ٹیکسی</string>
+    <string key="car.2.pros">متوازن، ہر چیز میں اچھی</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">منی بس</string>
+    <string key="car.3.pros">بہت سواریاں، بڑا کرایہ بونس</string>
+    <string key="car.3.cons">چوڑی اور بھاری، نکلنا مشکل</string>
+    <string key="car.4.name">فارمولا 1 کار</string>
+    <string key="car.4.sub">ریس کار</string>
+    <string key="car.4.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.4.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">دبئی فریم</string>
+    <string key="place.1">ورلڈ ٹریڈ سینٹر</string>
+    <string key="place.2">میوزیم آف دی فیوچر</string>
+    <string key="place.3">امارات ٹاورز</string>
+    <string key="place.4">برج خلیفہ</string>
+    <string key="place.5">مال آف دی امارات</string>
+    <string key="place.6">دبئی مرینا</string>
+    <string key="place.7">عین دبئی</string>
+    <string key="place.8">برج العرب</string>
+    <string key="place.9">جمیرا مسجد</string>
+  </city>
+</language>

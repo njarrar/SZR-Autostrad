@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- riyadh: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">طوفان گرد و خاک</string>
+    <string key="card.tag">دور ۴۳ کیلومتری</string>
+    <string key="card.name">دور ریاض</string>
+    <string key="card.text">قلعه مصمک، برج تلویزیون، الفیصلیه، کینگدام سنتر و منطقه مالی، بعد تا بولوار سیتی و درعیه قدیم. دوربین‌های ساهر در هر بخش.</string>
+    <string key="card.alt">یک لندکروز سفید در جاده ملک فهد میان برج‌های ریاض</string>
+    <string key="text.radio0">طویق FM</string>
+    <string key="text.radio1">شب‌های علیا</string>
+    <string key="text.radio2">طبل‌های نجد</string>
+    <string key="page.title">دور ریاض</string>
+    <string key="page.name">دور ریاض</string>
+    <string key="page.eyebrow">ریاض · الرياض</string>
+    <string key="page.alt">رانندگی در ریاض</string>
+    <string key="page.blurb">از قلعه مصمک در شهر قدیم، در جاده ملک فهد از کنار الفیصلیه و کینگدام سنتر، بعد غرب تا درعیه و برگشت. دوربین‌های ساهر همه چیز را می‌بینند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی ریاض پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی ریاض انتخاب کن، از مصمک تا کینگدام سنتر یا درعیه، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌های ساهر بالای ۱۲۰ کیلومتر بر ساعت عکس می‌گیرند و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به جرثقیل زنگ بزن</string>
+    <string key="text.rateTop">کفو! آفرین!</string>
+    <string key="text.rateBad">کمی تمرین لازم داری</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">در حال ساختن ریاض...</string>
+    <string key="text.currency">SAR</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های سبز جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.0.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.1.name">Toyota Hilux</string>
+    <string key="car.1.sub">وانت</string>
+    <string key="car.1.pros">محکم و کم‌خرج</string>
+    <string key="car.1.cons">کند و شل در پیچ‌ها</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">تاکسی</string>
+    <string key="car.2.pros">متعادل، در همه چیز خوب</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Hyundai Accent</string>
+    <string key="car.3.sub">سدان کوچک</string>
+    <string key="car.3.pros">سبک و راحت برای لایی کشیدن</string>
+    <string key="car.3.cons">شتاب کم</string>
+    <string key="car.4.name">Toyota Coaster</string>
+    <string key="car.4.sub">مینی‌بوس</string>
+    <string key="car.4.pros">مسافر زیادی می‌برد و کرایه زیادی می‌گیرد</string>
+    <string key="car.4.cons">پهن و سنگین برای لایی کشیدن</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">قلعه مصمک</string>
+    <string key="place.1">مسجد جامع</string>
+    <string key="place.2">کاخ مربع</string>
+    <string key="place.3">برج آب</string>
+    <string key="place.4">برج تلویزیون</string>
+    <string key="place.5">الفیصلیه</string>
+    <string key="place.6">کینگدام سنتر</string>
+    <string key="place.7">KAFD</string>
+    <string key="place.8">ریاض پارک</string>
+    <string key="place.9">بولوار سیتی</string>
+    <string key="place.10">درعیه</string>
+  </city>
+</language>

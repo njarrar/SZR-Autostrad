@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nairobi: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">ছোট বর্ষা</string>
+    <string key="card.tag">32 কিমির চক্কর</string>
+    <string key="card.name">নাইরোবি চক্কর</string>
+    <string key="card.text">KICC, উহুরু পার্ক, নিয়ায়ো স্টেডিয়াম, ন্যাশনাল পার্কে জিরাফ, বোমাস, আপার হিল আর ওয়েস্টল্যান্ডস। বাঁ দিকে চলুন, মাতাতু এড়ান, ব্রেকারে নজর রাখুন।</string>
+    <string key="card.alt">উহুরু হাইওয়েতে উজ্জ্বল ছবিতে ঢাকা একটা মাতাতু, পেছনে KICC টাওয়ার</string>
+    <string key="text.radio0">বেঙ্গা রেডিও</string>
+    <string key="text.radio1">মতানি FM</string>
+    <string key="text.radio2">পোয়ানি তারাব</string>
+    <string key="page.title">নাইরোবি চক্কর</string>
+    <string key="page.name">নাইরোবি চক্কর</string>
+    <string key="page.eyebrow">নাইরোবি · কেনিয়া</string>
+    <string key="page.alt">নাইরোবিতে গাড়ি চালানো</string>
+    <string key="page.blurb">KICC থেকে উহুরু হাইওয়ে ধরে, উইলসন বিমানবন্দর আর ন্যাশনাল পার্ক পেরিয়ে যেখানে রাস্তার পাশে জিরাফ চরে, কারেন ঘুরে আপার হিল আর ওয়েস্টল্যান্ডস হয়ে ফেরা। কেনিয়ায় বাঁ দিক দিয়ে গাড়ি চলে।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি নাইরোবির আসল জায়গা মেনে চলে। কেনিয়ায় বাঁ দিক দিয়ে গাড়ি চলে, তাই ধীর লেন বাঁ দিকে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">নাইরোবির দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, KICC থেকে ন্যাশনাল পার্ক বা ওয়েস্টল্যান্ডস পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">90 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign">সামনে ব্রেকার</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রিকভারি ডাকুন</string>
+    <string key="text.rateTop">পোয়া সানা! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">সাওয়া, তবে আরও অনুশীলন দরকার</string>
+    <string key="text.bumpHit">ব্রেকার! পোলে পোলে</string>
+    <string key="text.bumpOk">ব্রেকারের ওপর দিয়ে আরামে গেলেন</string>
+    <string key="text.loadCity">নাইরোবি তৈরি হচ্ছে...</string>
+    <string key="text.currency">KSh</string>
+    <string key="text.fuelLow">তেল কম! পরের বাঁ লেনের পাম্পে ঢুকুন</string>
+    <string key="text.walkFalafel">মানদাজি! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">প্যাশন ফলের রস! জোরে হাঁটছেন</string>
+    <string key="text.walkCoffee">চা! সবাই পথ ছাড়ে</string>
+    <string key="text.kidsBus">মাতাতু</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Toyota Land Cruiser Prado</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.0.cons">ভারী আর ধীরে ঘোরে</string>
+    <string key="car.1.name">মাতাতু</string>
+    <string key="car.1.sub">মিনিবাস</string>
+    <string key="car.1.pros">চোদ্দটা সিট, বড় ভাড়ার বোনাস, আর শহরের সবচেয়ে চোখধাঁধানো ছবি</string>
+    <string key="car.1.cons">উঁচু আর ফাঁক গলতে ধীর</string>
+    <string key="car.2.name">Toyota Axio</string>
+    <string key="car.2.sub">ট্যাক্সি</string>
+    <string key="car.2.pros">ভারসাম্যপূর্ণ, যাত্রীও তোলে</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Subaru WRX</string>
+    <string key="car.3.sub">র‍্যালি কার</string>
+    <string key="car.3.pros">দ্রুত আর ভালো গ্রিপ, সাফারি র‍্যালির জন্য তৈরি</string>
+    <string key="car.3.cons">তেল বেশি খায়, সীমায় সামলানো কঠিন</string>
+    <string key="car.4.name">Toyota Hilux</string>
+    <string key="car.4.sub">পিকআপ</string>
+    <string key="car.4.pros">মজবুত, গর্তের পরোয়া করে না</string>
+    <string key="car.4.cons">ধীর আর বাঁকে ঢিলা</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">KICC</string>
+    <string key="place.1">উহুরু পার্ক</string>
+    <string key="place.2">নিয়ায়ো স্টেডিয়াম</string>
+    <string key="place.3">উইলসন বিমানবন্দর</string>
+    <string key="place.4">নাইরোবি ন্যাশনাল পার্ক</string>
+    <string key="place.5">বোমাস অব কেনিয়া</string>
+    <string key="place.6">দ্য জংশন</string>
+    <string key="place.7">আপার হিল</string>
+    <string key="place.8">ওয়েস্টল্যান্ডস</string>
+    <string key="place.9">জাতীয় জাদুঘর</string>
+    <string key="text.mabrook">হঙ্গেরা! +100</string>
+  </city>
+</language>

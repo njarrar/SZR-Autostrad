@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dubai: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Tormenta de arena</string>
+    <string key="card.tag">VUELTA DE 47 KM</string>
+    <string key="card.name">Vuelta de Dubái</string>
+    <string key="card.text">El Marco de Dubái, el Museo del Futuro, Burj Khalifa, la Marina y Ain Dubai, y de vuelta por Jumeirah junto a Burj Al Arab. Cámaras y peajes Salik.</string>
+    <string key="card.alt">Un carro en la avenida Sheikh Zayed entre torres de Dubái al atardecer</string>
+    <string key="text.radio0">Creek FM</string>
+    <string key="text.radio1">Noches de la Marina</string>
+    <string key="text.radio2">Viento del Desierto</string>
+    <string key="page.title">Vuelta de Dubái</string>
+    <string key="page.name">Vuelta de Dubái</string>
+    <string key="page.eyebrow">Dubái · دبي</string>
+    <string key="page.alt">Manejando por Dubái</string>
+    <string key="page.blurb">Del Marco de Dubái por la avenida Sheikh Zayed hasta la Marina, y de vuelta por Jumeirah. Las cámaras no perdonan y los peajes Salik se suman.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de Dubái. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Dubái, del Marco a Burj Khalifa o a la Marina, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras saltan por encima de 120 km/h, los peajes Salik te cobran y los choques dañan el carro.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName">Salik</string>
+    <string key="text.tollPrice">4 AED</string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Muy bien!</string>
+    <string key="text.rateBad">Te hace falta práctica</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">Armando Dubái...</string>
+    <string key="text.currency">AED</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos dorados son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="car.0.name">Nissan Patrol</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.0.cons">Pesado y difícil de doblar</string>
+    <string key="car.1.name">Lamborghini Huracán</string>
+    <string key="car.1.sub">Superdeportivo</string>
+    <string key="car.1.pros">Un bólido, preciso y firme</string>
+    <string key="car.1.cons">Cualquier choque lo destroza</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">Taxi</string>
+    <string key="car.2.pros">Parejo, bueno en todo</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">Microbús</string>
+    <string key="car.3.pros">Lleva muchos pasajeros y gana grandes pasajes</string>
+    <string key="car.3.cons">Ancho y pesado para colarse</string>
+    <string key="car.4.name">Carro de Fórmula 1</string>
+    <string key="car.4.sub">Carro de carreras</string>
+    <string key="car.4.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.4.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Marco de Dubái</string>
+    <string key="place.1">World Trade Centre</string>
+    <string key="place.2">Museo del Futuro</string>
+    <string key="place.3">Emirates Towers</string>
+    <string key="place.4">Burj Khalifa</string>
+    <string key="place.5">Mall of the Emirates</string>
+    <string key="place.6">Dubai Marina</string>
+    <string key="place.7">Ain Dubai</string>
+    <string key="place.8">Burj Al Arab</string>
+    <string key="place.9">Mezquita de Jumeirah</string>
+  </city>
+</language>

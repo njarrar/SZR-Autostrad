@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- amman: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران زمستانی</string>
+    <string key="card.tag">دور ۲۲ کیلومتری</string>
+    <string key="card.name">دور امان</string>
+    <string key="card.text">عبدلی، ارگ، میله پرچم رغدان، تئاتر رومی، پل عبدون و مکه مال. سربالایی، سرپایینی و سرعت‌گیر.</string>
+    <string key="card.alt">یک تاکسی زرد در خیابانی در امان میان ساختمان‌های سنگی</string>
+    <string key="text.radio0">دوار FM</string>
+    <string key="text.radio1">رادیو جبل</string>
+    <string key="text.radio2">ضرب مرکز شهر</string>
+    <string key="page.title">دور امان</string>
+    <string key="page.name">دور امان</string>
+    <string key="page.eyebrow">امان · عمّان</string>
+    <string key="page.alt">رانندگی در امان</string>
+    <string key="page.blurb">از عبدلی تا ارگ و جبل امان، بالا و پایین تپه‌ها. مراقب دوربین‌ها و سرعت‌گیرها باش و بی‌تصادف از میان ترافیک بگذر.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی امان پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی امان انتخاب کن، از عبدلی تا ارگ یا مکه مال، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۹۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به جرثقیل زنگ بزن</string>
+    <string key="text.rateTop">استاد رانندگی!</string>
+    <string key="text.rateBad">وقت کلاس رانندگی است</string>
+    <string key="text.bumpHit">سرعت‌گیر! آرام‌تر</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن امان...</string>
+    <string key="text.currency">JOD</string>
+    <string key="tour.7.body">نقطه قرمز تویی و نقطه‌های سبز جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Hyundai Elantra</string>
+    <string key="car.0.sub">تاکسی زرد</string>
+    <string key="car.0.pros">از هر نظر متعادل و راحت برای لایی کشیدن</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">هیبرید</string>
+    <string key="car.1.pros">در پیچ‌ها محکم و راحت می‌پیچد</string>
+    <string key="car.1.cons">شتاب کم و زود آسیب می‌بیند</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">وانت</string>
+    <string key="car.2.pros">سنگین، تصادف و سرعت‌گیر به سختی اذیتش می‌کند</string>
+    <string key="car.2.cons">کند و سخت می‌پیچد</string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">اتوبوس سرویس</string>
+    <string key="car.3.pros">مسافر زیادی می‌برد و کرایه زیادی می‌گیرد</string>
+    <string key="car.3.cons">پهن و سنگین برای لایی کشیدن</string>
+    <string key="car.4.name">Lana BMW</string>
+    <string key="car.4.sub">BMW سری ۳</string>
+    <string key="car.4.pros">تند، شتاب زیاد و مطمئن در پیچ‌ها</string>
+    <string key="car.4.cons">کوتاه و نرم، سرعت‌گیر و تصادف اذیتش می‌کند</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">میدان داخلی</string>
+    <string key="place.1">بلوار عبدلی</string>
+    <string key="place.2">مسجد ملک عبدالله اول</string>
+    <string key="place.3">ارگ امان</string>
+    <string key="place.4">میله پرچم رغدان</string>
+    <string key="place.5">تئاتر رومی</string>
+    <string key="place.6">خیابان رنگین‌کمان</string>
+    <string key="place.7">پل عبدون</string>
+    <string key="place.8">میدان هفتم</string>
+    <string key="place.9">صویفیه</string>
+    <string key="place.10">مکه مال</string>
+    <string key="place.11">خیابان باغ‌ها</string>
+  </city>
+</language>

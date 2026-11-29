@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dubai: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">طوفان شن</string>
+    <string key="card.tag">دور ۴۷ کیلومتری</string>
+    <string key="card.name">دور دبی</string>
+    <string key="card.text">قاب دبی، موزه آینده، برج خلیفه، مارینا و عین دبی، بعد برگشت از جمیرا از کنار برج العرب. دوربین سرعت و دروازه‌های سالک.</string>
+    <string key="card.alt">یک ماشین در جاده شیخ زاید میان برج‌های دبی هنگام غروب</string>
+    <string key="text.radio0">کریک FM</string>
+    <string key="text.radio1">شب‌های مارینا</string>
+    <string key="text.radio2">باد صحرا</string>
+    <string key="page.title">دور دبی</string>
+    <string key="page.name">دور دبی</string>
+    <string key="page.eyebrow">دبی · دبي</string>
+    <string key="page.alt">رانندگی در دبی</string>
+    <string key="page.blurb">از قاب دبی در جاده شیخ زاید تا مارینا، بعد برگشت از جمیرا. دوربین‌ها رحم ندارند و دروازه‌های سالک هزینه را بالا می‌برند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی دبی پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی دبی انتخاب کن، از قاب تا برج خلیفه یا مارینا، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۱۲۰ کیلومتر بر ساعت عکس می‌گیرند، دروازه‌های سالک پول می‌گیرند و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName">سالک</string>
+    <string key="text.tollPrice">4 AED</string>
+    <string key="text.wreckedSub">به امداد خودرو زنگ بزن</string>
+    <string key="text.rateTop">آفرین!</string>
+    <string key="text.rateBad">کمی تمرین لازم داری</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">در حال ساختن دبی...</string>
+    <string key="text.currency">AED</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های طلایی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Nissan Patrol</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.0.cons">سنگین و سخت می‌پیچد</string>
+    <string key="car.1.name">Lamborghini Huracán</string>
+    <string key="car.1.sub">سوپرکار</string>
+    <string key="car.1.pros">سوپرکاری برق‌آسا، دقیق و محکم</string>
+    <string key="car.1.cons">هر تصادفی داغانش می‌کند</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">تاکسی</string>
+    <string key="car.2.pros">متعادل، در همه چیز خوب</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">مینی‌بوس</string>
+    <string key="car.3.pros">مسافر زیادی می‌برد و کرایه زیادی می‌گیرد</string>
+    <string key="car.3.cons">پهن و سنگین برای لایی کشیدن</string>
+    <string key="car.4.name">ماشین فرمول ۱</string>
+    <string key="car.4.sub">ماشین مسابقه</string>
+    <string key="car.4.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.4.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">قاب دبی</string>
+    <string key="place.1">مرکز تجارت جهانی</string>
+    <string key="place.2">موزه آینده</string>
+    <string key="place.3">برج‌های امارات</string>
+    <string key="place.4">برج خلیفه</string>
+    <string key="place.5">مال امارات</string>
+    <string key="place.6">مارینای دبی</string>
+    <string key="place.7">عین دبی</string>
+    <string key="place.8">برج العرب</string>
+    <string key="place.9">مسجد جمیرا</string>
+  </city>
+</language>

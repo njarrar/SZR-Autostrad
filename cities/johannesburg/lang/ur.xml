@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- johannesburg: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">ہائی ویلڈ طوفان</string>
+    <string key="card.tag">46 کلو میٹر کا چکر</string>
+    <string key="card.name">جوبرگ چکر</string>
+    <string key="card.text">کارلٹن سینٹر، منڈیلا پل، پونٹے، M1 سے سینڈٹن تک، پھر نیچے سویٹو، اورلینڈو ٹاورز، ساکر سٹی اور گولڈ ریف سٹی۔ بائیں چلیں، ٹیکسیوں کو جگہ دیں۔</string>
+    <string key="card.alt">جامنی جکارنڈا کے نیچے ایک سفید منی بس ٹیکسی، پیچھے جوہانسبرگ کی عمارتیں</string>
+    <string key="text.radio0">جوزی پیانو</string>
+    <string key="text.radio1">کاسی کوائیٹو</string>
+    <string key="text.radio2">سویٹو جائیو</string>
+    <string key="page.title">جوبرگ چکر</string>
+    <string key="page.name">جوبرگ چکر</string>
+    <string key="page.eyebrow">جوہانسبرگ · Jozi</string>
+    <string key="page.alt">جوہانسبرگ میں گاڑی چلانا</string>
+    <string key="page.blurb">کارلٹن سینٹر سے منڈیلا پل پار، جکارنڈا کے نیچے M1 سے سینڈٹن تک، پھر نیچے سویٹو میں رنگے ہوئے اورلینڈو ٹاورز، ساکر سٹی اور کانوں کے ٹیلوں کے پاس سے۔ جنوبی افریقہ میں بائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً جوہانسبرگ کی اصلی جگہوں کے مطابق ہے۔ جنوبی افریقہ میں بائیں طرف چلتے ہیں، اس لیے سست لین بائیں طرف ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">جوبرگ کے مقامات کے درمیان سفر چنیں، کارلٹن سینٹر سے سینڈٹن یا سویٹو تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">110 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے، اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ٹو ٹرک بلاؤ، ایش</string>
+    <string key="text.rateTop">لیکر! شارپ شارپ!</string>
+    <string key="text.rateBad">ایش، تھوڑی اور مشق چاہیے</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">جوبرگ بن رہا ہے...</string>
+    <string key="text.currency">رینڈ</string>
+    <string key="text.fuelLow">پیٹرول کم ہے! اگلے بائیں لین والے پیٹرول پمپ میں جائیں</string>
+    <string key="text.refuel">پیٹرول پمپ پر ٹنکی بھر گئی! +100</string>
+    <string key="text.paxAhead">ٹیکسی اسٹینڈ</string>
+    <string key="text.walkFalafel">ویٹکوک! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">جنجر بیئر! تیز چلیں</string>
+    <string key="text.walkCoffee">رُوئی بوس! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">ٹیکسی</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور ہرے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">BMW 325is "Gusheshe"</string>
+    <string key="car.0.sub">اسپورٹس سیڈان</string>
+    <string key="car.0.pros">تیز اور درست، سویٹو کی شان</string>
+    <string key="car.0.cons">ہلکی، ٹکر بھاری پڑتی ہے</string>
+    <string key="car.1.name">Toyota Quantum</string>
+    <string key="car.1.sub">منی بس ٹیکسی</string>
+    <string key="car.1.pros">چودہ سیٹیں، بڑا کرایہ بونس</string>
+    <string key="car.1.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">بکی</string>
+    <string key="car.2.pros">مضبوط اور کم خرچ</string>
+    <string key="car.2.cons">سست اور موڑوں پر ڈھیلی</string>
+    <string key="car.3.name">VW Polo Vivo</string>
+    <string key="car.3.sub">چھوٹی ہیچ بیک</string>
+    <string key="car.3.pros">ہلکی، پھرتیلی اور آسانی سے نکلتی ہے</string>
+    <string key="car.3.cons">پک اپ سست</string>
+    <string key="car.4.name">Toyota Fortuner</string>
+    <string key="car.4.sub">SUV</string>
+    <string key="car.4.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.4.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">کارلٹن سینٹر</string>
+    <string key="place.1">نیلسن منڈیلا پل</string>
+    <string key="place.2">ہلبرو ٹاور</string>
+    <string key="place.3">پونٹے سٹی</string>
+    <string key="place.4">سینڈٹن</string>
+    <string key="place.5">نیلسن منڈیلا اسکوائر</string>
+    <string key="place.6">اورلینڈو ٹاورز</string>
+    <string key="place.7">FNB اسٹیڈیم</string>
+    <string key="place.8">گولڈ ریف سٹی</string>
+    <string key="place.9">کانوں کے ٹیلے</string>
+    <string key="text.mabrook">ہلالا! +100</string>
+  </city>
+</language>

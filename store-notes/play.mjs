@@ -8,7 +8,8 @@ import path from 'node:path';
 import { notes, buildVersion, fromCode } from './notes.mjs';
 
 const PACKAGE = 'com.njarrar.autostrad';
-const FILES = { 'en-US': 'whatsnew-en-US', ar: 'whatsnew-ar' };
+// store-notes/<file>.txt -> the Play language it goes to
+const FILES = { 'en-US': 'whatsnew-en-US', ar: 'whatsnew-ar', ur: 'whatsnew-ur', bn: 'whatsnew-bn-BD', es: 'whatsnew-es-419', fa: 'whatsnew-fa', hi: 'whatsnew-hi-IN' };
 const MAX = 500; // Google Play's limit per language
 const OUT = path.join(path.dirname(new URL(import.meta.url).pathname), '../android/whatsnew');
 const env = process.env;

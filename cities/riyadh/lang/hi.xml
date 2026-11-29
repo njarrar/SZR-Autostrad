@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- riyadh: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">धूल का तूफ़ान</string>
+    <string key="card.tag">43 किमी का चक्कर</string>
+    <string key="card.name">रियाद चक्कर</string>
+    <string key="card.text">मसमक क़िला, TV टावर, अल फ़ैसलिया, किंगडम सेंटर और वित्तीय इलाक़ा, फिर बुलेवार्ड सिटी और पुराने दिरइया तक। हर हिस्से पर साहिर कैमरे।</string>
+    <string key="card.alt">रियाद के टावरों के बीच किंग फ़हद रोड पर एक सफ़ेद लैंड क्रूज़र</string>
+    <string key="text.radio0">तुवैक़ FM</string>
+    <string key="text.radio1">ओलाया नाइट्स</string>
+    <string key="text.radio2">नज्द के ढोल</string>
+    <string key="page.title">रियाद चक्कर</string>
+    <string key="page.name">रियाद चक्कर</string>
+    <string key="page.eyebrow">रियाद · الرياض</string>
+    <string key="page.alt">रियाद में गाड़ी चलाना</string>
+    <string key="page.blurb">पुराने शहर के मसमक क़िले से किंग फ़हद रोड होते हुए अल फ़ैसलिया और किंगडम सेंटर तक, फिर पश्चिम में दिरइया और वापस। साहिर कैमरे सब देखते हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क लगभग रियाद की असली जगहों के हिसाब से है। हॉर्न से आगे वाली गाड़ी हट जाती है।</string>
+    <string key="page.T_R1S">रियाद की जगहों के बीच सफ़र चुनें, मसमक से किंगडम सेंटर या दिरइया तक, और अंत तक पहुँचें।</string>
+    <string key="page.T_R3S">120 किमी/घं से ऊपर साहिर कैमरे फ़्लैश करते हैं, और टक्करें गाड़ी को नुकसान पहुँचाती हैं।</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">टो ट्रक बुलाओ</string>
+    <string key="text.rateTop">कफ़ू! शाबाश!</string>
+    <string key="text.rateBad">थोड़ी और प्रैक्टिस चाहिए</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">रियाद बन रहा है...</string>
+    <string key="text.currency">SAR</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">मज़बूत, टक्कर का असर नहीं</string>
+    <string key="car.0.cons">भारी और धीरे मुड़ती है</string>
+    <string key="car.1.name">Toyota Hilux</string>
+    <string key="car.1.sub">पिकअप</string>
+    <string key="car.1.pros">मज़बूत और कम ख़र्च वाली</string>
+    <string key="car.1.cons">धीमी और मोड़ों पर ढीली</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">टैक्सी</string>
+    <string key="car.2.pros">संतुलित, हर चीज़ में अच्छी</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Hyundai Accent</string>
+    <string key="car.3.sub">छोटी सेडान</string>
+    <string key="car.3.pros">हल्की और आसानी से निकलती है</string>
+    <string key="car.3.cons">पिकअप धीमा</string>
+    <string key="car.4.name">Toyota Coaster</string>
+    <string key="car.4.sub">मिनीबस</string>
+    <string key="car.4.pros">बहुत सवारियाँ, बड़ा किराया बोनस</string>
+    <string key="car.4.cons">चौड़ी और भारी, निकलना मुश्किल</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">खेल की सबसे तेज़ गाड़ी, सड़क से चिपकी रहती है</string>
+    <string key="car.5.cons">नाज़ुक, हर टक्कर भारी पड़ती है</string>
+    <string key="place.0">मसमक क़िला</string>
+    <string key="place.1">जामा मस्जिद</string>
+    <string key="place.2">मुरब्बा महल</string>
+    <string key="place.3">पानी की टंकी</string>
+    <string key="place.4">TV टावर</string>
+    <string key="place.5">अल फ़ैसलिया</string>
+    <string key="place.6">किंगडम सेंटर</string>
+    <string key="place.7">KAFD</string>
+    <string key="place.8">रियाद पार्क</string>
+    <string key="place.9">बुलेवार्ड सिटी</string>
+    <string key="place.10">दिरइया</string>
+  </city>
+</language>

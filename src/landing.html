@@ -8,13 +8,13 @@
 <meta name="description" content="Five 3D driving games in the browser, set on real roads in Amman, Dubai, Riyadh, Nairobi and Johannesburg.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lalezar&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Lalezar&display=swap">
 <style>
 /* Layout: one column, a title, then a card per city, side by side, that stack on phones. */
 :root {
   --bg: #efe7d8; --ink: #22190f; --muted: #6c5f4f; --card: #fbf7ef; --line: #ddd0b8;
-  --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-  --body: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+  --body: 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -28,6 +28,10 @@ header { display: flex; flex-direction: column; gap: 8px; }
 .langbtn { position: relative; font: 600 14px var(--body); color: var(--ink); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
 .langbtn::after { content: ''; position: absolute; inset: -6px -4px; }
 .langbtn:focus-visible { outline: 3px solid var(--muted); outline-offset: 2px; }
+.top { position: relative; }
+.langpop { position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 20; display: flex; flex-direction: column; min-width: 150px; padding: 6px; gap: 2px; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
+.langpop button { border: 0; background: transparent; color: var(--ink); border-radius: 9px; padding: 9px 12px; font: 600 15px var(--body); text-align: start; cursor: pointer; }
+.langpop button.sel { background: var(--bg); }
 .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
 h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 9vw, 92px); line-height: 1; margin: 0; text-wrap: balance; }
 header p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
@@ -99,24 +103,39 @@ __LANGS__
   try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
   if (has(l)) { try { localStorage.setItem(KEY, l); } catch (e) {} }
   else { try { l = localStorage.getItem(KEY); } catch (e) { l = null; } }
-  if (!has(l)) l = /^ar\b/i.test(navigator.language || '') ? 'ar' : 'en';
+  if (!has(l)) (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).some(function (t) { var b = String(t).toLowerCase().split('-')[0]; if (has(b)) { l = b; return true; } return false; });
+  if (!has(l)) l = 'en';
   if (!has(l)) l = Object.keys(LANGS)[0];
   function apply() {
-    var L = LANGS[l], codes = Object.keys(LANGS), next = codes[(codes.indexOf(l) + 1) % codes.length];
+    var L = LANGS[l], codes = Object.keys(LANGS);
     document.documentElement.lang = l; document.documentElement.dir = L.dir;
     if (L.s.title) document.title = L.s.title;
     document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = L.s[el.dataset.t]; });
     document.querySelectorAll('[data-t-alt]').forEach(function (el) { el.alt = L.s[el.dataset.tAlt]; });
     document.querySelectorAll('a[data-game]').forEach(function (a) { a.href = a.getAttribute('href').split('?')[0] + '?lang=' + l; });
-    var b = document.querySelector('[data-lang-switch]'); b.textContent = LANGS[next].name; b.lang = next;
-    b.onclick = function () {
-      l = next;
-      try { localStorage.setItem(KEY, l); } catch (e) {}
-      try { history.replaceState(null, '', '?lang=' + l); } catch (e) {}
-      apply();
+    var b = document.querySelector('[data-lang-switch]'); b.textContent = L.name; b.lang = l;
+    b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
+    b.onclick = function (e) {
+      e.stopPropagation();
+      var open = document.querySelector('.langpop');
+      if (open) { open.remove(); b.setAttribute('aria-expanded', 'false'); return; }
+      var pop = document.createElement('div'); pop.className = 'langpop'; pop.setAttribute('role', 'menu');
+      codes.forEach(function (k) {
+        var x = document.createElement('button'); x.type = 'button'; x.setAttribute('role', 'menuitem'); x.lang = k; x.textContent = LANGS[k].name;
+        if (k === l) x.className = 'sel';
+        x.onclick = function (ev) {
+          ev.stopPropagation(); pop.remove(); l = k;
+          try { localStorage.setItem(KEY, l); } catch (err) {}
+          try { history.replaceState(null, '', '?lang=' + l); } catch (err) {}
+          apply();
+        };
+        pop.appendChild(x);
+      });
+      b.after(pop); b.setAttribute('aria-expanded', 'true');
     };
   }
   apply();
+  document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.langpop, [data-lang-switch]')) { var p = document.querySelector('.langpop'); if (p) p.remove(); } });
   // inside the phone apps: no talk of browsers, and on iPhone the clock and battery show
   if (window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform()) document.documentElement.classList.add('app');
   try { window.webkit.messageHandlers.statusBar.postMessage(true); } catch (e) {}

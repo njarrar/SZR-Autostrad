@@ -1,0 +1,6 @@
+# Release notes, one entry per version, newest on top. Write each entry about that version only.
+# Each store gets the entries newer than the version its players have now, up to the version in
+# the build, so neither store tells players about a change their build does not have yet.
+
+## 2.37
+پانچ نئے شہر: کراچی، ڈھاکہ، ہوانا، تہران اور ممبئی۔ کھیل اب اردو، بنگالی، ہسپانوی، فارسی اور ہندی میں بھی ہے: مینو کے اوپر زبان کا بٹن دبائیں اور اپنی زبان چنیں۔

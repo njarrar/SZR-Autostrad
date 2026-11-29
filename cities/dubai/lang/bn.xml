@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dubai: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">বালুঝড়</string>
+    <string key="card.tag">47 কিমির চক্কর</string>
+    <string key="card.name">দুবাই চক্কর</string>
+    <string key="card.text">দুবাই ফ্রেম, মিউজিয়াম অব দ্য ফিউচার, বুর্জ খলিফা, মেরিনা আর আইন দুবাই, তারপর জুমেইরা হয়ে বুর্জ আল আরবের পাশ দিয়ে ফেরা। স্পিড ক্যামেরা আর সালিক গেট।</string>
+    <string key="card.alt">সন্ধ্যায় দুবাইয়ের টাওয়ারের মাঝে শেখ জায়েদ রোডে একটা গাড়ি</string>
+    <string key="text.radio0">ক্রিক FM</string>
+    <string key="text.radio1">মেরিনা নাইটস</string>
+    <string key="text.radio2">মরুর হাওয়া</string>
+    <string key="page.title">দুবাই চক্কর</string>
+    <string key="page.name">দুবাই চক্কর</string>
+    <string key="page.eyebrow">দুবাই · دبي</string>
+    <string key="page.alt">দুবাইয়ে গাড়ি চালানো</string>
+    <string key="page.blurb">দুবাই ফ্রেম থেকে শেখ জায়েদ রোড ধরে মেরিনা, তারপর জুমেইরা হয়ে ফেরা। ক্যামেরা ছাড় দেয় না, আর সালিক গেটের খরচ জমতে থাকে।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি দুবাইয়ের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">দুবাইয়ের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, ফ্রেম থেকে বুর্জ খলিফা বা মেরিনা পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">120 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে, সালিক গেট টাকা কাটে, আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName">সালিক</string>
+    <string key="text.tollPrice">4 AED</string>
+    <string key="text.wreckedSub">রিকভারি ট্রাক ডাকুন</string>
+    <string key="text.rateTop">শাবাশ!</string>
+    <string key="text.rateBad">আরেকটু অনুশীলন দরকার</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">দুবাই তৈরি হচ্ছে...</string>
+    <string key="text.currency">AED</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর সোনালি বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Nissan Patrol</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.0.cons">ভারী আর ঘোরানো কঠিন</string>
+    <string key="car.1.name">Lamborghini Huracán</string>
+    <string key="car.1.sub">সুপারকার</string>
+    <string key="car.1.pros">ঝড়ের গতির সুপারকার, নিখুঁত আর স্থির</string>
+    <string key="car.1.cons">যেকোনো ধাক্কায় ভেঙে চুরমার</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">ট্যাক্সি</string>
+    <string key="car.2.pros">ভারসাম্যপূর্ণ, সবকিছুতে ভালো</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">মিনিবাস</string>
+    <string key="car.3.pros">অনেক যাত্রী, বড় ভাড়ার বোনাস</string>
+    <string key="car.3.cons">চওড়া আর ভারী, ফাঁক গলা কঠিন</string>
+    <string key="car.4.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.4.sub">রেস কার</string>
+    <string key="car.4.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.4.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">দুবাই ফ্রেম</string>
+    <string key="place.1">ওয়ার্ল্ড ট্রেড সেন্টার</string>
+    <string key="place.2">মিউজিয়াম অব দ্য ফিউচার</string>
+    <string key="place.3">এমিরেটস টাওয়ার্স</string>
+    <string key="place.4">বুর্জ খলিফা</string>
+    <string key="place.5">মল অব দ্য এমিরেটস</string>
+    <string key="place.6">দুবাই মেরিনা</string>
+    <string key="place.7">আইন দুবাই</string>
+    <string key="place.8">বুর্জ আল আরব</string>
+    <string key="place.9">জুমেইরা মসজিদ</string>
+  </city>
+</language>

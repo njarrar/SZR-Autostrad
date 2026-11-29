@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- riyadh: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">دھول کا طوفان</string>
+    <string key="card.tag">43 کلو میٹر کا چکر</string>
+    <string key="card.name">ریاض چکر</string>
+    <string key="card.text">مصمک قلعہ، ٹی وی ٹاور، الفیصلیہ، کنگڈم سینٹر اور مالیاتی علاقہ، پھر بولیوارڈ سٹی اور پرانے درعیہ تک۔ ہر حصے پر ساہر کیمرے۔</string>
+    <string key="card.alt">ریاض کے ٹاورز کے بیچ شاہ فہد روڈ پر ایک سفید لینڈ کروزر</string>
+    <string key="text.radio0">طویق FM</string>
+    <string key="text.radio1">علیا نائٹس</string>
+    <string key="text.radio2">نجد کے ڈھول</string>
+    <string key="page.title">ریاض چکر</string>
+    <string key="page.name">ریاض چکر</string>
+    <string key="page.eyebrow">ریاض · الرياض</string>
+    <string key="page.alt">ریاض میں گاڑی چلانا</string>
+    <string key="page.blurb">پرانے شہر کے مصمک قلعے سے شاہ فہد روڈ ہوتے ہوئے الفیصلیہ اور کنگڈم سینٹر تک، پھر مغرب میں درعیہ اور واپس۔ ساہر کیمرے سب دیکھتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً ریاض کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">ریاض کے مقامات کے درمیان سفر چنیں، مصمک سے کنگڈم سینٹر یا درعیہ تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">120 کلو میٹر فی گھنٹہ سے اوپر ساہر کیمرے فلیش کرتے ہیں، اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ٹو ٹرک بلاؤ</string>
+    <string key="text.rateTop">کفو! شاباش!</string>
+    <string key="text.rateBad">تھوڑی اور مشق چاہیے</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">ریاض بن رہا ہے...</string>
+    <string key="text.currency">SAR</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور ہرے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.0.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.1.name">Toyota Hilux</string>
+    <string key="car.1.sub">پک اپ</string>
+    <string key="car.1.pros">مضبوط اور کم خرچ</string>
+    <string key="car.1.cons">سست اور موڑوں پر ڈھیلی</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">ٹیکسی</string>
+    <string key="car.2.pros">متوازن، ہر چیز میں اچھی</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Hyundai Accent</string>
+    <string key="car.3.sub">چھوٹی سیڈان</string>
+    <string key="car.3.pros">ہلکی اور آسانی سے نکلتی ہے</string>
+    <string key="car.3.cons">پک اپ سست</string>
+    <string key="car.4.name">Toyota Coaster</string>
+    <string key="car.4.sub">منی بس</string>
+    <string key="car.4.pros">بہت سواریاں، بڑا کرایہ بونس</string>
+    <string key="car.4.cons">چوڑی اور بھاری، نکلنا مشکل</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">مصمک قلعہ</string>
+    <string key="place.1">جامع مسجد</string>
+    <string key="place.2">مربع محل</string>
+    <string key="place.3">پانی کی ٹینکی</string>
+    <string key="place.4">ٹی وی ٹاور</string>
+    <string key="place.5">الفیصلیہ</string>
+    <string key="place.6">کنگڈم سینٹر</string>
+    <string key="place.7">KAFD</string>
+    <string key="place.8">ریاض پارک</string>
+    <string key="place.9">بولیوارڈ سٹی</string>
+    <string key="place.10">درعیہ</string>
+  </city>
+</language>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- johannesburg: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">طوفان هایولد</string>
+    <string key="card.tag">دور ۴۶ کیلومتری</string>
+    <string key="card.name">دور جوبرگ</string>
+    <string key="card.text">کارلتون سنتر، پل ماندلا، پونته، در M1 تا سندتون، بعد پایین تا سووتو، برج‌های اورلاندو، ساکر سیتی و گلد ریف سیتی. از چپ برو، به تاکسی‌ها جا بده.</string>
+    <string key="card.alt">یک مینی‌بوس تاکسی سفید زیر درختان جاکاراندای بنفش، با ساختمان‌های ژوهانسبورگ پشتش</string>
+    <string key="text.radio0">جوزی پیانو</string>
+    <string key="text.radio1">کاسی کوایتو</string>
+    <string key="text.radio2">جایو سووتو</string>
+    <string key="page.title">دور جوبرگ</string>
+    <string key="page.name">دور جوبرگ</string>
+    <string key="page.eyebrow">ژوهانسبورگ · Jozi</string>
+    <string key="page.alt">رانندگی در ژوهانسبورگ</string>
+    <string key="page.blurb">از کارلتون سنتر روی پل ماندلا، در M1 زیر جاکاراندها تا سندتون، بعد پایین تا سووتو از کنار برج‌های رنگی اورلاندو، ساکر سیتی و تپه‌های معدن. در آفریقای جنوبی از چپ رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی ژوهانسبورگ پیروی می‌کند. در آفریقای جنوبی از چپ رانندگی می‌کنند، پس خط کند سمت چپ است. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی جوبرگ انتخاب کن، از کارلتون سنتر تا سندتون یا سووتو، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۱۱۰ کیلومتر بر ساعت عکس می‌گیرند و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به جرثقیل زنگ بزن، ایش</string>
+    <string key="text.rateTop">لکر! شارپ شارپ!</string>
+    <string key="text.rateBad">ایش، کمی تمرین لازم داری</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">در حال ساختن جوبرگ...</string>
+    <string key="text.currency">رند</string>
+    <string key="text.fuelLow">بنزین کم است! برو به پمپ بنزین بعدی خط چپ</string>
+    <string key="text.refuel">باک در پمپ بنزین پر شد! +100</string>
+    <string key="text.paxAhead">ایستگاه تاکسی</string>
+    <string key="text.walkFalafel">فت‌کوک! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">نوشابه زنجبیل! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">رویبوس! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">تاکسی</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های سبز جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">BMW 325is "Gusheshe"</string>
+    <string key="car.0.sub">سدان اسپرت</string>
+    <string key="car.0.pros">تند و دقیق، افسانه سووتو</string>
+    <string key="car.0.cons">سبک، تصادف اذیتش می‌کند</string>
+    <string key="car.1.name">Toyota Quantum</string>
+    <string key="car.1.sub">مینی‌بوس تاکسی</string>
+    <string key="car.1.pros">چهارده صندلی برای کرایه زیاد</string>
+    <string key="car.1.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">باکی</string>
+    <string key="car.2.pros">محکم و کم‌خرج</string>
+    <string key="car.2.cons">کند و شل در پیچ‌ها</string>
+    <string key="car.3.name">VW Polo Vivo</string>
+    <string key="car.3.sub">هاچ‌بک کوچک</string>
+    <string key="car.3.pros">سبک، چابک و راحت برای لایی کشیدن</string>
+    <string key="car.3.cons">شتاب کم</string>
+    <string key="car.4.name">Toyota Fortuner</string>
+    <string key="car.4.sub">شاسی‌بلند</string>
+    <string key="car.4.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.4.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">کارلتون سنتر</string>
+    <string key="place.1">پل نلسون ماندلا</string>
+    <string key="place.2">برج هیلبرو</string>
+    <string key="place.3">پونته سیتی</string>
+    <string key="place.4">سندتون</string>
+    <string key="place.5">میدان نلسون ماندلا</string>
+    <string key="place.6">برج‌های اورلاندو</string>
+    <string key="place.7">ورزشگاه FNB</string>
+    <string key="place.8">گلد ریف سیتی</string>
+    <string key="place.9">تپه‌های معدن</string>
+    <string key="text.mabrook">هالالا! +100</string>
+  </city>
+</language>

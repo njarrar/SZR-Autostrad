@@ -7,6 +7,7 @@ name: Play Store
 # With the PLAY_SERVICE_ACCOUNT_JSON secret set, a signed bundle also goes straight to Google Play,
 # to the track picked when you run it (internal testing unless you pick another). The notes come from
 # store-notes/: every version newer than the one live on that track, up to this build.
+# Tick "listing" to also send the store text and screenshots in store-play/ first.
 on:
   workflow_dispatch:
     inputs:
@@ -20,6 +21,10 @@ on:
         type: choice
         options: [completed, draft]
         default: completed
+      listing:
+        description: Also send the store text and screenshots in store-play/
+        type: boolean
+        default: false
   push:
     tags: ['v*']
 
@@ -103,6 +108,11 @@ jobs:
           PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
           TRACK: ${{ steps.play.outputs.track }}
         run: node store-notes/play.mjs
+      - name: Send the store text and screenshots
+        if: steps.play.outputs.go == 'yes' && inputs.listing
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: node store-play/upload.mjs
       - name: Send to Google Play
         if: steps.play.outputs.go == 'yes'
         uses: r0adkll/upload-google-play@v1.1.3

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- johannesburg: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">হাইভেল্ডের ঝড়</string>
+    <string key="card.tag">46 কিমির চক্কর</string>
+    <string key="card.name">জোবার্গ চক্কর</string>
+    <string key="card.text">কার্লটন সেন্টার, ম্যান্ডেলা সেতু, পন্টে, M1 ধরে স্যান্ডটন, তারপর নেমে সোয়েটো, অরল্যান্ডো টাওয়ার্স, সকার সিটি আর গোল্ড রিফ সিটি। বাঁ দিকে চলুন, ট্যাক্সিকে জায়গা দিন।</string>
+    <string key="card.alt">বেগুনি জাকারান্ডার নিচে একটা সাদা মিনিবাস ট্যাক্সি, পেছনে জোহানেসবার্গের দালান</string>
+    <string key="text.radio0">জোজি পিয়ানো</string>
+    <string key="text.radio1">কাসি কোয়াইতো</string>
+    <string key="text.radio2">সোয়েটো জাইভ</string>
+    <string key="page.title">জোবার্গ চক্কর</string>
+    <string key="page.name">জোবার্গ চক্কর</string>
+    <string key="page.eyebrow">জোহানেসবার্গ · Jozi</string>
+    <string key="page.alt">জোহানেসবার্গে গাড়ি চালানো</string>
+    <string key="page.blurb">কার্লটন সেন্টার থেকে ম্যান্ডেলা সেতু পেরিয়ে, জাকারান্ডার নিচে M1 ধরে স্যান্ডটন, তারপর নেমে সোয়েটোয় রং করা অরল্যান্ডো টাওয়ার্স, সকার সিটি আর খনির স্তূপ পেরিয়ে। দক্ষিণ আফ্রিকায় বাঁ দিক দিয়ে গাড়ি চলে।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি জোহানেসবার্গের আসল জায়গা মেনে চলে। দক্ষিণ আফ্রিকায় বাঁ দিক দিয়ে গাড়ি চলে, তাই ধীর লেন বাঁ দিকে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">জোবার্গের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, কার্লটন সেন্টার থেকে স্যান্ডটন বা সোয়েটো পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">110 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে, আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">টো ট্রাক ডাকুন, এইশ</string>
+    <string key="text.rateTop">লেক্কার! শার্প শার্প!</string>
+    <string key="text.rateBad">এইশ, আরেকটু অনুশীলন দরকার</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">জোবার্গ তৈরি হচ্ছে...</string>
+    <string key="text.currency">র‍্যান্ড</string>
+    <string key="text.fuelLow">তেল কম! পরের বাঁ লেনের পাম্পে ঢুকুন</string>
+    <string key="text.refuel">পাম্পে ট্যাংক ভরা হলো! +100</string>
+    <string key="text.paxAhead">ট্যাক্সি স্ট্যান্ড</string>
+    <string key="text.walkFalafel">ফেটকুক! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">জিঞ্জার বিয়ার! জোরে হাঁটছেন</string>
+    <string key="text.walkCoffee">রুইবস! সবাই পথ ছাড়ে</string>
+    <string key="text.kidsBus">ট্যাক্সি</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">BMW 325is "Gusheshe"</string>
+    <string key="car.0.sub">স্পোর্টস সেডান</string>
+    <string key="car.0.pros">দ্রুত আর নিখুঁত, সোয়েটোর কিংবদন্তি</string>
+    <string key="car.0.cons">হালকা, ধাক্কায় কষ্ট পায়</string>
+    <string key="car.1.name">Toyota Quantum</string>
+    <string key="car.1.sub">মিনিবাস ট্যাক্সি</string>
+    <string key="car.1.pros">চোদ্দটা সিট, বড় ভাড়ার বোনাস</string>
+    <string key="car.1.cons">উঁচু আর ফাঁক গলতে ধীর</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">বাক্কি</string>
+    <string key="car.2.pros">মজবুত আর কম খরচের</string>
+    <string key="car.2.cons">ধীর আর বাঁকে ঢিলা</string>
+    <string key="car.3.name">VW Polo Vivo</string>
+    <string key="car.3.sub">ছোট হ্যাচব্যাক</string>
+    <string key="car.3.pros">হালকা, চটপটে আর সহজে ফাঁক গলে যায়</string>
+    <string key="car.3.cons">পিকআপ ধীর</string>
+    <string key="car.4.name">Toyota Fortuner</string>
+    <string key="car.4.sub">SUV</string>
+    <string key="car.4.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.4.cons">ভারী আর ধীরে ঘোরে</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">কার্লটন সেন্টার</string>
+    <string key="place.1">নেলসন ম্যান্ডেলা সেতু</string>
+    <string key="place.2">হিলব্রো টাওয়ার</string>
+    <string key="place.3">পন্টে সিটি</string>
+    <string key="place.4">স্যান্ডটন</string>
+    <string key="place.5">নেলসন ম্যান্ডেলা স্কয়ার</string>
+    <string key="place.6">অরল্যান্ডো টাওয়ার্স</string>
+    <string key="place.7">FNB স্টেডিয়াম</string>
+    <string key="place.8">গোল্ড রিফ সিটি</string>
+    <string key="place.9">খনির স্তূপ</string>
+    <string key="text.mabrook">হালালা! +100</string>
+  </city>
+</language>
