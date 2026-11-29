@@ -3926,6 +3926,109 @@ LB.shapla = (g) => {
   g.add(mesh(new THREE.SphereGeometry(1.6, 10, 8), lam(0xf2d060), 0, 10.5, 0));
 };
 
+// ---------- Tehran ----------
+LB.azadi = (g) => {
+  // the Azadi Tower: white marble legs that sweep up into one, a tall pointed arch through the middle, in a great square
+  const marble = lam(0xeeeae0), shade = lam(0xb8b4aa), blue = lam(0x3a7ab0), plaza = lam(0xd0ccc0), grass = lam(0x6f9a3e);
+  g.add(mesh(CYL(110, 110, 0.5, 40), grass, 0, 0.25, 0)); g.add(mesh(CYL(70, 70, 0.6, 40), plaza, 0, 0.35, 0));
+  // each side is a stack of slabs leaning in, so the outline curves like the real tower
+  for (const s of [-1, 1]) {
+    for (let k = 0; k < 10; k++) {
+      const y = 2 + k * 4.2, f = k / 9, x = s * (19 - f * f * 10), w = 12 - f * 5;
+      g.add(mesh(new THREE.BoxGeometry(w, 4.4, 24 - f * 8), marble, x, y, 0)); g.add(mesh(new THREE.BoxGeometry(w + 0.2, 0.3, 24.2 - f * 8), shade, x, y + 2.1, 0));
+    }
+  }
+  // the pointed arch between the legs, and the solid block on top
+  for (let k = 0; k < 6; k++) { const f = k / 5, y = 26 + k * 3, hw = 9 - f * 8; g.add(mesh(new THREE.BoxGeometry(2 * (16 - hw), 3.2, 18), marble, 0, y, 0)); void hw; }
+  g.add(mesh(new THREE.BoxGeometry(22, 8, 16), marble, 0, 46, 0));
+  g.add(mesh(new THREE.BoxGeometry(14, 5, 12), shade, 0, 52.5, 0));
+  for (const [x, z] of [[-4, 6.1], [4, 6.1]]) g.add(mesh(new THREE.BoxGeometry(5, 3, 0.3), blue, x, 46, z));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.milad = (g) => {
+  // the Milad Tower: a tall concrete shaft with a big pod near the top and a long mast above
+  const conc = lam(0xd8d4cc), glass = lam(0x6f8fa8, { emissive: 0x101a22 }), white = lam(0xf2f2ee);
+  g.add(mesh(CYL(46, 46, 0.5, 8), lam(0xc8c4b8), 0, 0.25, 0));
+  g.add(mesh(CYL(30, 34, 14, 8), conc, 0, 7, 0));
+  g.add(mesh(CYL(7, 9, 300, 8), conc, 0, 150, 0));
+  g.add(mesh(CYL(20, 16, 10, 16), glass, 0, 255, 0)); g.add(mesh(CYL(24, 20, 14, 16), white, 0, 267, 0)); g.add(mesh(CYL(18, 24, 10, 16), glass, 0, 279, 0));
+  g.add(mesh(CYL(14, 18, 4, 16), white, 0, 286, 0));
+  g.add(mesh(CYL(1.6, 3, 120, 8), white, 0, 348, 0));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.tabiat = (g) => {
+  // the Tabiat Bridge: a long walking bridge over the highway between two parks, on branching steel legs like trees
+  const steel = lam(0xd8d4cc), wood = lam(0x9a7a56), green = lam(0x4f7f32);
+  const deck = (y) => g.add(mesh(new THREE.BoxGeometry(10, 1.2, 230), wood, 0, y, 45));
+  deck(14); deck(8);
+  for (const s of [-1, 1]) { g.add(mesh(new THREE.BoxGeometry(0.3, 1.4, 230), steel, s * 5, 15.3, 45)); g.add(mesh(new THREE.BoxGeometry(0.3, 6, 230), steel, s * 5, 11, 45)); }
+  for (const z of [-50, -20, 10, 30, 120, 150]) {
+    g.add(mesh(CYL(0.8, 1.2, 8, 8), steel, 0, 4, z));
+    for (const [dx, dz] of [[-4, -6], [4, -6], [-4, 6], [4, 6]]) { const b = mesh(CYL(0.4, 0.6, 9, 6), steel, dx / 2, 10.5, z + dz / 2); b.rotation.set(dz * 0.07, 0, -dx * 0.09); g.add(b); }
+  }
+  for (const z of [-70, 160]) { g.add(mesh(new THREE.BoxGeometry(80, 1, 40), green, 0, 0.5, z)); }
+  for (const [x, z] of [[-24, -70], [20, -60], [-18, 160], [22, 168]]) { g.add(mesh(CYL(0.4, 0.6, 5, 6), lam(0x5a4632), x, 2.5, z)); g.add(mesh(new THREE.ConeGeometry(3, 10, 8), green, x, 9, z)); }
+};
+LB.golestan = (g) => {
+  // Golestan Palace: the Qajar palace round a long garden pool, tiled walls in blue and yellow, the Shams-ol-Emareh tower
+  const tile = lam(0x3a7ab0), yellow = lam(0xe0c070), white = lam(0xf0ebe0), dark = lam(0x2a2a3a), water = lam(0x5aa0c0, { emissive: 0x10283a });
+  g.add(mesh(new THREE.BoxGeometry(100, 0.5, 70), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(8, 0.7, 50), water, 0, 0.45, 4));
+  g.add(mesh(new THREE.BoxGeometry(70, 12, 14), tile, 0, 6, -28));
+  for (let x = -32; x <= 32; x += 4) g.add(mesh(new THREE.BoxGeometry(1.6, 9, 0.3), yellow, x, 6, -20.8));
+  g.add(mesh(new THREE.BoxGeometry(16, 18, 16), white, 0, 9, -26)); archSlot(g, dark, 0, 2, -17.7, 8, 10);
+  // Shams-ol-Emareh: the tall building with two little towers on top
+  g.add(mesh(new THREE.BoxGeometry(14, 34, 12), white, 40, 17, -16));
+  for (let y = 6; y < 30; y += 6) g.add(mesh(new THREE.BoxGeometry(9, 3.5, 0.3), tile, 40, y, -9.8));
+  for (const dx of [-5, 5]) { g.add(mesh(new THREE.BoxGeometry(3.5, 8, 3.5), white, 40 + dx, 38, -16)); g.add(mesh(new THREE.ConeGeometry(2.6, 3, 4), tile, 40 + dx, 43.5, -16)); }
+  for (const x of [-45, 45]) { g.add(mesh(CYL(0.5, 0.7, 6, 6), lam(0x5a4632), x, 3, 20)); g.add(mesh(new THREE.ConeGeometry(2.4, 10, 8), lam(0x2f5a2a), x, 10, 20)); }
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.bazaar = (g) => {
+  // the Grand Bazaar: long brick halls under rows of little domes, an arched gate and a blue tiled front
+  const brick = lam(0xc8a478), dome = lam(0xb8946a), tile = lam(0x2f6fb0), dark = lam(0x2a2a2a);
+  for (const z of [-10, -40]) {
+    g.add(mesh(new THREE.BoxGeometry(110, 9, 16), brick, 0, 4.5, z));
+    for (let x = -50; x <= 50; x += 8) { g.add(domeMesh(3.6, dome, x, 9, z, 0.8)); g.add(mesh(CYL(0.6, 0.6, 1.2, 6), lam(0xf2f0ea), x, 12, z)); }
+  }
+  g.add(mesh(new THREE.BoxGeometry(22, 16, 4), tile, 0, 8, -1)); archSlot(g, dark, 0, 0, 1.1, 8, 9);
+  for (let x = -8; x <= 8; x += 4) g.add(mesh(new THREE.BoxGeometry(1.4, 1.4, 0.3), lam(0xe0c070), x, 14, 1.2));
+  for (let x = -46; x <= 46; x += 10) if (Math.abs(x) > 12) archSlot(g, dark, x, 0, -1.9, 4, 5);
+};
+LB.bagheMelli = (g) => {
+  // the Bagh-e Melli gate: the old parade ground gate, tiled in blue with tall pillars and a crown of arches
+  const tile = lam(0x2f6fb0), light = lam(0x8ac0e0), stone = lam(0xe8dcc0), dark = lam(0x1a2a3a);
+  g.add(mesh(new THREE.BoxGeometry(80, 0.5, 40), lam(0xd0c8b8), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(24, 20, 6), tile, 0, 10, -4)); archSlot(g, dark, 0, 0, -0.9, 10, 12);
+  for (const s of [-1, 1]) { g.add(mesh(new THREE.BoxGeometry(4, 26, 6.4), light, s * 13, 13, -4)); g.add(mesh(new THREE.BoxGeometry(5, 2, 7), stone, s * 13, 26.5, -4)); }
+  for (let x = -9; x <= 9; x += 6) { g.add(mesh(new THREE.BoxGeometry(4, 5, 6.2), tile, x, 22.5, -4)); archSlot(g, light, x, 21, -0.85, 2.4, 2.2); }
+  for (let y = 4; y < 20; y += 5) for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(2.2, 2.2, 0.3), stone, s * 13, y, -0.7));
+  for (const s of [-1, 1]) g.add(mesh(new THREE.BoxGeometry(24, 6, 2), stone, s * 28, 3, -4));
+};
+LB.cityTheatre = (g) => {
+  // the City Theatre: a round brick drum with a ring of tall tiled columns and a tiled band under the roof, in Daneshjoo Park
+  const brick = lam(0xa86a48), tile = lam(0x2f8a9a), col = lam(0xe8e0d0);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 90), lam(0x6f9a3e), 0, 0.25, -10));
+  g.add(mesh(CYL(22, 22, 20, 24), brick, 0, 10, -12));
+  g.add(mesh(CYL(22.6, 22.6, 4, 24), tile, 0, 18, -12));
+  g.add(mesh(CYL(23.5, 23.5, 1.2, 24), col, 0, 20.6, -12));
+  for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; g.add(mesh(CYL(0.9, 0.9, 17, 8), col, Math.sin(a) * 25, 8.5, -12 + Math.cos(a) * 25)); }
+  g.add(mesh(CYL(25.5, 25.5, 1.2, 24), col, 0, 17.4, -12));
+  for (const [x, z] of [[-40, 10], [40, 10], [-44, -40], [44, -40]]) { g.add(mesh(CYL(0.4, 0.6, 5, 6), lam(0x5a4632), x, 2.5, z)); g.add(mesh(new THREE.SphereGeometry(4.5, 8, 6), lam(0x3f6b2f), x, 8, z)); }
+};
+LB.alborz = (g) => {
+  // the Alborz mountains: the long wall of peaks right behind the city, snow on top, Damavand standing apart in the east
+  const rock = lam(0x8a8078), dark = lam(0x6a625a), snow = lam(0xf4f6f8, { emissive: 0x303438 });
+  const peak = (x, z, r, h, cap) => {
+    g.add(mesh(new THREE.ConeGeometry(r, h, 7), (x / 100 | 0) % 2 ? rock : dark, x, h / 2, z));
+    if (cap) g.add(mesh(new THREE.ConeGeometry(r * cap, h * cap, 7), snow, x, h * (1 - cap / 2) + 0.5, z));
+  };
+  for (let k = -9; k <= 9; k++) peak(k * 260, -1700 - (k * 137 % 3) * 120, 420, 700 + ((k * 7919) % 5) * 90, 0.32);
+  for (let k = -8; k <= 8; k++) peak(k * 300 + 130, -1300, 300, 380 + ((k * 104729) % 4) * 60, 0);
+  peak(3600, -2600, 900, 1600, 0.4);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+
 function buildLandmarks() {
   for (const lm of LMS) {
     const g = new THREE.Group(); g.name = 'lm:' + lm.build;

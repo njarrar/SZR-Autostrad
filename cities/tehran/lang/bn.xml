@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- tehran: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">শরতের বৃষ্টি</string>
+    <string key="card.tag">২৮ কিমি চক্কর</string>
+    <string key="card.name">তেহরান চক্কর</string>
+    <string key="card.text">আজাদি টাওয়ার, গ্র্যান্ড বাজার, গোলেস্তান প্রাসাদ, তাবিয়াত সেতু আর মিলাদ টাওয়ার, সবকিছুর পেছনে বরফঢাকা আলবোর্জ। ডান দিক দিয়ে চালান।</string>
+    <string key="card.alt">আজাদি চত্বরে হলুদ ট্যাক্সি, পেছনে সাদা টাওয়ার</string>
+    <string key="text.radio0">রেডিও সন্তুর</string>
+    <string key="text.radio1">তেহরান পপ</string>
+    <string key="text.radio2">বান্দারি এফএম</string>
+    <string key="page.title">তেহরান চক্কর</string>
+    <string key="page.name">তেহরান চক্কর</string>
+    <string key="page.eyebrow">Tehran · তেহরান</string>
+    <string key="page.alt">তেহরানের রাস্তায় গাড়ি চালানো</string>
+    <string key="page.blurb">আজাদি চত্বরের সাদা খিলান থেকে পূর্বে আজাদি সড়ক ধরে সিটি থিয়েটার পেরিয়ে, বাগে মেল্লির পুরনো ফটক দিয়ে গোলেস্তান প্রাসাদ আর গ্র্যান্ড বাজার, উত্তরে হাইওয়ে ধরে তাবিয়াত সেতুর নিচ দিয়ে, পশ্চিমে মিলাদ টাওয়ার, তারপর আবার আজাদি। উত্তরে আলবোর্জ পাহাড়। ইরানে গাড়ি চলে ডান দিকে।</string>
+    <string key="page.T_MAPNOTE">রাস্তাটা মোটামুটি তেহরানের আসল জায়গাগুলো ধরে গেছে। ইরানে ডান দিকে চলে, তাই ধীর লেন ডানে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">তেহরানের দর্শনীয় জায়গাগুলোর মধ্যে একটা যাত্রা বেছে নিন, আজাদি টাওয়ার থেকে বাজার বা মিলাদ টাওয়ার, শেষ পর্যন্ত পৌঁছান।</string>
+    <string key="text.bumpSign">স্পিড ব্রেকার</string>
+    <string key="text.rateTop">দামেত গার্ম! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">খারাপ না, তবে আরও অনুশীলন লাগবে</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.loadCity">তেহরান তৈরি হচ্ছে...</string>
+    <string key="text.currency">তোমান</string>
+    <string key="text.walkFalafel">গরম বিট! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">জাফরান আইসক্রিম! এখন দ্রুত হাঁটছেন</string>
+    <string key="text.walkCoffee">গরম চা! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">পিকআপ</string>
+    <string key="text.kidsRickshaw">রিকশা</string>
+    <string key="car.0.name">টয়োটা ল্যান্ড ক্রুজার</string>
+    <string key="car.0.sub">এসইউভি</string>
+    <string key="car.0.pros">শক্তপোক্ত, আর ট্রাফিক পথ ছেড়ে দেয়</string>
+    <string key="car.0.cons">ভারী, মোড় নিতে ধীর</string>
+    <string key="car.1.name">সামান্দ ট্যাক্সি</string>
+    <string key="car.1.sub">হলুদ ট্যাক্সি</string>
+    <string key="car.1.pros">যাত্রী তোলে, সবাই চেনে</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">পেজো ৪০৫</string>
+    <string key="car.2.sub">সেডান</string>
+    <string key="car.2.pros">হালকা, কাছ ঘেঁষে পার হলে বাড়তি পয়েন্ট</string>
+    <string key="car.2.cons">পুরনো, তাই খটখট করে</string>
+    <string key="car.3.name">সাইপা প্রাইড</string>
+    <string key="car.3.sub">ছোট গাড়ি</string>
+    <string key="car.3.pros">খরচ কম, পার্ক করা সহজ</string>
+    <string key="car.3.cons">বেশি গতিতে তেমন জোর নেই</string>
+    <string key="car.4.name">জামিয়াদ পিকআপ</string>
+    <string key="car.4.sub">নীল পিকআপ</string>
+    <string key="car.4.pros">শক্ত গড়ন, ধাক্কা সয়ে নেয়</string>
+    <string key="car.4.cons">ধীর আর ভারী</string>
+    <string key="place.0">আজাদি টাওয়ার</string>
+    <string key="place.1">মিলাদ টাওয়ার</string>
+    <string key="place.2">তাবিয়াত সেতু</string>
+    <string key="place.3">গোলেস্তান প্রাসাদ</string>
+    <string key="place.4">গ্র্যান্ড বাজার</string>
+    <string key="place.5">বাগে মেল্লি</string>
+    <string key="place.6">সিটি থিয়েটার</string>
+    <string key="place.7">আলবোর্জ পর্বত</string>
+    <string key="text.mabrook">মোবারক! +100</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি, সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় করে দেখায়।</string>
+    <string key="page.T_R3S">ঘণ্টায় 90 কিমির বেশি হলে ক্যামেরা ছবি তোলে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রেকার ডাকুন</string>
+    <string key="text.bumpOk">ব্রেকার আস্তে পার হলেন</string>
+    <string key="text.fuelLow">তেল প্রায় শেষ! সামনের পাম্পে ডান লেন দিয়ে ঢুকুন</string>
+    <string key="car.5.name">ফর্মুলা ওয়ান গাড়ি</string>
+    <string key="car.5.sub">রেসিং গাড়ি</string>
+    <string key="car.5.pros">গেমের সবচেয়ে দ্রুত গাড়ি, রাস্তা আঠার মতো ধরে রাখে</string>
+    <string key="car.5.cons">নাজুক, প্রতিটা ধাক্কায় ক্ষতি</string>
+  </city>
+</language>
