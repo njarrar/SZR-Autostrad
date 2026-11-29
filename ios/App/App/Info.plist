@@ -18,6 +18,11 @@
 	<array>
 		<string>en</string>
 		<string>ar</string>
+		<string>ur</string>
+		<string>bn</string>
+		<string>es</string>
+		<string>fa</string>
+		<string>hi</string>
 	</array>
 	<key>CFBundleName</key>
 	<string>$(PRODUCT_NAME)</string>
