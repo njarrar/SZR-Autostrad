@@ -99,7 +99,7 @@
     <string key="text.workshop">मरम्मत: गाड़ी नई जैसी है</string>
     <string key="text.weave">क़रीब से निकले</string>
     <string key="text.loadRoad">सड़क बन रही है...</string>
-    <string key="tour.tryIt">अभी आज़माएँ</string>
+    <string key="tour.tryIt">आज़माएँ</string>
     <string key="tour.nice">बढ़िया!</string>
     <string key="tour.0.title">रेस दें</string>
     <string key="tour.0.keys"><![CDATA[<kbd>↑</kbd> या <kbd>W</kbd> दबाए रखें जब तक रफ़्तार 45 से ऊपर न हो जाए। छोड़ दें तो गाड़ी उसी रफ़्तार पर चलती रहेगी।]]></string>
@@ -128,7 +128,7 @@
     <string key="page.T_SET_CONTROLS">कंट्रोल</string>
     <string key="page.T_SET_SOUND">आवाज़</string>
     <string key="page.T_SET_DISPLAY">डिस्प्ले</string>
-    <string key="page.T_CLOSE">हो गया</string>
+    <string key="page.T_CLOSE">ठीक</string>
     <string key="page.T_CTRL">टच स्क्रीन पर कैसे चलाएँ</string>
     <string key="page.T_C_STICK">स्टिक</string>
     <string key="page.T_C_ONE">एक हाथ</string>
@@ -185,7 +185,7 @@
     <string key="tour.0.touch">स्टिक को ऊपर धकेलें जब तक रफ़्तार 45 से ऊपर न हो जाए। छोड़ दें तो गाड़ी उसी रफ़्तार पर चलती रहेगी।</string>
     <string key="page.tryCity">{city} आज़माएँ</string>
     <string key="page.T_TOD">दिन का समय</string>
-    <string key="page.T_TAUTO">अपने आप</string>
+    <string key="page.T_TAUTO">ऑटो</string>
     <string key="page.T_TMORN">सुबह</string>
     <string key="page.T_TNOON">दोपहर</string>
     <string key="page.T_TSUN">सूर्यास्त</string>

@@ -45,6 +45,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 .langpop { position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 20; display: flex; flex-direction: column; min-width: 150px; padding: 6px; gap: 2px; background: var(--panel-solid); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 .langpop button { border: 0; background: transparent; color: var(--ink); border-radius: 9px; padding: 9px 12px; font: 600 15px var(--body); text-align: start; }
 .langpop button.sel { background: var(--chip); color: var(--accent); }
+/* Lalezar has no Bengali or Devanagari letters; use the bold Noto weight for headings in those languages */
+:lang(bn) :is(.brand h1, .go, #rTitle, .setHead h2, #welcome h1, #tourTitle, #pTitle, h2, .walkGo, #count, #hWeave), :lang(hi) :is(.brand h1, .go, #rTitle, .setHead h2, #welcome h1, #tourTitle, #pTitle, h2, .walkGo, #count, #hWeave) { font-weight: 700 !important; }
 .flagbar { height: 6px; border-radius: 3px; background: var(--flagbar); }
 .label { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .04em; margin-bottom: 6px; }
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--chip); border-radius: 10px; padding: 3px; gap: 3px; }
@@ -620,6 +622,7 @@ body.pixel .dmg, body.pixel .fuel { border-radius: 0; }
 .kCard .kPic { font-size: clamp(56px, 15vmin, 100px); line-height: 1; font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }
 .kCard img.kPic { width: 88%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 14px; image-rendering: pixelated; }
 .kCard b { font-weight: 400; font-size: clamp(17px, 3.8vmin, 24px); line-height: 1.1; text-align: center; }
+:lang(bn) .kCard b, :lang(hi) .kCard b { line-height: 1.45; }
 .kCard .kSt { font-size: clamp(14px, 3vmin, 20px); letter-spacing: 2px; line-height: 1; color: #ffb400; }
 .kCard .kSt i { font-style: normal; opacity: .25; }
 .kCard.sel { border-color: #12803a; transform: translateY(-6px) scale(1.04); box-shadow: 0 8px 0 #0d622c, 0 16px 26px rgba(0,0,0,.18); }

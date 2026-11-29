@@ -41,7 +41,7 @@
     <string key="car.2.pros">Ligero, más puntos al pasar cerca</string>
     <string key="car.2.cons">Viejo, y se nota</string>
     <string key="car.3.name">Saipa Pride</string>
-    <string key="car.3.sub">Coche pequeño</string>
+    <string key="car.3.sub">Carro chico</string>
     <string key="car.3.pros">Barato y fácil de aparcar</string>
     <string key="car.3.cons">Poca potencia a alta velocidad</string>
     <string key="car.4.name">Camioneta Zamyad</string>
@@ -64,8 +64,8 @@
     <string key="text.wreckedSub">Llama a la grúa</string>
     <string key="text.bumpOk">Badén pasado con suavidad</string>
     <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril derecho</string>
-    <string key="car.5.name">Coche de Fórmula 1</string>
-    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
     <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
     <string key="car.5.cons">Frágil: cada choque duele</string>
   </city>

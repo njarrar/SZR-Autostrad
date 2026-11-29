@@ -115,7 +115,9 @@ for (const id of CITIES) {
     karachi: 'asia', mumbai: 'asia', dhaka: 'asia', paris: 'europe', madrid: 'europe', milan: 'europe', havana: 'americas', losangeles: 'americas', newyork: 'americas' };
   const regionOf = (id) => { const r = cfg[id].region || REGION_OF[id] || 'more'; if (!REGIONS.includes(r)) throw new Error(`cities/${id}/city.js: unknown region '${r}'`); return r; };
   // the search box matches a city by its name and tag in every language, so a name typed in any script finds it
-  const findText = (id) => [id, ...Object.values(langs).flatMap((l) => [l.cities[id]['card.name'], l.cities[id]['card.tag'], l.cities[id]['page.name']])].join(' ').replace(/<[^>]*>/g, ' ');
+  // other names people type for a city
+  const ALSO = { mumbai: 'Bombay', milan: 'Milano', newyork: 'NYC Manhattan', losangeles: 'Los Angeles', madrid: 'Madrid', havana: 'La Habana Habana', dhaka: 'Dacca', karachi: 'Karachi', tehran: 'Teheran', johannesburg: 'Joburg Jozi' };
+  const findText = (id) => [id, ALSO[id] || '', ...Object.values(langs).flatMap((l) => [l.cities[id]['card.name'], l.cities[id]['card.tag'], l.cities[id]['page.name']])].join(' ').replace(/<[^>]*>/g, ' ');
   const card = (id) => `      <a class="city c-${id}" href="${id}/" data-game data-id="${id}" data-find="${esc(findText(id))}">
         <img src="img/${id}.png" alt="${esc(S[id + '.alt'])}" data-t-alt="${id}.alt" loading="lazy">
         <div class="txt">

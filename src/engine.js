@@ -5915,7 +5915,7 @@ function finishTrip(reason) {
   if (game.fares > 0) rows.push([T.rFares || T.rExtra, '+' + fmt(game.fares * (C.fareMul || 1)) + ' ' + C.currency]);
   if (game.extraPts || cleanBonus) rows.push([T.rExtra, '+' + fmt(game.extraPts + cleanBonus)]);
   if (C.tollsAt) rows.push([T.tollName, fmt(game.tolls) + ' ' + C.currency]);
-  $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b>${v}</b></div>`).join('');
+  $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b dir="auto">${v}</b></div>`).join('');
   $('#rScore').textContent = fmt(score);
   $('#rBest').textContent = (reason === 'arrive' || game.free) ? (score > best ? T.newBest : T.best + ' ' + fmt(best)) : '';
   const starsTxt = reason === 'arrive' ? (viol === 0 && game.weaves >= 3 ? '★★★ · ' : viol <= 2 ? '★★☆ · ' : '★☆☆ · ') : '';
@@ -5928,7 +5928,7 @@ function finishWalk(reason) {
   $('#rTitle').textContent = ok ? T.walkArrived : T.walkTired;
   $('#rSub').textContent = ok ? T.walkGoal : T.walkTiredSub;
   const rows = [[T.rTime, fmtTime(game.time)], [T.rDist, fmt(game.dist) + ' ' + T.meters], [T.rAvg, (game.time > 0 ? game.dist / game.time * 3.6 : 0).toFixed(1) + ' ' + T.kmh], [T.walkDodges, fmt(W.dodges)], [T.walkBumps, fmt(W.bumps)]];
-  $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b>${v}</b></div>`).join('');
+  $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b dir="auto">${v}</b></div>`).join('');
   $('#rScore').textContent = fmt(score);
   $('#rBest').textContent = ok ? (score > best ? T.newBest : T.best + ' ' + fmt(best)) : '';
   $('#rRate').textContent = !ok ? T.rateBad : W.bumps === 0 ? T.rateTop : W.bumps <= 2 ? T.rateMid : T.rateBad;
@@ -6893,7 +6893,7 @@ function kidsStep(dt) {
       const pts = it.balloon ? 2 : 1; kids.stars += pts;
       trackAt(it.t, laneD(it.lane), Q);
       spawnSparks(Q.x, Q.y + 1.3, Q.z, it.balloon ? 20 : 14, it.balloon ? '#ff6fd0' : '#ffd23f');
-      spawnFxText(Q.x, Q.y + 2.2, Q.z, it.balloon ? 'POP! +2 ★' : '+1 ★', it.balloon ? '#ff8ae0' : '#ffd23f');
+      spawnFxText(Q.x, Q.y + 2.2, Q.z, it.balloon ? '+2 ★' : '+1 ★', it.balloon ? '#ff8ae0' : '#ffd23f');
       SND.cue('star'); vibrate(it.balloon ? [12, 20, 16] : 12);
       const sc = $('#kScore'); sc.classList.remove('pop'); void sc.offsetWidth; sc.classList.add('pop');
     }
