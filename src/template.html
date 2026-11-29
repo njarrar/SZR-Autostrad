@@ -6,13 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lalezar&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Lalezar&family=Silkscreen&display=swap">
 <style>
 /* Layout: full-bleed 3D road, a side sheet for the menu, a thin HUD frame over the drive. */
 :root {
 __TOKENS__
-  --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-  --body: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  --display: 'Lalezar', 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
+  --body: 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Segoe UI', Tahoma, sans-serif;
   --r: 14px;
 }
 [hidden] { display: none !important; }
@@ -41,6 +41,10 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 #pause a.btn { color: var(--ink); text-decoration: none; text-align: center; }
 .langbtn { position: relative; border: 1.5px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 600; }
 .langbtn::after { content: ''; position: absolute; inset: -9px -4px; }
+.brandtop { position: relative; }
+.langpop { position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 20; display: flex; flex-direction: column; min-width: 150px; padding: 6px; gap: 2px; background: var(--panel-solid); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.langpop button { border: 0; background: transparent; color: var(--ink); border-radius: 9px; padding: 9px 12px; font: 600 15px var(--body); text-align: start; }
+.langpop button.sel { background: var(--chip); color: var(--accent); }
 .flagbar { height: 6px; border-radius: 3px; background: var(--flagbar); }
 .label { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .04em; margin-bottom: 6px; }
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--chip); border-radius: 10px; padding: 3px; gap: 3px; }

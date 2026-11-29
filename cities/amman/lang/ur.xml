@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- amman: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">سردیوں کی بارش</string>
+    <string key="card.tag">22 کلو میٹر کا چکر</string>
+    <string key="card.name">عمان چکر</string>
+    <string key="card.text">عبدلی، قلعہ، رغدان کا جھنڈا، رومی تھیٹر، عبدون پل اور مکہ مال۔ چڑھائیاں، ڈھلانیں اور اسپیڈ بریکر۔</string>
+    <string key="card.alt">عمان کی سڑک پر پتھر کی عمارتوں کے بیچ ایک پیلی ٹیکسی</string>
+    <string key="text.radio0">دوار FM</string>
+    <string key="text.radio1">جبل ریڈیو</string>
+    <string key="text.radio2">ڈاؤن ٹاؤن بیٹس</string>
+    <string key="page.title">عمان چکر</string>
+    <string key="page.name">عمان چکر</string>
+    <string key="page.eyebrow">عمان · عمّان</string>
+    <string key="page.alt">عمان میں گاڑی چلانا</string>
+    <string key="page.blurb">عبدلی سے قلعے اور جبل عمان تک، پہاڑیوں پر اوپر نیچے۔ کیمروں اور اسپیڈ بریکروں کا دھیان رکھیں، اور بغیر ٹکر ٹریفک میں سے نکلیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً عمان کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">عمان کے مقامات کے درمیان سفر چنیں، عبدلی سے قلعے یا مکہ مال تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">90 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ٹو ٹرک بلاؤ</string>
+    <string key="text.rateTop">ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">ڈرائیونگ سیکھنے کا وقت ہے</string>
+    <string key="text.bumpHit">اسپیڈ بریکر! آہستہ</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">عمان بن رہا ہے...</string>
+    <string key="text.currency">JOD</string>
+    <string key="tour.7.body">لال نقطہ آپ ہیں اور ہرے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Hyundai Elantra</string>
+    <string key="car.0.sub">پیلی ٹیکسی</string>
+    <string key="car.0.pros">ہر طرح سے متوازن اور آسانی سے نکلتی ہے</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">ہائبرڈ</string>
+    <string key="car.1.pros">موڑوں پر مستحکم اور آسانی سے مڑتی ہے</string>
+    <string key="car.1.cons">پک اپ سست اور جلدی خراب ہوتی ہے</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">پک اپ</string>
+    <string key="car.2.pros">بھاری، ٹکر اور بریکر کا اثر کم</string>
+    <string key="car.2.cons">سست اور موڑنا مشکل</string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">سروس بس</string>
+    <string key="car.3.pros">بہت سواریاں، بڑا کرایہ بونس</string>
+    <string key="car.3.cons">چوڑی اور بھاری، نکلنا مشکل</string>
+    <string key="car.4.name">Lana BMW</string>
+    <string key="car.4.sub">BMW 3 سیریز</string>
+    <string key="car.4.pros">تیز، جلدی پک اپ اور موڑوں پر پکی</string>
+    <string key="car.4.cons">نیچی اور نرم، بریکر اور ٹکر سے نقصان</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">انٹیریئر سرکل</string>
+    <string key="place.1">عبدلی بولیوارڈ</string>
+    <string key="place.2">شاہ عبداللہ اول مسجد</string>
+    <string key="place.3">عمان قلعہ</string>
+    <string key="place.4">رغدان جھنڈا</string>
+    <string key="place.5">رومی تھیٹر</string>
+    <string key="place.6">رینبو اسٹریٹ</string>
+    <string key="place.7">عبدون پل</string>
+    <string key="place.8">ساتواں سرکل</string>
+    <string key="place.9">صویفیہ</string>
+    <string key="place.10">مکہ مال</string>
+    <string key="place.11">گارڈنز اسٹریٹ</string>
+  </city>
+</language>

@@ -10,11 +10,18 @@ const $ = (s) => document.querySelector(s);
 const LANGS = window.LANGS;
 const LANG_KEY = 'szr:lang';
 const hasLang = (k) => typeof k === 'string' && Object.prototype.hasOwnProperty.call(LANGS, k);
+// the first of the browser's languages the game has, matched on the base code (es-CU picks es)
+function browserLang() {
+  const list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+  for (const t of list) { const b = String(t).toLowerCase().split('-')[0]; if (hasLang(b)) return b; }
+  return null;
+}
 const LANG = (() => {
   let l = null;
   try { l = new URLSearchParams(location.search).get('lang'); } catch (e) { /* no query */ }
   if (!hasLang(l)) { try { l = localStorage.getItem(LANG_KEY); } catch (e) { l = null; } }
-  if (!hasLang(l)) l = /^ar\b/i.test(navigator.language || '') && hasLang('ar') ? 'ar' : hasLang('en') ? 'en' : Object.keys(LANGS)[0];
+  if (!hasLang(l)) l = browserLang();
+  if (!hasLang(l)) l = hasLang('en') ? 'en' : Object.keys(LANGS)[0];
   return l;
 })();
 const S = LANGS[LANG].s;
@@ -25,6 +32,8 @@ C.tour = { tryIt: S['tour.tryIt'], nice: S['tour.nice'], steps: C.tour.map((st, 
 C.cars.forEach((c, i) => Object.assign(c, { name: S[`car.${i}.name`], sub: S[`car.${i}.sub`], pros: S[`car.${i}.pros`], cons: S[`car.${i}.cons`] }));
 // road signs stay bilingual like the real ones; menus and the HUD use the chosen language
 const SIGN_AR = (LANGS.ar || LANGS[LANG]).s, SIGN_EN = (LANGS.en || LANGS[LANG]).s;
+// signs only carry Arabic and English, so the metre mark is Arabic only when the game is in Arabic
+const SIGN_UNIT = C.signs !== 'en' && LANG === 'ar' ? SIGN_AR['text.meters'] : 'm';
 C.landmarks.forEach((lm, i) => Object.assign(lm, { name: S['place.' + i], ar: SIGN_AR['place.' + i], en: SIGN_EN['place.' + i] }));
 function switchLang(code) {
   if (code === LANG) return;
@@ -38,11 +47,23 @@ function applyLanguage() {
   $('#gl').setAttribute('aria-label', S['page.alt']);
   document.querySelectorAll('[data-t]').forEach((el) => { if (el.dataset.t in S) el.innerHTML = S[el.dataset.t]; });
   document.querySelectorAll('[data-t-aria]').forEach((el) => { if (el.dataset.tAria in S) el.setAttribute('aria-label', S[el.dataset.tAria]); });
-  const codes = Object.keys(LANGS), next = codes[(codes.indexOf(LANG) + 1) % codes.length];
+  // the language button shows the current language and opens a list of all of them
   document.querySelectorAll('[data-lang-switch]').forEach((b) => {
-    b.textContent = LANGS[next].name; b.lang = next; b.setAttribute('aria-label', S['page.T_LANG'] + ': ' + LANGS[next].name);
-    b.onclick = () => switchLang(next);
+    b.textContent = LANGS[LANG].name; b.lang = LANG; b.setAttribute('aria-label', S['page.T_LANG'] + ': ' + LANGS[LANG].name);
+    b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
+    b.onclick = (e) => {
+      e.stopPropagation();
+      const open = b.parentNode.querySelector('.langpop');
+      document.querySelectorAll('.langpop').forEach((p) => p.remove());
+      document.querySelectorAll('[data-lang-switch]').forEach((x) => x.setAttribute('aria-expanded', 'false'));
+      if (open) return;
+      const pop = document.createElement('div'); pop.className = 'langpop'; pop.setAttribute('role', 'menu');
+      pop.innerHTML = Object.entries(LANGS).map(([k, l]) => `<button type="button" role="menuitem" lang="${k}" data-v="${k}" class="${k === LANG ? 'sel' : ''}">${l.name}</button>`).join('');
+      pop.querySelectorAll('button').forEach((x) => x.onclick = (ev) => { ev.stopPropagation(); pop.remove(); switchLang(x.dataset.v); });
+      b.after(pop); b.setAttribute('aria-expanded', 'true');
+    };
   });
+  if (!applyLanguage.bound) { applyLanguage.bound = true; document.addEventListener('pointerdown', (e) => { if (!e.target.closest('.langpop, [data-lang-switch]')) document.querySelectorAll('.langpop').forEach((p) => p.remove()); }); }
   // keep the language when jumping to the other city on the same site
   document.querySelectorAll('a[data-local]').forEach((a) => { a.href = a.getAttribute('href').split('?')[0] + '?lang=' + LANG; });
 }
@@ -2077,7 +2098,7 @@ function addGantry(sCurve, dir, tex, spanBoth) {
   scene.add(g); return g;
 }
 function buildSigns() {
-  const unit = C.signs === 'en' ? 'm' : T.meters;
+  const unit = SIGN_UNIT;
   for (const lm of LMS) {
     for (const dir of [1, -1]) {
       const sSign = clearOfBays(lm.s - dir * 450, 6); // its posts would stand in a bay
@@ -2098,7 +2119,7 @@ function addStopSign(sStop, dir) {
     g.fillStyle = '#ffffff'; g.fillRect(40, 64, 112, 120); g.fillStyle = '#1d4f9c'; g.fillRect(52, 78, 88, 50);
     g.fillStyle = '#ffffff'; g.fillRect(48, 184, 24, 22); g.fillRect(120, 184, 24, 22);
     g.fillStyle = '#1d4f9c'; g.fillRect(54, 150, 18, 14); g.fillRect(120, 150, 18, 14);
-    const ar = SIGN_AR['text.paxAhead'], en = SIGN_EN['text.paxAhead'], far = '200 ' + (C.signs === 'en' ? 'm' : T.meters);
+    const ar = SIGN_AR['text.paxAhead'], en = SIGN_EN['text.paxAhead'], far = '200 ' + (SIGN_UNIT);
     const fit = (txt, size, wt, font, max) => { let z = size; g.font = `${wt} ${z}px ${font}`; while (z > 18 && g.measureText(txt).width > max) { z -= 2; g.font = `${wt} ${z}px ${font}`; } };
     g.fillStyle = '#ffffff'; g.textAlign = 'center';
     if (C.signs === 'en') { fit(en, 56, 700, FONT_BODY, 300); g.fillText(en, 334, 120); }
@@ -2146,7 +2167,7 @@ function addBrownSign(lm, dir) {
 const events = [];
 function buildEvents() {
   const o = {};
-  const unit = C.signs === 'en' ? 'm' : T.meters;
+  const unit = SIGN_UNIT;
   const radarPoleMat = new THREE.MeshLambertMaterial({ color: 0x9aa0a6 });
   const radarCamMat = new THREE.MeshLambertMaterial({ color: C.look.radarColor });
   const radarPoleG = CYL(0.12, 0.15, 5), radarCamG = new THREE.BoxGeometry(0.7, 0.6, 1.0);
@@ -5184,7 +5205,7 @@ function say(text) {
     ttsTimer = setTimeout(() => {
       try {
         const u = new SpeechSynthesisUtterance(text);
-        if (v) u.voice = v; u.lang = v ? v.lang : 'en-US'; u.rate = 0.92; u.pitch = 1.15;
+        if (v) u.voice = v; u.lang = v ? v.lang : LANG === 'en' ? 'en-US' : LANG; u.rate = 0.92; u.pitch = 1.15;
         ss.speak(u);
       } catch (e2) { /* ignore */ }
     }, 40);

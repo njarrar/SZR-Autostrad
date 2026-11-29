@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nairobi: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">چھوٹی بارشیں</string>
+    <string key="card.tag">32 کلو میٹر کا چکر</string>
+    <string key="card.name">نیروبی چکر</string>
+    <string key="card.text">KICC، اوہورو پارک، نیایو اسٹیڈیم، نیشنل پارک میں زرافے، بوماس، اپر ہل اور ویسٹ لینڈز۔ بائیں چلیں، ماتاتو سے بچیں، بریکر کا دھیان رکھیں۔</string>
+    <string key="card.alt">اوہورو ہائی وے پر شوخ تصویروں سے سجی ایک ماتاتو، پیچھے KICC ٹاور</string>
+    <string key="text.radio0">بینگا ریڈیو</string>
+    <string key="text.radio1">متانی FM</string>
+    <string key="text.radio2">پوانی طرب</string>
+    <string key="page.title">نیروبی چکر</string>
+    <string key="page.name">نیروبی چکر</string>
+    <string key="page.eyebrow">نیروبی · کینیا</string>
+    <string key="page.alt">نیروبی میں گاڑی چلانا</string>
+    <string key="page.blurb">KICC سے اوہورو ہائی وے پر، ولسن ہوائی اڈے اور نیشنل پارک کے پاس سے جہاں زرافے سڑک کنارے چرتے ہیں، کیرن سے گھوم کر اپر ہل اور ویسٹ لینڈز سے واپس۔ کینیا میں بائیں طرف چلتے ہیں۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً نیروبی کی اصلی جگہوں کے مطابق ہے۔ کینیا میں بائیں طرف چلتے ہیں، اس لیے سست لین بائیں طرف ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">نیروبی کے مقامات کے درمیان سفر چنیں، KICC سے نیشنل پارک یا ویسٹ لینڈز تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">90 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">آگے بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ریکوری بلاؤ</string>
+    <string key="text.rateTop">پوا سانا! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">ساوا، مگر اور مشق چاہیے</string>
+    <string key="text.bumpHit">بریکر! پولے پولے</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">نیروبی بن رہا ہے...</string>
+    <string key="text.currency">KSh</string>
+    <string key="text.fuelLow">پیٹرول کم ہے! اگلے بائیں لین والے پیٹرول پمپ میں جائیں</string>
+    <string key="text.walkFalafel">منڈازی! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">پیشن فروٹ جوس! تیز چلیں</string>
+    <string key="text.walkCoffee">چائے! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">ماتاتو</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور ہرے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Toyota Land Cruiser Prado</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.0.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.1.name">ماتاتو</string>
+    <string key="car.1.sub">منی بس</string>
+    <string key="car.1.pros">چودہ سیٹیں، بڑا کرایہ بونس، اور شہر کی سب سے شوخ تصویریں</string>
+    <string key="car.1.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.2.name">Toyota Axio</string>
+    <string key="car.2.sub">ٹیکسی</string>
+    <string key="car.2.pros">متوازن، اور سواریاں اٹھاتی ہے</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Subaru WRX</string>
+    <string key="car.3.sub">ریلی کار</string>
+    <string key="car.3.pros">تیز اور پکی گرفت، سفاری ریلی کے لیے بنی</string>
+    <string key="car.3.cons">پیٹرول زیادہ پیتی ہے اور حد پر سنبھالنا مشکل</string>
+    <string key="car.4.name">Toyota Hilux</string>
+    <string key="car.4.sub">پک اپ</string>
+    <string key="car.4.pros">مضبوط، گڑھوں کی پروا نہیں</string>
+    <string key="car.4.cons">سست اور موڑوں پر ڈھیلی</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">KICC</string>
+    <string key="place.1">اوہورو پارک</string>
+    <string key="place.2">نیایو اسٹیڈیم</string>
+    <string key="place.3">ولسن ہوائی اڈا</string>
+    <string key="place.4">نیروبی نیشنل پارک</string>
+    <string key="place.5">بوماس آف کینیا</string>
+    <string key="place.6">دی جنکشن</string>
+    <string key="place.7">اپر ہل</string>
+    <string key="place.8">ویسٹ لینڈز</string>
+    <string key="place.9">نیشنل میوزیم</string>
+    <string key="text.mabrook">ہونگیرا! +100</string>
+  </city>
+</language>

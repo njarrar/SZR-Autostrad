@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nairobi: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvias cortas</string>
+    <string key="card.tag">VUELTA DE 32 KM</string>
+    <string key="card.name">Vuelta de Nairobi</string>
+    <string key="card.text">KICC, el parque Uhuru, el estadio Nyayo, jirafas en el Parque Nacional, Bomas, Upper Hill y Westlands. Por la izquierda, esquiva los matatus y ojo con los reductores.</string>
+    <string key="card.alt">Un matatu lleno de dibujos brillantes en la autopista Uhuru, con la torre KICC detrás</string>
+    <string key="text.radio0">Radio Benga</string>
+    <string key="text.radio1">Mtaani FM</string>
+    <string key="text.radio2">Pwani Taarab</string>
+    <string key="page.title">Vuelta de Nairobi</string>
+    <string key="page.name">Vuelta de Nairobi</string>
+    <string key="page.eyebrow">Nairobi · Kenia</string>
+    <string key="page.alt">Manejando por Nairobi</string>
+    <string key="page.blurb">Por la autopista Uhuru desde KICC, pasando el aeropuerto Wilson y el Parque Nacional donde las jirafas comen junto a la vía, dando la vuelta por Karen y subiendo por Upper Hill y Westlands. En Kenia se maneja por la izquierda.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de Nairobi. En Kenia se maneja por la izquierda, así que el carril lento está a la izquierda. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Nairobi, de KICC al Parque Nacional o a Westlands, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras saltan por encima de 90 km/h. Los reductores y los choques dañan el carro.</string>
+    <string key="text.bumpSign">REDUCTORES</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Poa sana! ¡Maestro del volante!</string>
+    <string key="text.rateBad">Sawa, pero te hace falta práctica</string>
+    <string key="text.bumpHit">¡Reductor! Pole pole</string>
+    <string key="text.bumpOk">Pasaste suave el reductor</string>
+    <string key="text.loadCity">Armando Nairobi...</string>
+    <string key="text.currency">KSh</string>
+    <string key="text.fuelLow">¡Poca gasolina! Entra en la próxima gasolinera del carril izquierdo</string>
+    <string key="text.walkFalafel">¡Mandazi! Te perdonan un choque</string>
+    <string key="text.walkLemon">¡Jugo de maracuyá! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Chai! Todos te abren paso</string>
+    <string key="text.kidsBus">Matatu</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos verdes son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="car.0.name">Toyota Land Cruiser Prado</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.0.cons">Pesado y lento al doblar</string>
+    <string key="car.1.name">Matatu</string>
+    <string key="car.1.sub">Microbús</string>
+    <string key="car.1.pros">Catorce asientos para grandes pasajes, y los dibujos más llamativos de la ciudad</string>
+    <string key="car.1.cons">Alto y lento para colarse</string>
+    <string key="car.2.name">Toyota Axio</string>
+    <string key="car.2.sub">Taxi</string>
+    <string key="car.2.pros">Parejo en todo, y recoge pasajeros</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Subaru WRX</string>
+    <string key="car.3.sub">Carro de rally</string>
+    <string key="car.3.pros">Rápido y con agarre, hecho para el Safari Rally</string>
+    <string key="car.3.cons">Gasta mucho y cuesta controlarlo al límite</string>
+    <string key="car.4.name">Toyota Hilux</string>
+    <string key="car.4.sub">Camioneta</string>
+    <string key="car.4.pros">Dura y se ríe de los baches</string>
+    <string key="car.4.cons">Lenta y suelta en las curvas</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">KICC</string>
+    <string key="place.1">Parque Uhuru</string>
+    <string key="place.2">Estadio Nyayo</string>
+    <string key="place.3">Aeropuerto Wilson</string>
+    <string key="place.4">Parque Nacional de Nairobi</string>
+    <string key="place.5">Bomas de Kenia</string>
+    <string key="place.6">The Junction</string>
+    <string key="place.7">Upper Hill</string>
+    <string key="place.8">Westlands</string>
+    <string key="place.9">Museo Nacional</string>
+    <string key="text.mabrook">¡Hongera! +100</string>
+  </city>
+</language>

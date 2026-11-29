@@ -51,5 +51,5 @@ export function notes(lang, { live, build, max }) {
 // node store-notes/notes.mjs [live] : prints what each language would get
 if (process.argv[1] && path.resolve(process.argv[1]) === path.join(DIR, 'notes.mjs')) {
   const live = process.argv[2] || null, build = process.argv[3] || buildVersion();
-  for (const lang of ['en-US', 'ar']) console.log(`--- ${lang}, live ${live || 'unknown'}, build ${build}\n${notes(lang, { live, build })}\n`);
+  for (const lang of fs.readdirSync(DIR).filter((f) => f.endsWith('.txt')).map((f) => f.slice(0, -4))) console.log(`--- ${lang}, live ${live || 'unknown'}, build ${build}\n${notes(lang, { live, build })}\n`);
 }

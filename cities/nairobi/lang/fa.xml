@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nairobi: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران‌های کوتاه</string>
+    <string key="card.tag">دور ۳۲ کیلومتری</string>
+    <string key="card.name">دور نایروبی</string>
+    <string key="card.text">KICC، پارک اوهورو، ورزشگاه نیایو، زرافه‌ها در پارک ملی، بوماس، آپرهیل و وست‌لندز. از چپ برو، از ماتاتوها جاخالی بده، مراقب سرعت‌گیرها باش.</string>
+    <string key="card.alt">یک ماتاتو پر از نقاشی‌های رنگی در بزرگراه اوهورو، با برج KICC پشتش</string>
+    <string key="text.radio0">رادیو بنگا</string>
+    <string key="text.radio1">متانی FM</string>
+    <string key="text.radio2">طرب پوانی</string>
+    <string key="page.title">دور نایروبی</string>
+    <string key="page.name">دور نایروبی</string>
+    <string key="page.eyebrow">نایروبی · کنیا</string>
+    <string key="page.alt">رانندگی در نایروبی</string>
+    <string key="page.blurb">از KICC در بزرگراه اوهورو، از کنار فرودگاه ویلسون و پارک ملی که زرافه‌ها کنار جاده می‌چرند، دور زدن از کارن و برگشت از آپرهیل و وست‌لندز. در کنیا از چپ رانندگی می‌کنند.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی نایروبی پیروی می‌کند. در کنیا از چپ رانندگی می‌کنند، پس خط کند سمت چپ است. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی نایروبی انتخاب کن، از KICC تا پارک ملی یا وست‌لندز، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۹۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">پوآ سانا! استاد رانندگی!</string>
+    <string key="text.rateBad">ساوا، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! پوله پوله</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن نایروبی...</string>
+    <string key="text.currency">KSh</string>
+    <string key="text.fuelLow">بنزین کم است! برو به پمپ بنزین بعدی خط چپ</string>
+    <string key="text.walkFalafel">ماندازی! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">آب پشن‌فروت! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">چای! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">ماتاتو</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های سبز جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Toyota Land Cruiser Prado</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.0.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.1.name">ماتاتو</string>
+    <string key="car.1.sub">مینی‌بوس</string>
+    <string key="car.1.pros">چهارده صندلی برای کرایه زیاد، و پرسروصداترین نقاشی‌های شهر</string>
+    <string key="car.1.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.2.name">Toyota Axio</string>
+    <string key="car.2.sub">تاکسی</string>
+    <string key="car.2.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Subaru WRX</string>
+    <string key="car.3.sub">ماشین رالی</string>
+    <string key="car.3.pros">تند و چسبنده، ساخته برای رالی سافاری</string>
+    <string key="car.3.cons">پرمصرف و سخت در مرز کنترل</string>
+    <string key="car.4.name">Toyota Hilux</string>
+    <string key="car.4.sub">وانت</string>
+    <string key="car.4.pros">محکم و بی‌خیال چاله‌ها</string>
+    <string key="car.4.cons">کند و شل در پیچ‌ها</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">KICC</string>
+    <string key="place.1">پارک اوهورو</string>
+    <string key="place.2">ورزشگاه نیایو</string>
+    <string key="place.3">فرودگاه ویلسون</string>
+    <string key="place.4">پارک ملی نایروبی</string>
+    <string key="place.5">بوماس کنیا</string>
+    <string key="place.6">د جانکشن</string>
+    <string key="place.7">آپرهیل</string>
+    <string key="place.8">وست‌لندز</string>
+    <string key="place.9">موزه ملی</string>
+    <string key="text.mabrook">هونگرا! +100</string>
+  </city>
+</language>

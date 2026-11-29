@@ -1,0 +1,6 @@
+# Release notes, one entry per version, newest on top. Write each entry about that version only.
+# Each store gets the entries newer than the version its players have now, up to the version in
+# the build, so neither store tells players about a change their build does not have yet.
+
+## 2.37
+पाँच नए शहर: कराची, ढाका, हवाना, तेहरान और मुंबई। खेल अब हिन्दी, उर्दू, बांग्ला, स्पेनिश और फ़ारसी में भी है: मेन्यू के ऊपर भाषा का बटन दबाएँ और अपनी भाषा चुनें।

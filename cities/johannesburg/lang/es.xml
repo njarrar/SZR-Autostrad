@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- johannesburg: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Tormenta del Highveld</string>
+    <string key="card.tag">VUELTA DE 46 KM</string>
+    <string key="card.name">Vuelta de Joburg</string>
+    <string key="card.text">Carlton Centre, el puente Mandela, Ponte, por la M1 hasta Sandton, luego bajando a Soweto, las torres Orlando, Soccer City y Gold Reef City. Por la izquierda, dale espacio a los taxis.</string>
+    <string key="card.alt">Un microbús taxi blanco bajo jacarandás moradas, con los edificios de Johannesburgo detrás</string>
+    <string key="text.radio0">Jozi Piano</string>
+    <string key="text.radio1">Kasi Kwaito</string>
+    <string key="text.radio2">Soweto Jive</string>
+    <string key="page.title">Vuelta de Joburg</string>
+    <string key="page.name">Vuelta de Joburg</string>
+    <string key="page.eyebrow">Johannesburgo · Jozi</string>
+    <string key="page.alt">Manejando por Johannesburgo</string>
+    <string key="page.blurb">Del Carlton Centre por el puente Mandela, subiendo por la M1 bajo las jacarandás hasta Sandton, y bajando a Soweto junto a las torres Orlando pintadas, Soccer City y las montañas de las minas. En Sudáfrica se maneja por la izquierda.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de Johannesburgo. En Sudáfrica se maneja por la izquierda, así que el carril lento está a la izquierda. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Joburg, del Carlton Centre a Sandton o a Soweto, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras saltan por encima de 110 km/h, y los choques dañan el carro.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa, eish</string>
+    <string key="text.rateTop">¡Lekker! ¡Sharp sharp!</string>
+    <string key="text.rateBad">Eish, te hace falta práctica</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">Armando Joburg...</string>
+    <string key="text.currency">rand</string>
+    <string key="text.fuelLow">¡Poca gasolina! Entra en la próxima gasolinera del carril izquierdo</string>
+    <string key="text.refuel">¡Tanque lleno en la gasolinera! +100</string>
+    <string key="text.paxAhead">Parada de taxis</string>
+    <string key="text.walkFalafel">¡Vetkoek! Te perdonan un choque</string>
+    <string key="text.walkLemon">¡Cerveza de jengibre! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Rooibos! Todos te abren paso</string>
+    <string key="text.kidsBus">Taxi</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos verdes son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="car.0.name">BMW 325is "Gusheshe"</string>
+    <string key="car.0.sub">Sedán deportivo</string>
+    <string key="car.0.pros">Rápido y preciso, una leyenda de Soweto</string>
+    <string key="car.0.cons">Ligero, los choques le duelen</string>
+    <string key="car.1.name">Toyota Quantum</string>
+    <string key="car.1.sub">Microbús taxi</string>
+    <string key="car.1.pros">Catorce asientos para grandes pasajes</string>
+    <string key="car.1.cons">Alto y lento para colarse</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">Bakkie</string>
+    <string key="car.2.pros">Dura y barata de mantener</string>
+    <string key="car.2.cons">Lenta y suelta en las curvas</string>
+    <string key="car.3.name">VW Polo Vivo</string>
+    <string key="car.3.sub">Compacto</string>
+    <string key="car.3.pros">Ligero, ágil y fácil de colar</string>
+    <string key="car.3.cons">Lento al arrancar</string>
+    <string key="car.4.name">Toyota Fortuner</string>
+    <string key="car.4.sub">Todoterreno</string>
+    <string key="car.4.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.4.cons">Pesado y lento al doblar</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Carlton Centre</string>
+    <string key="place.1">Puente Nelson Mandela</string>
+    <string key="place.2">Torre Hillbrow</string>
+    <string key="place.3">Ponte City</string>
+    <string key="place.4">Sandton</string>
+    <string key="place.5">Plaza Nelson Mandela</string>
+    <string key="place.6">Torres Orlando</string>
+    <string key="place.7">Estadio FNB</string>
+    <string key="place.8">Gold Reef City</string>
+    <string key="place.9">Montañas de las minas</string>
+    <string key="text.mabrook">¡Halala! +100</string>
+  </city>
+</language>

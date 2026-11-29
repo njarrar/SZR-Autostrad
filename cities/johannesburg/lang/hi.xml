@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- johannesburg: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">हाईवेल्ड तूफ़ान</string>
+    <string key="card.tag">46 किमी का चक्कर</string>
+    <string key="card.name">जोबर्ग चक्कर</string>
+    <string key="card.text">कार्लटन सेंटर, मंडेला पुल, पोंटे, M1 से सैंडटन तक, फिर नीचे सोवेटो, ओरलैंडो टावर्स, सॉकर सिटी और गोल्ड रीफ़ सिटी। बाएँ चलें, टैक्सियों को जगह दें।</string>
+    <string key="card.alt">बैंगनी जकारांडा के नीचे एक सफ़ेद मिनीबस टैक्सी, पीछे जोहान्सबर्ग की इमारतें</string>
+    <string key="text.radio0">जोज़ी पियानो</string>
+    <string key="text.radio1">कासी क्वैतो</string>
+    <string key="text.radio2">सोवेटो जाइव</string>
+    <string key="page.title">जोबर्ग चक्कर</string>
+    <string key="page.name">जोबर्ग चक्कर</string>
+    <string key="page.eyebrow">जोहान्सबर्ग · Jozi</string>
+    <string key="page.alt">जोहान्सबर्ग में गाड़ी चलाना</string>
+    <string key="page.blurb">कार्लटन सेंटर से मंडेला पुल पार, जकारांडा के नीचे M1 से सैंडटन तक, फिर नीचे सोवेटो में रंगे हुए ओरलैंडो टावर्स, सॉकर सिटी और खदानों के टीलों के पास से। दक्षिण अफ़्रीका में बाईं ओर चलते हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क लगभग जोहान्सबर्ग की असली जगहों के हिसाब से है। दक्षिण अफ़्रीका में बाईं ओर चलते हैं, इसलिए धीमी लेन बाईं तरफ़ है। हॉर्न से आगे वाली गाड़ी हट जाती है।</string>
+    <string key="page.T_R1S">जोबर्ग की जगहों के बीच सफ़र चुनें, कार्लटन सेंटर से सैंडटन या सोवेटो तक, और अंत तक पहुँचें।</string>
+    <string key="page.T_R3S">110 किमी/घं से ऊपर कैमरा फ़्लैश करता है, और टक्करें गाड़ी को नुकसान पहुँचाती हैं।</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">टो ट्रक बुलाओ, एश</string>
+    <string key="text.rateTop">लेक्कर! शार्प शार्प!</string>
+    <string key="text.rateBad">एश, थोड़ी और प्रैक्टिस चाहिए</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">जोबर्ग बन रहा है...</string>
+    <string key="text.currency">रैंड</string>
+    <string key="text.fuelLow">पेट्रोल कम है! अगली बाईं लेन वाले पेट्रोल पंप में जाएँ</string>
+    <string key="text.refuel">पेट्रोल पंप पर टंकी भर गई! +100</string>
+    <string key="text.paxAhead">टैक्सी स्टैंड</string>
+    <string key="text.walkFalafel">वेटकूक! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">जिंजर बियर! तेज़ चलें</string>
+    <string key="text.walkCoffee">रूइबॉस! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">टैक्सी</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="car.0.name">BMW 325is "Gusheshe"</string>
+    <string key="car.0.sub">स्पोर्ट्स सेडान</string>
+    <string key="car.0.pros">तेज़ और सटीक, सोवेटो की शान</string>
+    <string key="car.0.cons">हल्की, टक्कर भारी पड़ती है</string>
+    <string key="car.1.name">Toyota Quantum</string>
+    <string key="car.1.sub">मिनीबस टैक्सी</string>
+    <string key="car.1.pros">चौदह सीटें, बड़ा किराया बोनस</string>
+    <string key="car.1.cons">ऊँची और धीरे निकलती है</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">बक्की</string>
+    <string key="car.2.pros">मज़बूत और कम ख़र्च वाली</string>
+    <string key="car.2.cons">धीमी और मोड़ों पर ढीली</string>
+    <string key="car.3.name">VW Polo Vivo</string>
+    <string key="car.3.sub">छोटी हैचबैक</string>
+    <string key="car.3.pros">हल्की, फुर्तीली और आसानी से निकलती है</string>
+    <string key="car.3.cons">पिकअप धीमा</string>
+    <string key="car.4.name">Toyota Fortuner</string>
+    <string key="car.4.sub">SUV</string>
+    <string key="car.4.pros">मज़बूत, टक्कर का असर नहीं</string>
+    <string key="car.4.cons">भारी और धीरे मुड़ती है</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">खेल की सबसे तेज़ गाड़ी, सड़क से चिपकी रहती है</string>
+    <string key="car.5.cons">नाज़ुक, हर टक्कर भारी पड़ती है</string>
+    <string key="place.0">कार्लटन सेंटर</string>
+    <string key="place.1">नेल्सन मंडेला पुल</string>
+    <string key="place.2">हिलब्रो टावर</string>
+    <string key="place.3">पोंटे सिटी</string>
+    <string key="place.4">सैंडटन</string>
+    <string key="place.5">नेल्सन मंडेला स्क्वायर</string>
+    <string key="place.6">ओरलैंडो टावर्स</string>
+    <string key="place.7">FNB स्टेडियम</string>
+    <string key="place.8">गोल्ड रीफ़ सिटी</string>
+    <string key="place.9">खदानों के टीले</string>
+    <string key="text.mabrook">हलाला! +100</string>
+  </city>
+</language>

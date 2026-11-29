@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- amman: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvia de invierno</string>
+    <string key="card.tag">VUELTA DE 22 KM</string>
+    <string key="card.name">Vuelta de Amán</string>
+    <string key="card.text">Abdali, la Ciudadela, el mástil de Raghadan, el Teatro Romano, el puente de Abdoun y Mecca Mall. Lomas, bajadas y reductores.</string>
+    <string key="card.alt">Un taxi amarillo en una calle de Amán entre edificios de piedra</string>
+    <string key="text.radio0">Dawar FM</string>
+    <string key="text.radio1">Radio Jabal</string>
+    <string key="text.radio2">Ritmo del Centro</string>
+    <string key="page.title">Vuelta de Amán</string>
+    <string key="page.name">Vuelta de Amán</string>
+    <string key="page.eyebrow">Amán · عمّان</string>
+    <string key="page.alt">Manejando por Amán</string>
+    <string key="page.blurb">De Abdali a la Ciudadela y Jabal Amán, subiendo y bajando lomas. Ojo con las cámaras y los reductores, y esquiva el tráfico sin chocar.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de Amán. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Amán, de Abdali a la Ciudadela o a Mecca Mall, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras saltan por encima de 90 km/h. Los reductores y los choques dañan el carro.</string>
+    <string key="text.bumpSign">REDUCTOR</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Maestro del volante!</string>
+    <string key="text.rateBad">Te hacen falta clases de manejo</string>
+    <string key="text.bumpHit">¡Reductor! Baja la velocidad</string>
+    <string key="text.bumpOk">Pasaste suave el reductor</string>
+    <string key="text.loadCity">Armando Amán...</string>
+    <string key="text.currency">JOD</string>
+    <string key="tour.7.body">El punto rojo eres tú y los puntos verdes son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="car.0.name">Hyundai Elantra</string>
+    <string key="car.0.sub">Taxi amarillo</string>
+    <string key="car.0.pros">Parejo en todo y fácil de colar</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">Híbrido</string>
+    <string key="car.1.pros">Firme en las curvas y fácil de doblar</string>
+    <string key="car.1.cons">Lento al arrancar y se daña fácil</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">Camioneta</string>
+    <string key="car.2.pros">Pesada, los choques y reductores casi no le hacen nada</string>
+    <string key="car.2.cons">Lenta y difícil de doblar</string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">Guagua de servicio</string>
+    <string key="car.3.pros">Lleva muchos pasajeros y gana grandes pasajes</string>
+    <string key="car.3.cons">Ancha y pesada para colarse</string>
+    <string key="car.4.name">Lana BMW</string>
+    <string key="car.4.sub">BMW Serie 3</string>
+    <string key="car.4.pros">Rápido, arranca ligero y seguro en las curvas</string>
+    <string key="car.4.cons">Bajo y blando, los reductores y choques le duelen</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Círculo Interior</string>
+    <string key="place.1">Bulevar Abdali</string>
+    <string key="place.2">Mezquita del Rey Abdalá I</string>
+    <string key="place.3">Ciudadela de Amán</string>
+    <string key="place.4">Mástil de Raghadan</string>
+    <string key="place.5">Teatro Romano</string>
+    <string key="place.6">Calle Rainbow</string>
+    <string key="place.7">Puente de Abdoun</string>
+    <string key="place.8">7.º Círculo</string>
+    <string key="place.9">Sweifieh</string>
+    <string key="place.10">Mecca Mall</string>
+    <string key="place.11">Calle de los Jardines</string>
+  </city>
+</language>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- amman: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">শীতের বৃষ্টি</string>
+    <string key="card.tag">22 কিমির চক্কর</string>
+    <string key="card.name">আম্মান চক্কর</string>
+    <string key="card.text">আবদালি, দুর্গ, রাগাদান পতাকাদণ্ড, রোমান থিয়েটার, আবদুন সেতু আর মক্কা মল। চড়াই, উৎরাই আর স্পিড ব্রেকার।</string>
+    <string key="card.alt">আম্মানের রাস্তায় পাথরের বাড়ির মাঝে একটা হলুদ ট্যাক্সি</string>
+    <string key="text.radio0">দাওয়ার FM</string>
+    <string key="text.radio1">জাবাল রেডিও</string>
+    <string key="text.radio2">ডাউনটাউন বিটস</string>
+    <string key="page.title">আম্মান চক্কর</string>
+    <string key="page.name">আম্মান চক্কর</string>
+    <string key="page.eyebrow">আম্মান · عمّان</string>
+    <string key="page.alt">আম্মানে গাড়ি চালানো</string>
+    <string key="page.blurb">আবদালি থেকে দুর্গ আর জাবাল আম্মান, পাহাড়ে ওঠানামা করে। ক্যামেরা আর স্পিড ব্রেকারে নজর রাখুন, আর ধাক্কা ছাড়াই যানজট পেরোন।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি আম্মানের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">আম্মানের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আবদালি থেকে দুর্গ বা মক্কা মল পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">90 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign">ব্রেকার</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">টো ট্রাক ডাকুন</string>
+    <string key="text.rateTop">ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">ড্রাইভিং শেখার সময় হয়েছে</string>
+    <string key="text.bumpHit">স্পিড ব্রেকার! আস্তে</string>
+    <string key="text.bumpOk">ব্রেকারের ওপর দিয়ে আরামে গেলেন</string>
+    <string key="text.loadCity">আম্মান তৈরি হচ্ছে...</string>
+    <string key="text.currency">JOD</string>
+    <string key="tour.7.body">লাল বিন্দুটা আপনি আর সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Hyundai Elantra</string>
+    <string key="car.0.sub">হলুদ ট্যাক্সি</string>
+    <string key="car.0.pros">সব দিকে ভারসাম্য, সহজে ফাঁক গলে যায়</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">হাইব্রিড</string>
+    <string key="car.1.pros">বাঁকে স্থির, সহজে ঘোরে</string>
+    <string key="car.1.cons">পিকআপ ধীর, সহজে ক্ষতি হয়</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">পিকআপ</string>
+    <string key="car.2.pros">ভারী, ধাক্কা আর ব্রেকার প্রায় কিছুই করে না</string>
+    <string key="car.2.cons">ধীর আর ঘোরানো কঠিন</string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">সার্ভিস বাস</string>
+    <string key="car.3.pros">অনেক যাত্রী, বড় ভাড়ার বোনাস</string>
+    <string key="car.3.cons">চওড়া আর ভারী, ফাঁক গলা কঠিন</string>
+    <string key="car.4.name">Lana BMW</string>
+    <string key="car.4.sub">BMW 3 সিরিজ</string>
+    <string key="car.4.pros">দ্রুত, জোরালো পিকআপ আর বাঁকে নিশ্চিত</string>
+    <string key="car.4.cons">নিচু আর নরম, ব্রেকার আর ধাক্কায় কষ্ট পায়</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">ইন্টেরিয়র সার্কেল</string>
+    <string key="place.1">আবদালি বুলেভার্ড</string>
+    <string key="place.2">বাদশাহ আবদুল্লাহ প্রথম মসজিদ</string>
+    <string key="place.3">আম্মান দুর্গ</string>
+    <string key="place.4">রাগাদান পতাকাদণ্ড</string>
+    <string key="place.5">রোমান থিয়েটার</string>
+    <string key="place.6">রেইনবো স্ট্রিট</string>
+    <string key="place.7">আবদুন সেতু</string>
+    <string key="place.8">সপ্তম সার্কেল</string>
+    <string key="place.9">সুয়েইফিয়েহ</string>
+    <string key="place.10">মক্কা মল</string>
+    <string key="place.11">গার্ডেনস স্ট্রিট</string>
+  </city>
+</language>

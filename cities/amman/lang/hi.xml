@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- amman: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">सर्दी की बारिश</string>
+    <string key="card.tag">22 किमी का चक्कर</string>
+    <string key="card.name">अम्मान चक्कर</string>
+    <string key="card.text">अब्दाली, क़िला, रग़दान का झंडा, रोमन थिएटर, अब्दून पुल और मक्का मॉल। चढ़ाई, ढलान और स्पीड ब्रेकर।</string>
+    <string key="card.alt">अम्मान की सड़क पर पत्थर की इमारतों के बीच एक पीली टैक्सी</string>
+    <string key="text.radio0">दवार FM</string>
+    <string key="text.radio1">जबल रेडियो</string>
+    <string key="text.radio2">डाउनटाउन बीट्स</string>
+    <string key="page.title">अम्मान चक्कर</string>
+    <string key="page.name">अम्मान चक्कर</string>
+    <string key="page.eyebrow">अम्मान · عمّان</string>
+    <string key="page.alt">अम्मान में गाड़ी चलाना</string>
+    <string key="page.blurb">अब्दाली से क़िले और जबल अम्मान तक, पहाड़ियों पर ऊपर-नीचे। कैमरों और स्पीड ब्रेकरों का ध्यान रखें, और बिना टक्कर ट्रैफ़िक में से निकलें।</string>
+    <string key="page.T_MAPNOTE">सड़क लगभग अम्मान की असली जगहों के हिसाब से है। हॉर्न से आगे वाली गाड़ी हट जाती है।</string>
+    <string key="page.T_R1S">अम्मान की जगहों के बीच सफ़र चुनें, अब्दाली से क़िले या मक्का मॉल तक, और अंत तक पहुँचें।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़्लैश करता है। स्पीड ब्रेकर और टक्करें गाड़ी को नुकसान पहुँचाती हैं।</string>
+    <string key="text.bumpSign">ब्रेकर</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">टो ट्रक बुलाओ</string>
+    <string key="text.rateTop">ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">ड्राइविंग सीखने का वक़्त है</string>
+    <string key="text.bumpHit">स्पीड ब्रेकर! धीरे चलें</string>
+    <string key="text.bumpOk">ब्रेकर पर आराम से निकले</string>
+    <string key="text.loadCity">अम्मान बन रहा है...</string>
+    <string key="text.currency">JOD</string>
+    <string key="tour.7.body">लाल बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="car.0.name">Hyundai Elantra</string>
+    <string key="car.0.sub">पीली टैक्सी</string>
+    <string key="car.0.pros">हर तरह से संतुलित और आसानी से निकलती है</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">हाइब्रिड</string>
+    <string key="car.1.pros">मोड़ों पर स्थिर और आसानी से मुड़ती है</string>
+    <string key="car.1.cons">पिकअप धीमा और जल्दी ख़राब होती है</string>
+    <string key="car.2.name">Toyota Hilux</string>
+    <string key="car.2.sub">पिकअप</string>
+    <string key="car.2.pros">भारी, टक्कर और ब्रेकर का असर कम</string>
+    <string key="car.2.cons">धीमी और मोड़ना मुश्किल</string>
+    <string key="car.3.name">Toyota Coaster</string>
+    <string key="car.3.sub">सर्विस बस</string>
+    <string key="car.3.pros">बहुत सवारियाँ, बड़ा किराया बोनस</string>
+    <string key="car.3.cons">चौड़ी और भारी, निकलना मुश्किल</string>
+    <string key="car.4.name">Lana BMW</string>
+    <string key="car.4.sub">BMW 3 सीरीज़</string>
+    <string key="car.4.pros">तेज़, जल्दी पिकअप और मोड़ों पर पक्की</string>
+    <string key="car.4.cons">नीची और नरम, ब्रेकर और टक्कर से नुकसान</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">खेल की सबसे तेज़ गाड़ी, सड़क से चिपकी रहती है</string>
+    <string key="car.5.cons">नाज़ुक, हर टक्कर भारी पड़ती है</string>
+    <string key="place.0">इंटीरियर सर्कल</string>
+    <string key="place.1">अब्दाली बुलेवार्ड</string>
+    <string key="place.2">किंग अब्दुल्ला प्रथम मस्जिद</string>
+    <string key="place.3">अम्मान क़िला</string>
+    <string key="place.4">रग़दान झंडा</string>
+    <string key="place.5">रोमन थिएटर</string>
+    <string key="place.6">रेनबो स्ट्रीट</string>
+    <string key="place.7">अब्दून पुल</string>
+    <string key="place.8">सातवाँ सर्कल</string>
+    <string key="place.9">सुवैफ़िया</string>
+    <string key="place.10">मक्का मॉल</string>
+    <string key="place.11">गार्डन्स स्ट्रीट</string>
+  </city>
+</language>

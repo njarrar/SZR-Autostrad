@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- riyadh: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">ধুলোঝড়</string>
+    <string key="card.tag">43 কিমির চক্কর</string>
+    <string key="card.name">রিয়াদ চক্কর</string>
+    <string key="card.text">মাসমাক দুর্গ, টিভি টাওয়ার, আল ফয়সালিয়া, কিংডম সেন্টার আর আর্থিক এলাকা, তারপর বুলেভার্ড সিটি আর পুরোনো দিরিয়া। প্রতিটা অংশে সাহের ক্যামেরা।</string>
+    <string key="card.alt">রিয়াদের টাওয়ারের মাঝে কিং ফাহাদ রোডে একটা সাদা ল্যান্ড ক্রুজার</string>
+    <string key="text.radio0">তুওয়াইক FM</string>
+    <string key="text.radio1">ওলায়া নাইটস</string>
+    <string key="text.radio2">নজদের ঢোল</string>
+    <string key="page.title">রিয়াদ চক্কর</string>
+    <string key="page.name">রিয়াদ চক্কর</string>
+    <string key="page.eyebrow">রিয়াদ · الرياض</string>
+    <string key="page.alt">রিয়াদে গাড়ি চালানো</string>
+    <string key="page.blurb">পুরোনো শহরের মাসমাক দুর্গ থেকে কিং ফাহাদ রোড ধরে আল ফয়সালিয়া আর কিংডম সেন্টার, তারপর পশ্চিমে দিরিয়া হয়ে ফেরা। সাহের ক্যামেরা সব দেখে।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি রিয়াদের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">রিয়াদের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, মাসমাক থেকে কিংডম সেন্টার বা দিরিয়া পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">120 কিমি/ঘ-এর বেশি হলে সাহের ক্যামেরা ফ্ল্যাশ করে, আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">টো ট্রাক ডাকুন</string>
+    <string key="text.rateTop">কাফু! শাবাশ!</string>
+    <string key="text.rateBad">আরেকটু অনুশীলন দরকার</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">রিয়াদ তৈরি হচ্ছে...</string>
+    <string key="text.currency">SAR</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর সবুজ বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.0.cons">ভারী আর ধীরে ঘোরে</string>
+    <string key="car.1.name">Toyota Hilux</string>
+    <string key="car.1.sub">পিকআপ</string>
+    <string key="car.1.pros">মজবুত আর কম খরচের</string>
+    <string key="car.1.cons">ধীর আর বাঁকে ঢিলা</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">ট্যাক্সি</string>
+    <string key="car.2.pros">ভারসাম্যপূর্ণ, সবকিছুতে ভালো</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Hyundai Accent</string>
+    <string key="car.3.sub">ছোট সেডান</string>
+    <string key="car.3.pros">হালকা, সহজে ফাঁক গলে যায়</string>
+    <string key="car.3.cons">পিকআপ ধীর</string>
+    <string key="car.4.name">Toyota Coaster</string>
+    <string key="car.4.sub">মিনিবাস</string>
+    <string key="car.4.pros">অনেক যাত্রী, বড় ভাড়ার বোনাস</string>
+    <string key="car.4.cons">চওড়া আর ভারী, ফাঁক গলা কঠিন</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">মাসমাক দুর্গ</string>
+    <string key="place.1">বড় মসজিদ</string>
+    <string key="place.2">মুরাব্বা প্রাসাদ</string>
+    <string key="place.3">পানির টাওয়ার</string>
+    <string key="place.4">টিভি টাওয়ার</string>
+    <string key="place.5">আল ফয়সালিয়া</string>
+    <string key="place.6">কিংডম সেন্টার</string>
+    <string key="place.7">KAFD</string>
+    <string key="place.8">রিয়াদ পার্ক</string>
+    <string key="place.9">বুলেভার্ড সিটি</string>
+    <string key="place.10">দিরিয়া</string>
+  </city>
+</language>

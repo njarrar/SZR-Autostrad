@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- riyadh: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Tormenta de polvo</string>
+    <string key="card.tag">VUELTA DE 43 KM</string>
+    <string key="card.name">Vuelta de Riad</string>
+    <string key="card.text">El fuerte Masmak, la Torre de TV, Al Faisaliah, Kingdom Centre y el distrito financiero, y luego hasta Boulevard City y la vieja Diriyah. Cámaras Saher en cada tramo.</string>
+    <string key="card.alt">Un Land Cruiser blanco en la avenida Rey Fahd entre torres de Riad</string>
+    <string key="text.radio0">Tuwaiq FM</string>
+    <string key="text.radio1">Noches de Olaya</string>
+    <string key="text.radio2">Tambores de Najd</string>
+    <string key="page.title">Vuelta de Riad</string>
+    <string key="page.name">Vuelta de Riad</string>
+    <string key="page.eyebrow">Riad · الرياض</string>
+    <string key="page.alt">Manejando por Riad</string>
+    <string key="page.blurb">Del fuerte Masmak en la ciudad vieja por la avenida Rey Fahd junto a Al Faisaliah y Kingdom Centre, luego al oeste hasta Diriyah y de vuelta. Las cámaras Saher lo ven todo.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de Riad. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Riad, de Masmak a Kingdom Centre o a Diriyah, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras Saher saltan por encima de 120 km/h, y los choques dañan el carro.</string>
+    <string key="text.bumpSign"></string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Kafu! ¡Muy bien!</string>
+    <string key="text.rateBad">Te hace falta práctica</string>
+    <string key="text.bumpHit"></string>
+    <string key="text.bumpOk"></string>
+    <string key="text.loadCity">Armando Riad...</string>
+    <string key="text.currency">SAR</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos verdes son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="car.0.name">Toyota Land Cruiser</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.0.cons">Pesado y lento al doblar</string>
+    <string key="car.1.name">Toyota Hilux</string>
+    <string key="car.1.sub">Camioneta</string>
+    <string key="car.1.pros">Dura y barata de mantener</string>
+    <string key="car.1.cons">Lenta y suelta en las curvas</string>
+    <string key="car.2.name">Toyota Camry</string>
+    <string key="car.2.sub">Taxi</string>
+    <string key="car.2.pros">Parejo, bueno en todo</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Hyundai Accent</string>
+    <string key="car.3.sub">Sedán chico</string>
+    <string key="car.3.pros">Ligero y fácil de colar</string>
+    <string key="car.3.cons">Lento al arrancar</string>
+    <string key="car.4.name">Toyota Coaster</string>
+    <string key="car.4.sub">Microbús</string>
+    <string key="car.4.pros">Lleva muchos pasajeros y gana grandes pasajes</string>
+    <string key="car.4.cons">Ancho y pesado para colarse</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Fuerte Masmak</string>
+    <string key="place.1">Gran Mezquita</string>
+    <string key="place.2">Palacio Murabba</string>
+    <string key="place.3">Torre de Agua</string>
+    <string key="place.4">Torre de TV</string>
+    <string key="place.5">Al Faisaliah</string>
+    <string key="place.6">Kingdom Centre</string>
+    <string key="place.7">KAFD</string>
+    <string key="place.8">Riyadh Park</string>
+    <string key="place.9">Boulevard City</string>
+    <string key="place.10">Diriyah</string>
+  </city>
+</language>
