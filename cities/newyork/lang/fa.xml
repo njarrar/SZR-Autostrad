@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- newyork: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">باران</string>
+    <string key="card.tag">دور ۲۱ کیلومتری</string>
+    <string key="card.name">دور نیویورک</string>
+    <string key="card.text">وان ورلد ترید، تایمز اسکوئر، سنترال پارک، امپایر استیت و کرایسلر، سازمان ملل، پل بروکلین و مجسمه آزادی. همه‌جا تاکسی زرد.</string>
+    <string key="card.alt">یک تاکسی زرد در خیابانی در منهتن، امپایر استیت روبه‌رویش</string>
+    <string key="text.radio0">برادوی FM</string>
+    <string key="text.radio1">ریتم برانکس</string>
+    <string key="text.radio2">جاز هارلم</string>
+    <string key="page.title">دور نیویورک</string>
+    <string key="page.name">دور نیویورک</string>
+    <string key="page.eyebrow">نیویورک · آمریکا</string>
+    <string key="page.alt">رانندگی در نیویورک</string>
+    <string key="page.blurb">از وان ورلد ترید از غرب شهر تا هادسن یاردز و سنترال پارک، پایین از تایمز اسکوئر از کنار امپایر استیت و کرایسلر تا سازمان ملل، بعد کنار رود شرقی تا پل بروکلین، وال استریت و نگاهی به مجسمه آزادی.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی نیویورک پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی نیویورک انتخاب کن، از تایمز اسکوئر تا سنترال پارک یا وال استریت، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۸۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">محشر! استاد رانندگی!</string>
+    <string key="text.rateBad">ای وای، تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">چاله! آرام</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن نیویورک...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">یک تکه پیتزا! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">پرتزل! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">بیگل و قهوه! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های نارنجی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Toyota Camry</string>
+    <string key="car.0.sub">تاکسی</string>
+    <string key="car.0.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Lincoln Navigator</string>
+    <string key="car.1.sub">شاسی‌بلند</string>
+    <string key="car.1.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.1.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.2.name">Ford Transit</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">۱۰ صندلی برای کرایه بیشتر</string>
+    <string key="car.2.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.3.name">Ford Crown Victoria</string>
+    <string key="car.3.sub">سدان</string>
+    <string key="car.3.pros">سریع از پشت چراغ راه می‌افتد و راحت لایی می‌کشد</string>
+    <string key="car.3.cons">در تصادف نرم است</string>
+    <string key="car.4.name">Ram 1500</string>
+    <string key="car.4.sub">وانت</string>
+    <string key="car.4.pros">محکم و بی‌خیال چاله‌ها</string>
+    <string key="car.4.cons">کند و شل در پیچ‌ها</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">مرکز تجارت جهانی</string>
+    <string key="place.1">هادسن یاردز</string>
+    <string key="place.2">سنترال پارک</string>
+    <string key="place.3">تایمز اسکوئر</string>
+    <string key="place.4">ساختمان امپایر استیت</string>
+    <string key="place.5">ساختمان کرایسلر</string>
+    <string key="place.6">سازمان ملل</string>
+    <string key="place.7">پل بروکلین</string>
+    <string key="place.8">وال استریت</string>
+    <string key="place.9">مجسمه آزادی</string>
+  </city>
+</language>

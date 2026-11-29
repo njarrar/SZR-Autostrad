@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- newyork: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvia</string>
+    <string key="card.tag">VUELTA DE 21 KM</string>
+    <string key="card.name">Vuelta por Nueva York</string>
+    <string key="card.text">El One World Trade, Times Square, Central Park, el Empire State y el Chrysler, la ONU, el puente de Brooklyn y la Estatua de la Libertad. Taxis amarillos por todas partes.</string>
+    <string key="card.alt">Un taxi amarillo en una avenida de Manhattan con el Empire State al frente</string>
+    <string key="text.radio0">Broadway FM</string>
+    <string key="text.radio1">Ritmos del Bronx</string>
+    <string key="text.radio2">Jazz de Harlem</string>
+    <string key="page.title">Vuelta por Nueva York</string>
+    <string key="page.name">Vuelta por Nueva York</string>
+    <string key="page.eyebrow">Nueva York · EE. UU.</string>
+    <string key="page.alt">Manejando por Nueva York</string>
+    <string key="page.blurb">Del One World Trade por el West Side hasta Hudson Yards y Central Park, bajando por Times Square junto al Empire State y el Chrysler hasta la ONU, y luego por el East River hasta el puente de Brooklyn, Wall Street y una vista de la Estatua de la Libertad.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Nueva York. El claxon hace que el carro de adelante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Nueva York, de Times Square a Central Park o Wall Street, y llega al final.</string>
+    <string key="page.T_R3S">Los radares saltan por encima de 80 km/h. Los topes y los choques dañan el carro.</string>
+    <string key="text.bumpSign">TOPES</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Increíble! ¡Un crack al volante!</string>
+    <string key="text.rateBad">Oye, te hace falta práctica</string>
+    <string key="text.bumpHit">¡Bache! Despacio</string>
+    <string key="text.bumpOk">Pasaste el tope suave</string>
+    <string key="text.loadCity">Armando Nueva York...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">¡Pizza! Te perdonan un choque</string>
+    <string key="text.walkLemon">¡Pretzel! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Bagel y café! Todos te abren paso</string>
+    <string key="text.kidsBus">Autobús</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos naranjas son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="car.0.name">Toyota Camry</string>
+    <string key="car.0.sub">Taxi</string>
+    <string key="car.0.pros">Parejo en todo, y recoge pasajeros</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Lincoln Navigator</string>
+    <string key="car.1.sub">Todoterreno</string>
+    <string key="car.1.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.1.cons">Pesado y lento al doblar</string>
+    <string key="car.2.name">Ford Transit</string>
+    <string key="car.2.sub">Microbús</string>
+    <string key="car.2.pros">10 asientos para pasajes más grandes</string>
+    <string key="car.2.cons">Alto y lento para colarse</string>
+    <string key="car.3.name">Ford Crown Victoria</string>
+    <string key="car.3.sub">Berlina</string>
+    <string key="car.3.pros">Rápida al arrancar y fácil para colarse</string>
+    <string key="car.3.cons">Blanda en los choques</string>
+    <string key="car.4.name">Ram 1500</string>
+    <string key="car.4.sub">Camioneta</string>
+    <string key="car.4.pros">Dura y se ríe de los baches</string>
+    <string key="car.4.cons">Lenta y suelta en las curvas</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">One World Trade Center</string>
+    <string key="place.1">Hudson Yards</string>
+    <string key="place.2">Central Park</string>
+    <string key="place.3">Times Square</string>
+    <string key="place.4">Empire State</string>
+    <string key="place.5">Edificio Chrysler</string>
+    <string key="place.6">Naciones Unidas</string>
+    <string key="place.7">Puente de Brooklyn</string>
+    <string key="place.8">Wall Street</string>
+    <string key="place.9">Estatua de la Libertad</string>
+  </city>
+</language>

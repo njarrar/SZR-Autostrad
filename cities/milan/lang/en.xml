@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- milan: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Fog</string>
+    <string key="card.tag">22 KM LOOP</string>
+    <string key="card.name">Milan Loop</string>
+    <string key="card.text">The Duomo, La Scala, the castle, the Navigli canals, San Siro and the tree towers of Porta Nuova. Trams and Fiats everywhere.</string>
+    <string key="card.alt">A red Ferrari in front of the white Duomo in Milan</string>
+    <string key="text.radio0">Radio Piazza</string>
+    <string key="text.radio1">Milano Disco</string>
+    <string key="text.radio2">Opera FM</string>
+    <string key="page.title">Milan Loop</string>
+    <string key="page.name">Milan Loop</string>
+    <string key="page.eyebrow">Milan · Italy</string>
+    <string key="page.alt">Driving through Milan</string>
+    <string key="page.blurb">From the Duomo past La Scala to the Sforza Castle and the Arco della Pace, out to CityLife and San Siro, down to the Navigli canals and Fondazione Prada, then up past the Central Station to the tree towers of Porta Nuova.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Milan. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Milan landmarks, from the Duomo to San Siro to the canals, and reach the end.</string>
+    <string key="page.T_R3S">Cameras flash above 80 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.bumpSign">SPEED BUMPS</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.rateTop">Bravissimo! Driving master!</string>
+    <string key="text.rateBad">Mamma mia, you need more practice</string>
+    <string key="text.bumpHit">Bump! Piano piano</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.loadCity">Building Milan...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">Panettone! One bump forgiven</string>
+    <string key="text.walkLemon">Gelato! Walking faster</string>
+    <string key="text.walkCoffee">Espresso! Everyone makes way</string>
+    <string key="text.kidsBus">Bus</string>
+    <string key="tour.7.body">The white dot is you and the orange dots are landmarks. Your destination shows bigger.</string>
+    <string key="text.mabrook">Complimenti! +100</string>
+    <string key="car.0.name">Fiat Panda</string>
+    <string key="car.0.sub">Small car</string>
+    <string key="car.0.pros">Light and nimble, slips through traffic</string>
+    <string key="car.0.cons">Small engine, slow on the open road</string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Even all round, and picks up fares</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">ATM minibus</string>
+    <string key="car.2.sub">Minibus</string>
+    <string key="car.2.pros">14 seats for bigger fare bonuses</string>
+    <string key="car.2.cons">Tall and slow to weave</string>
+    <string key="car.3.name">Alfa Romeo Giulia</string>
+    <string key="car.3.sub">Sports saloon</string>
+    <string key="car.3.pros">Quick and steady at speed</string>
+    <string key="car.3.cons">Thirsty when you push it</string>
+    <string key="car.4.name">Ferrari Roma</string>
+    <string key="car.4.sub">Sports car</string>
+    <string key="car.4.pros">Fast, and grips in every corner</string>
+    <string key="car.4.cons">Thirsty, and every crash costs more</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+    <string key="place.0">Duomo</string>
+    <string key="place.1">La Scala</string>
+    <string key="place.2">Sforza Castle</string>
+    <string key="place.3">Arco della Pace</string>
+    <string key="place.4">CityLife</string>
+    <string key="place.5">San Siro</string>
+    <string key="place.6">Navigli</string>
+    <string key="place.7">Fondazione Prada</string>
+    <string key="place.8">Central Station</string>
+    <string key="place.9">Porta Nuova</string>
+  </city>
+</language>

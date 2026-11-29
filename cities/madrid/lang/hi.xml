@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- madrid: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">गर्म धुंध</string>
+    <string key="card.tag">24 किमी का चक्कर</string>
+    <string key="card.name">मैड्रिड चक्कर</string>
+    <string key="card.text">शाही महल, पुएर्ता देल सोल, सिबेलेस, रेतिरो, अतोचा, बर्नाब्यू और चार टावर। सफ़ेद टैक्सियों से बचें।</string>
+    <string key="card.alt">सिबेलेस पर लाल पट्टी वाली मैड्रिड की सफ़ेद टैक्सी, पीछे महल</string>
+    <string key="text.radio0">रुम्बा रेडियो</string>
+    <string key="text.radio1">लोस 40 ग्रान विया</string>
+    <string key="text.radio2">कांते होंदो FM</string>
+    <string key="page.title">मैड्रिड चक्कर</string>
+    <string key="page.name">मैड्रिड चक्कर</string>
+    <string key="page.eyebrow">मैड्रिड · स्पेन</string>
+    <string key="page.alt">मैड्रिड में गाड़ी चलाना</string>
+    <string key="page.blurb">शाही महल से पुएर्ता देल सोल होते हुए सिबेलेस और पुएर्ता दे अलकाला तक, रेतिरो के पास से अतोचा, फिर M-30 पर चार टावरों तक, और कास्तेयाना पर बर्नाब्यू के पास से प्लाज़ा दे एस्पान्या वापस।</string>
+    <string key="page.T_MAPNOTE">सड़क लगभग मैड्रिड की असली जगहों के हिसाब से है। हॉर्न से आगे वाली गाड़ी हट जाती है।</string>
+    <string key="page.T_R1S">मैड्रिड की जगहों के बीच सफ़र चुनें, शाही महल से रेतिरो या बर्नाब्यू तक, और अंत तक पहुँचें।</string>
+    <string key="page.T_R3S">80 किमी/घं से ऊपर कैमरा फ़्लैश करता है। स्पीड ब्रेकर और टक्करें गाड़ी को नुकसान पहुँचाती हैं।</string>
+    <string key="text.bumpSign">आगे ब्रेकर</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">रिकवरी बुलाओ</string>
+    <string key="text.rateTop">ओले! ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">अरे, और प्रैक्टिस चाहिए</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.bumpOk">ब्रेकर पर आराम से निकले</string>
+    <string key="text.loadCity">मैड्रिड बन रहा है...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">चुरोस! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">ओरचाता! तेज़ चलें</string>
+    <string key="text.walkCoffee">दूध वाली कॉफ़ी! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">बस</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और नारंगी बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="car.0.name">SEAT Ibiza</string>
+    <string key="car.0.sub">छोटी कार</string>
+    <string key="car.0.pros">हल्की और फुर्तीली, ट्रैफ़िक में से निकल जाती है</string>
+    <string key="car.0.cons">छोटा इंजन, खुली सड़क पर धीमी</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">टैक्सी</string>
+    <string key="car.1.pros">संतुलित, और सवारियाँ उठाती है</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">EMT minibus</string>
+    <string key="car.2.sub">मिनीबस</string>
+    <string key="car.2.pros">14 सीटें, बड़ा किराया बोनस</string>
+    <string key="car.2.cons">ऊँची और धीरे निकलती है</string>
+    <string key="car.3.name">SEAT Ateca</string>
+    <string key="car.3.sub">SUV</string>
+    <string key="car.3.pros">मज़बूत, टक्कर का असर नहीं</string>
+    <string key="car.3.cons">भारी और धीरे मुड़ती है</string>
+    <string key="car.4.name">Cupra León</string>
+    <string key="car.4.sub">स्पोर्ट्स सेडान</string>
+    <string key="car.4.pros">तेज़ और रफ़्तार में स्थिर</string>
+    <string key="car.4.cons">ज़ोर से चलाओ तो पेट्रोल ज़्यादा पीती है</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">खेल की सबसे तेज़ गाड़ी, सड़क से चिपकी रहती है</string>
+    <string key="car.5.cons">नाज़ुक, हर टक्कर भारी पड़ती है</string>
+    <string key="place.0">शाही महल</string>
+    <string key="place.1">पुएर्ता देल सोल</string>
+    <string key="place.2">सिबेलेस</string>
+    <string key="place.3">पुएर्ता दे अलकाला</string>
+    <string key="place.4">रेतिरो पार्क</string>
+    <string key="place.5">अतोचा</string>
+    <string key="place.6">चार टावर</string>
+    <string key="place.7">प्लाज़ा दे कास्तिया</string>
+    <string key="place.8">सांतियागो बर्नाब्यू</string>
+    <string key="place.9">प्लाज़ा दे एस्पान्या</string>
+  </city>
+</language>

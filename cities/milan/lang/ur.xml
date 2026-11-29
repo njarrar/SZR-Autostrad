@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- milan: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">دھند</string>
+    <string key="card.tag">22 کلو میٹر کا چکر</string>
+    <string key="card.name">میلان چکر</string>
+    <string key="card.text">دومو، لا اسکالا، قلعہ، ناویلی نہریں، سان سیرو اور پورتا نووا کے درختوں والے ٹاور۔ ہر طرف ٹرام اور فیاٹ۔</string>
+    <string key="card.alt">میلان کے سفید دومو کے سامنے سرخ فراری</string>
+    <string key="text.radio0">ریڈیو پیاتسا</string>
+    <string key="text.radio1">میلانو ڈسکو</string>
+    <string key="text.radio2">اوپرا FM</string>
+    <string key="page.title">میلان چکر</string>
+    <string key="page.name">میلان چکر</string>
+    <string key="page.eyebrow">میلان · اٹلی</string>
+    <string key="page.alt">میلان میں ڈرائیونگ</string>
+    <string key="page.blurb">دومو سے لا اسکالا کے پاس سے اسفورزا قلعے اور آرکو دیلا پاچے تک، سٹی لائف اور سان سیرو کی طرف، ناویلی نہروں اور فونڈاتسیونے پرادا تک، پھر سینٹرل اسٹیشن سے پورتا نووا کے درختوں والے ٹاوروں تک۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً میلان کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">میلان کے مقامات کے درمیان سفر چنیں، دومو سے سان سیرو یا نہروں تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">80 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">آگے بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ریکوری بلاؤ</string>
+    <string key="text.rateTop">براویسیمو! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">اوہو، اور مشق چاہیے</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">میلان بن رہا ہے...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">پانیتونے! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">جیلاتو! تیز چلیں</string>
+    <string key="text.walkCoffee">ایسپریسو! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بس</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور نارنجی نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Fiat Panda</string>
+    <string key="car.0.sub">چھوٹی گاڑی</string>
+    <string key="car.0.pros">ہلکی اور پھرتیلی، ٹریفک میں سے نکل جاتی ہے</string>
+    <string key="car.0.cons">چھوٹا انجن، کھلی سڑک پر سست</string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">ٹیکسی</string>
+    <string key="car.1.pros">متوازن، اور سواریاں اٹھاتی ہے</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">ATM minibus</string>
+    <string key="car.2.sub">منی بس</string>
+    <string key="car.2.pros">۱۴ سیٹیں، بڑا کرایہ بونس</string>
+    <string key="car.2.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.3.name">Alfa Romeo Giulia</string>
+    <string key="car.3.sub">اسپورٹس سیڈان</string>
+    <string key="car.3.pros">تیز اور رفتار پر جمی رہتی ہے</string>
+    <string key="car.3.cons">زور لگاؤ تو پیٹرول زیادہ پیتی ہے</string>
+    <string key="car.4.name">Ferrari Roma</string>
+    <string key="car.4.sub">اسپورٹس کار</string>
+    <string key="car.4.pros">تیز، اور ہر موڑ پر پکی گرفت</string>
+    <string key="car.4.cons">پیٹرول زیادہ پیتی ہے، اور ہر ٹکر مہنگی</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">دومو</string>
+    <string key="place.1">لا اسکالا</string>
+    <string key="place.2">اسفورزا قلعہ</string>
+    <string key="place.3">آرکو دیلا پاچے</string>
+    <string key="place.4">سٹی لائف</string>
+    <string key="place.5">سان سیرو</string>
+    <string key="place.6">ناویلی</string>
+    <string key="place.7">فونڈاتسیونے پرادا</string>
+    <string key="place.8">سینٹرل اسٹیشن</string>
+    <string key="place.9">پورتا نووا</string>
+  </city>
+</language>

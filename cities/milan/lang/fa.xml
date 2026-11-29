@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- milan: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">مه</string>
+    <string key="card.tag">دور ۲۲ کیلومتری</string>
+    <string key="card.name">دور میلان</string>
+    <string key="card.text">دومو، لا اسکالا، قلعه، کانال‌های ناویلی، سن سیرو و برج‌های درختی پورتا نووا. همه‌جا تراموا و فیات.</string>
+    <string key="card.alt">یک فراری قرمز جلوی دومو سفید میلان</string>
+    <string key="text.radio0">رادیو پیاتسا</string>
+    <string key="text.radio1">میلانو دیسکو</string>
+    <string key="text.radio2">اپرا FM</string>
+    <string key="page.title">دور میلان</string>
+    <string key="page.name">دور میلان</string>
+    <string key="page.eyebrow">میلان · ایتالیا</string>
+    <string key="page.alt">رانندگی در میلان</string>
+    <string key="page.blurb">از دومو از کنار لا اسکالا تا قلعه اسفورتسا و آرکو دلا پاچه، به سمت سیتی‌لایف و سن سیرو، پایین تا کانال‌های ناویلی و بنیاد پرادا، بعد از کنار ایستگاه مرکزی تا برج‌های درختی پورتا نووا.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی میلان پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی میلان انتخاب کن، از دومو تا سن سیرو یا کانال‌ها، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۸۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">براویسیمو! استاد رانندگی!</string>
+    <string key="text.rateBad">ای وای، تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! آرام</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن میلان...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">پانتونه! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">جلاتو! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">اسپرسو! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های نارنجی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Fiat Panda</string>
+    <string key="car.0.sub">ماشین کوچک</string>
+    <string key="car.0.pros">سبک و چابک، از لای ترافیک رد می‌شود</string>
+    <string key="car.0.cons">موتور کوچک، در جاده باز کند</string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">تاکسی</string>
+    <string key="car.1.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">ATM minibus</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">۱۴ صندلی برای کرایه بیشتر</string>
+    <string key="car.2.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.3.name">Alfa Romeo Giulia</string>
+    <string key="car.3.sub">سدان اسپرت</string>
+    <string key="car.3.pros">تند و در سرعت بالا پایدار</string>
+    <string key="car.3.cons">وقتی فشارش بدهی پرمصرف است</string>
+    <string key="car.4.name">Ferrari Roma</string>
+    <string key="car.4.sub">ماشین اسپرت</string>
+    <string key="car.4.pros">تند، و در هر پیچی چسبنده</string>
+    <string key="car.4.cons">پرمصرف، و هر تصادف گران‌تر</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">دومو</string>
+    <string key="place.1">لا اسکالا</string>
+    <string key="place.2">قلعه اسفورتسا</string>
+    <string key="place.3">آرکو دلا پاچه</string>
+    <string key="place.4">سیتی‌لایف</string>
+    <string key="place.5">سن سیرو</string>
+    <string key="place.6">ناویلی</string>
+    <string key="place.7">بنیاد پرادا</string>
+    <string key="place.8">ایستگاه مرکزی</string>
+    <string key="place.9">پورتا نووا</string>
+  </city>
+</language>

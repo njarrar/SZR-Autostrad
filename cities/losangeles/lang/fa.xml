@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- losangeles: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">دود و مه</string>
+    <string key="card.tag">دور ۶۱ کیلومتری</string>
+    <string key="card.name">دور لس‌آنجلس</string>
+    <string key="card.text">مرکز شهر، هالیوود و تابلویش، بورلی هیلز، اسکله سانتا مونیکا، فرودگاه LAX و ورزشگاه سوفای. بزرگراه‌های پهن و ترافیک تند.</string>
+    <string key="card.alt">یک شاسی‌بلند سیاه در خیابانی پر از نخل، تابلوی هالیوود روی تپه</string>
+    <string key="text.radio0">سانست بلوار FM</string>
+    <string key="text.radio1">ریتم ساحل غربی</string>
+    <string key="text.radio2">سوینگ هالیوود</string>
+    <string key="page.title">دور لس‌آنجلس</string>
+    <string key="page.name">دور لس‌آنجلس</string>
+    <string key="page.eyebrow">لس‌آنجلس · آمریکا</string>
+    <string key="page.alt">رانندگی در لس‌آنجلس</string>
+    <string key="page.blurb">از تالار دیزنی در مرکز شهر تا هالیوود، تئاتر چینی و تابلوی روی تپه، به غرب از بورلی هیلز تا اسکله سانتا مونیکا، کنار ساحل تا LAX و ورزشگاه سوفای، و برگشت از کنار کولوسئوم تا برج یو‌اس بانک.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی لس‌آنجلس پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی لس‌آنجلس انتخاب کن، از هالیوود تا ساحل یا ورزشگاه، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۱۱۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">عالی! استاد رانندگی!</string>
+    <string key="text.rateBad">ای وای، تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! آرام</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن لس‌آنجلس...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">تاکو! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">اسموتی! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">قهوه سرد! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های نارنجی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Cadillac Escalade</string>
+    <string key="car.0.sub">شاسی‌بلند</string>
+    <string key="car.0.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.0.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.1.name">Toyota Camry</string>
+    <string key="car.1.sub">تاکسی</string>
+    <string key="car.1.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Shuttle van</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">۱۰ صندلی برای کرایه بیشتر</string>
+    <string key="car.2.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.3.name">Ford F-150</string>
+    <string key="car.3.sub">وانت</string>
+    <string key="car.3.pros">محکم و بی‌خیال چاله‌ها</string>
+    <string key="car.3.cons">کند و شل در پیچ‌ها</string>
+    <string key="car.4.name">Chevrolet Corvette</string>
+    <string key="car.4.sub">ماشین اسپرت</string>
+    <string key="car.4.pros">تند، و در هر پیچی چسبنده</string>
+    <string key="car.4.cons">پرمصرف، و هر تصادف گران‌تر</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">تالار کنسرت والت دیزنی</string>
+    <string key="place.1">کپیتول رکوردز</string>
+    <string key="place.2">تئاتر چینی</string>
+    <string key="place.3">تابلوی هالیوود</string>
+    <string key="place.4">بورلی هیلز</string>
+    <string key="place.5">اسکله سانتا مونیکا</string>
+    <string key="place.6">فرودگاه LAX</string>
+    <string key="place.7">ورزشگاه سوفای</string>
+    <string key="place.8">کولوسئوم لس‌آنجلس</string>
+    <string key="place.9">برج یو‌اس بانک</string>
+  </city>
+</language>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- losangeles: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">स्मॉग</string>
+    <string key="card.tag">61 किमी का चक्कर</string>
+    <string key="card.name">लॉस एंजिलिस चक्कर</string>
+    <string key="card.text">डाउनटाउन, हॉलीवुड और उसका बोर्ड, बेवर्ली हिल्स, सांता मोनिका पियर, LAX और सोफ़ाई स्टेडियम। चौड़े हाईवे और तेज़ ट्रैफ़िक।</string>
+    <string key="card.alt">खजूर वाली सड़क पर काली SUV, पहाड़ी पर हॉलीवुड बोर्ड</string>
+    <string key="text.radio0">सनसेट बुलेवार्ड FM</string>
+    <string key="text.radio1">वेस्ट कोस्ट बीट्स</string>
+    <string key="text.radio2">हॉलीवुड स्विंग</string>
+    <string key="page.title">लॉस एंजिलिस चक्कर</string>
+    <string key="page.name">लॉस एंजिलिस चक्कर</string>
+    <string key="page.eyebrow">लॉस एंजिलिस · अमेरिका</string>
+    <string key="page.alt">लॉस एंजिलिस में गाड़ी चलाना</string>
+    <string key="page.blurb">डाउनटाउन के डिज़्नी हॉल से हॉलीवुड, चाइनीज़ थिएटर और पहाड़ी वाले बोर्ड तक, पश्चिम में बेवर्ली हिल्स से सांता मोनिका पियर, तट के साथ LAX और सोफ़ाई स्टेडियम, फिर कोलोसियम के पास से यूएस बैंक टावर वापस।</string>
+    <string key="page.T_MAPNOTE">सड़क लगभग लॉस एंजिलिस की असली जगहों के हिसाब से है। हॉर्न से आगे वाली गाड़ी हट जाती है।</string>
+    <string key="page.T_R1S">लॉस एंजिलिस की जगहों के बीच सफ़र चुनें, हॉलीवुड से समुद्र तट या स्टेडियम तक, और अंत तक पहुँचें।</string>
+    <string key="page.T_R3S">110 किमी/घं से ऊपर कैमरा फ़्लैश करता है। स्पीड ब्रेकर और टक्करें गाड़ी को नुकसान पहुँचाती हैं।</string>
+    <string key="text.bumpSign">आगे ब्रेकर</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">रिकवरी बुलाओ</string>
+    <string key="text.rateTop">शानदार! ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">अरे, और प्रैक्टिस चाहिए</string>
+    <string key="text.bumpHit">ब्रेकर! धीरे</string>
+    <string key="text.bumpOk">ब्रेकर पर आराम से निकले</string>
+    <string key="text.loadCity">लॉस एंजिलिस बन रहा है...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">टाको! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">स्मूदी! तेज़ चलें</string>
+    <string key="text.walkCoffee">आइस्ड कॉफ़ी! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">बस</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और नारंगी बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="car.0.name">Cadillac Escalade</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">मज़बूत, टक्कर का असर नहीं</string>
+    <string key="car.0.cons">भारी और धीरे मुड़ती है</string>
+    <string key="car.1.name">Toyota Camry</string>
+    <string key="car.1.sub">टैक्सी</string>
+    <string key="car.1.pros">संतुलित, और सवारियाँ उठाती है</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Shuttle van</string>
+    <string key="car.2.sub">मिनीबस</string>
+    <string key="car.2.pros">10 सीटें, बड़ा किराया बोनस</string>
+    <string key="car.2.cons">ऊँची और धीरे निकलती है</string>
+    <string key="car.3.name">Ford F-150</string>
+    <string key="car.3.sub">पिकअप</string>
+    <string key="car.3.pros">मज़बूत, गड्ढों की परवाह नहीं</string>
+    <string key="car.3.cons">धीमी और मोड़ों पर ढीली</string>
+    <string key="car.4.name">Chevrolet Corvette</string>
+    <string key="car.4.sub">स्पोर्ट्स कार</string>
+    <string key="car.4.pros">तेज़, और हर मोड़ पर पक्की पकड़</string>
+    <string key="car.4.cons">पेट्रोल ज़्यादा पीती है, और हर टक्कर महँगी</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">खेल की सबसे तेज़ गाड़ी, सड़क से चिपकी रहती है</string>
+    <string key="car.5.cons">नाज़ुक, हर टक्कर भारी पड़ती है</string>
+    <string key="place.0">वॉल्ट डिज़्नी कॉन्सर्ट हॉल</string>
+    <string key="place.1">कैपिटल रिकॉर्ड्स</string>
+    <string key="place.2">चाइनीज़ थिएटर</string>
+    <string key="place.3">हॉलीवुड बोर्ड</string>
+    <string key="place.4">बेवर्ली हिल्स</string>
+    <string key="place.5">सांता मोनिका पियर</string>
+    <string key="place.6">LAX हवाई अड्डा</string>
+    <string key="place.7">सोफ़ाई स्टेडियम</string>
+    <string key="place.8">एलए कोलोसियम</string>
+    <string key="place.9">यूएस बैंक टावर</string>
+  </city>
+</language>

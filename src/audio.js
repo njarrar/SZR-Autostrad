@@ -436,6 +436,12 @@ const SND = (() => {
     // Kenya: benga runs fast on the hi hat, gengetone bounces; South Africa: the amapiano log drum (L) and kwaito's slow house beat
     benga: 'D.TkD.TkD.TkD.Tk', gengetone: 'D..TD.k.D.kTD.k.', amapiano: 'D..L..L.D.kL..L.', kwaito: 'D.k.T.k.D.k.T.kC'
   };
+  // Europe and America: Paris musette and house, Madrid rumba, Italian pop, West Coast hip hop, New York swing
+  Object.assign(RHYTHM, {
+    musette: 'D...k.k.D...k.k.', house: 'D.k.D.kCD.k.D.kC', rumba: 'D..TC.T.D..TC.T.', pop: 'D...C...D.D.C...',
+    boombap: 'D...T..D..D.T...', swing: 'D.k.T.k.D.k.T.k.'
+  });
+  Object.assign(MAQAM, { dorian: [0, 200, 300, 500, 700, 900, 1000], blues: [0, 300, 500, 600, 700, 1000] });
   const radio = (() => {
     let stations = [], cur = -1, timer = null, nextT = 0, step = 0, bar = 0, motif = null, barPhrase = null, chordDeg = 0, rng = Math.random, duckUntil = 0, level = 0, mixG = null;
     function seeded(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -524,6 +530,15 @@ const SND = (() => {
         const bow = noiseSrc(white); const bb = filt('bandpass', f * 4, 4); const bg = gainN(0.03); chain(bow, bb, bg, g);
         g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.07, t + 0.09); g.gain.setValueAtTime(0.07, t + len * 0.8); g.gain.exponentialRampToValueAtTime(0.0001, t + len + 0.12);
         oscs.push(o, vib, bow); len = Math.max(len, 0.35);
+      } else if (kind === 'accordion') {
+        // a Paris accordion: two reeds a little out of tune with each other, and the bellows swelling
+        const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f;
+        const o2 = ac.createOscillator(); o2.type = 'square'; o2.frequency.value = f; o2.detune.value = 14;
+        const trem = ac.createOscillator(); trem.frequency.value = 6.5; const tg = gainN(0.02); trem.connect(tg); tg.connect(g.gain);
+        const bp = filt('bandpass', f * 3, 0.9), lp = filt('lowpass', 3000, 0.7), og = gainN(0.5);
+        o.connect(lp); o2.connect(og); og.connect(bp); bp.connect(g); lp.connect(g);
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.07, t + 0.05); g.gain.setValueAtTime(0.07, t + len * 0.85); g.gain.exponentialRampToValueAtTime(0.0001, t + len + 0.08);
+        oscs.push(o, o2, trem); len = Math.max(len, 0.2);
       } else {
         // a bright synth lead for the dance stations
         const o = ac.createOscillator(); o.type = 'square'; o.frequency.setValueAtTime(f * 0.97, t); o.frequency.setTargetAtTime(f, t, 0.02);

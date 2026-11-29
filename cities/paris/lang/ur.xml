@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- paris: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">پھوار</string>
+    <string key="card.tag">29 کلو میٹر کا چکر</string>
+    <string key="card.name">پیرس چکر</string>
+    <string key="card.text">لوور، شانزے لیزے، آرک دے ٹرائمف، لا ڈیفانس، ایفل ٹاور، نوٹرڈیم اور ساکرے کور۔ ایتوال کے گرد ٹیکسیوں سے بچیں۔</string>
+    <string key="card.alt">دریائے سین کے کنارے پیرس کی گہرے رنگ کی ٹیکسی، پیچھے ایفل ٹاور</string>
+    <string key="text.radio0">ریڈیو موزیٹ</string>
+    <string key="text.radio1">پیرس ہاؤس FM</string>
+    <string key="text.radio2">لیفٹ بینک جاز</string>
+    <string key="page.title">پیرس چکر</string>
+    <string key="page.name">پیرس چکر</string>
+    <string key="page.eyebrow">پیرس · فرانس</string>
+    <string key="page.alt">پیرس میں ڈرائیونگ</string>
+    <string key="page.blurb">لوور سے شانزے لیزے پر اوپر اور آرک دے ٹرائمف کے گرد، لا ڈیفانس کے ٹاوروں تک، پھر ایفل ٹاور، انویلید اور نوٹرڈیم کے پاس سے واپس، پھر مونمارتر کی چڑھائی اور اوپیرا تک اترائی۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً پیرس کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">پیرس کے مقامات کے درمیان سفر چنیں، لوور سے ایفل ٹاور یا ساکرے کور تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">80 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">آگے بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ریکوری بلاؤ</string>
+    <string key="text.rateTop">ماگنیفیک! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">بس ٹھیک، اور مشق چاہیے</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">پیرس بن رہا ہے...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">کروسان! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">لیموں پانی! تیز چلیں</string>
+    <string key="text.walkCoffee">کافی! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بس</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور نیلے نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Peugeot 208</string>
+    <string key="car.0.sub">چھوٹی گاڑی</string>
+    <string key="car.0.pros">ہلکی اور پھرتیلی، ٹریفک میں سے نکل جاتی ہے</string>
+    <string key="car.0.cons">چھوٹا انجن، کھلی سڑک پر سست</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">ٹیکسی</string>
+    <string key="car.1.pros">متوازن، اور سواریاں اٹھاتی ہے</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Renault Trafic</string>
+    <string key="car.2.sub">منی بس</string>
+    <string key="car.2.pros">۸ سیٹیں، بڑا کرایہ بونس</string>
+    <string key="car.2.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.3.name">Peugeot 3008</string>
+    <string key="car.3.sub">SUV</string>
+    <string key="car.3.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.3.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.4.name">Alpine A110</string>
+    <string key="car.4.sub">اسپورٹس کار</string>
+    <string key="car.4.pros">تیز، اور ہر موڑ پر پکی گرفت</string>
+    <string key="car.4.cons">پیٹرول زیادہ پیتی ہے، اور ہر ٹکر مہنگی</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">لوور</string>
+    <string key="place.1">آرک دے ٹرائمف</string>
+    <string key="place.2">لا ڈیفانس</string>
+    <string key="place.3">ایفل ٹاور</string>
+    <string key="place.4">انویلید</string>
+    <string key="place.5">مونپارناس ٹاور</string>
+    <string key="place.6">نوٹرڈیم</string>
+    <string key="place.7">باستیل</string>
+    <string key="place.8">ساکرے کور</string>
+    <string key="place.9">اوپیرا گارنیئے</string>
+  </city>
+</language>

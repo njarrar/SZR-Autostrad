@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- madrid: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">گرما و غبار</string>
+    <string key="card.tag">دور ۲۴ کیلومتری</string>
+    <string key="card.name">دور مادرید</string>
+    <string key="card.text">کاخ سلطنتی، پوئرتا دل سول، سیبلس، پارک رتیرو، آتوچا، برنابئو و چهار برج. حواست به تاکسی‌های سفید باشد.</string>
+    <string key="card.alt">یک تاکسی سفید مادریدی با نوار قرمز در سیبلس، کاخ پشت سرش</string>
+    <string key="text.radio0">رادیو رومبا</string>
+    <string key="text.radio1">لوس ۴۰ گران ویا</string>
+    <string key="text.radio2">کانته خوندو FM</string>
+    <string key="page.title">دور مادرید</string>
+    <string key="page.name">دور مادرید</string>
+    <string key="page.eyebrow">مادرید · اسپانیا</string>
+    <string key="page.alt">رانندگی در مادرید</string>
+    <string key="page.blurb">از کاخ سلطنتی از راه پوئرتا دل سول تا سیبلس و دروازه آلکالا، از کنار رتیرو تا آتوچا، روی کمربندی M-30 تا چهار برج، بعد پایین کاستیانا از کنار برنابئو و برگشت به میدان اسپانیا.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی مادرید پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی مادرید انتخاب کن، از کاخ سلطنتی تا رتیرو یا برنابئو، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۸۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">اوله! استاد رانندگی!</string>
+    <string key="text.rateBad">ای وای، تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! آرام</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن مادرید...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">چوروس! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">اورچاتا! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">شیرقهوه! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های نارنجی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">SEAT Ibiza</string>
+    <string key="car.0.sub">ماشین کوچک</string>
+    <string key="car.0.pros">سبک و چابک، از لای ترافیک رد می‌شود</string>
+    <string key="car.0.cons">موتور کوچک، در جاده باز کند</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">تاکسی</string>
+    <string key="car.1.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">EMT minibus</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">۱۴ صندلی برای کرایه بیشتر</string>
+    <string key="car.2.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.3.name">SEAT Ateca</string>
+    <string key="car.3.sub">شاسی‌بلند</string>
+    <string key="car.3.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.3.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.4.name">Cupra León</string>
+    <string key="car.4.sub">سدان اسپرت</string>
+    <string key="car.4.pros">تند و در سرعت بالا پایدار</string>
+    <string key="car.4.cons">وقتی فشارش بدهی پرمصرف است</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">کاخ سلطنتی</string>
+    <string key="place.1">پوئرتا دل سول</string>
+    <string key="place.2">سیبلس</string>
+    <string key="place.3">دروازه آلکالا</string>
+    <string key="place.4">پارک رتیرو</string>
+    <string key="place.5">آتوچا</string>
+    <string key="place.6">چهار برج</string>
+    <string key="place.7">میدان کاستیا</string>
+    <string key="place.8">سانتیاگو برنابئو</string>
+    <string key="place.9">میدان اسپانیا</string>
+  </city>
+</language>

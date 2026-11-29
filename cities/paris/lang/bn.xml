@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- paris: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">গুঁড়ি বৃষ্টি</string>
+    <string key="card.tag">29 কিমির চক্কর</string>
+    <string key="card.name">প্যারিস চক্কর</string>
+    <string key="card.text">লুভ্র, শঁজেলিজে, আর্ক দ্য ত্রিয়ম্ফ, লা দেফঁস, আইফেল টাওয়ার, নোত্র দাম আর সাক্রে কর। এতোয়ালের চারপাশে ট্যাক্সি থেকে সাবধান।</string>
+    <string key="card.alt">সেন নদীর পাশে প্যারিসের একটা গাঢ় ট্যাক্সি, পেছনে আইফেল টাওয়ার</string>
+    <string key="text.radio0">রেডিও মুজেট</string>
+    <string key="text.radio1">প্যারিস হাউস FM</string>
+    <string key="text.radio2">লেফট ব্যাংক জ্যাজ</string>
+    <string key="page.title">প্যারিস চক্কর</string>
+    <string key="page.name">প্যারিস চক্কর</string>
+    <string key="page.eyebrow">প্যারিস · ফ্রান্স</string>
+    <string key="page.alt">প্যারিসে গাড়ি চালানো</string>
+    <string key="page.blurb">লুভ্র থেকে শঁজেলিজে ধরে উঠে আর্ক দ্য ত্রিয়ম্ফ ঘুরে, লা দেফঁসের টাওয়ার পর্যন্ত, আইফেল টাওয়ার, অ্যাঁভালিদ আর নোত্র দামের পাশ দিয়ে ফিরে, তারপর মোঁমার্ত্রে উঠে অপেরায় নামা।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি প্যারিসের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">প্যারিসের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, লুভ্র থেকে আইফেল টাওয়ার বা সাক্রে কর পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">80 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign">সামনে ব্রেকার</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রিকভারি ডাকুন</string>
+    <string key="text.rateTop">মানিফিক! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">চলে, তবে আরও অনুশীলন দরকার</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.bumpOk">ব্রেকারের ওপর দিয়ে আরামে গেলেন</string>
+    <string key="text.loadCity">প্যারিস তৈরি হচ্ছে...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">ক্রোয়াসাঁ! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">লেবুর শরবত! দ্রুত হাঁটুন</string>
+    <string key="text.walkCoffee">কফি! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">বাস</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর নীল বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Peugeot 208</string>
+    <string key="car.0.sub">ছোট গাড়ি</string>
+    <string key="car.0.pros">হালকা আর চটপটে, যানজটের ফাঁক গলে যায়</string>
+    <string key="car.0.cons">ছোট ইঞ্জিন, খোলা রাস্তায় ধীর</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">ট্যাক্সি</string>
+    <string key="car.1.pros">ভারসাম্যপূর্ণ, যাত্রীও তোলে</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Renault Trafic</string>
+    <string key="car.2.sub">মিনিবাস</string>
+    <string key="car.2.pros">৮টা সিট, বড় ভাড়ার বোনাস</string>
+    <string key="car.2.cons">উঁচু আর ফাঁক গলতে ধীর</string>
+    <string key="car.3.name">Peugeot 3008</string>
+    <string key="car.3.sub">SUV</string>
+    <string key="car.3.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.3.cons">ভারী আর ধীরে ঘোরে</string>
+    <string key="car.4.name">Alpine A110</string>
+    <string key="car.4.sub">স্পোর্টস কার</string>
+    <string key="car.4.pros">দ্রুত, প্রতিটা বাঁকে ভালো গ্রিপ</string>
+    <string key="car.4.cons">তেল বেশি খায়, প্রতিটা ধাক্কায় খরচ বেশি</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">লুভ্র</string>
+    <string key="place.1">আর্ক দ্য ত্রিয়ম্ফ</string>
+    <string key="place.2">লা দেফঁস</string>
+    <string key="place.3">আইফেল টাওয়ার</string>
+    <string key="place.4">অ্যাঁভালিদ</string>
+    <string key="place.5">মোঁপার্নাস টাওয়ার</string>
+    <string key="place.6">নোত্র দাম</string>
+    <string key="place.7">বাস্তিল</string>
+    <string key="place.8">সাক্রে কর</string>
+    <string key="place.9">অপেরা গার্নিয়ে</string>
+  </city>
+</language>

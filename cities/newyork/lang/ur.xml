@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- newyork: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">بارش</string>
+    <string key="card.tag">21 کلو میٹر کا چکر</string>
+    <string key="card.name">نیو یارک چکر</string>
+    <string key="card.text">ون ورلڈ ٹریڈ، ٹائمز اسکوائر، سینٹرل پارک، ایمپائر اسٹیٹ اور کرائسلر، اقوام متحدہ، بروکلین پل اور مجسمہ آزادی۔ ہر طرف پیلی ٹیکسیاں۔</string>
+    <string key="card.alt">مین ہیٹن کی سڑک پر پیلی ٹیکسی، سامنے ایمپائر اسٹیٹ</string>
+    <string key="text.radio0">براڈوے FM</string>
+    <string key="text.radio1">برونکس بیٹس</string>
+    <string key="text.radio2">ہارلم جاز</string>
+    <string key="page.title">نیو یارک چکر</string>
+    <string key="page.name">نیو یارک چکر</string>
+    <string key="page.eyebrow">نیو یارک · امریکا</string>
+    <string key="page.alt">نیو یارک میں ڈرائیونگ</string>
+    <string key="page.blurb">ون ورلڈ ٹریڈ سے ویسٹ سائیڈ پر ہڈسن یارڈز اور سینٹرل پارک تک، ٹائمز اسکوائر سے ایمپائر اسٹیٹ اور کرائسلر کے پاس سے اقوام متحدہ، پھر ایسٹ ریور کے ساتھ بروکلین پل، وال اسٹریٹ اور مجسمہ آزادی کا نظارہ۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً نیو یارک کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">نیو یارک کے مقامات کے درمیان سفر چنیں، ٹائمز اسکوائر سے سینٹرل پارک یا وال اسٹریٹ تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">80 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">آگے بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ریکوری بلاؤ</string>
+    <string key="text.rateTop">کمال! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">اوہو، اور مشق چاہیے</string>
+    <string key="text.bumpHit">گڑھا! آہستہ</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">نیو یارک بن رہا ہے...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">پیزا کا ٹکڑا! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">پریٹزل! تیز چلیں</string>
+    <string key="text.walkCoffee">بیگل اور کافی! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بس</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور نارنجی نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Toyota Camry</string>
+    <string key="car.0.sub">ٹیکسی</string>
+    <string key="car.0.pros">متوازن، اور سواریاں اٹھاتی ہے</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Lincoln Navigator</string>
+    <string key="car.1.sub">SUV</string>
+    <string key="car.1.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.1.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.2.name">Ford Transit</string>
+    <string key="car.2.sub">منی بس</string>
+    <string key="car.2.pros">۱۰ سیٹیں، بڑا کرایہ بونس</string>
+    <string key="car.2.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.3.name">Ford Crown Victoria</string>
+    <string key="car.3.sub">سیڈان</string>
+    <string key="car.3.pros">سگنل سے تیز نکلتی ہے اور آسانی سے لین بدلتی ہے</string>
+    <string key="car.3.cons">ٹکر میں کمزور</string>
+    <string key="car.4.name">Ram 1500</string>
+    <string key="car.4.sub">پک اپ</string>
+    <string key="car.4.pros">مضبوط، گڑھوں کی پروا نہیں</string>
+    <string key="car.4.cons">سست اور موڑوں پر ڈھیلی</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">ون ورلڈ ٹریڈ سینٹر</string>
+    <string key="place.1">ہڈسن یارڈز</string>
+    <string key="place.2">سینٹرل پارک</string>
+    <string key="place.3">ٹائمز اسکوائر</string>
+    <string key="place.4">ایمپائر اسٹیٹ بلڈنگ</string>
+    <string key="place.5">کرائسلر بلڈنگ</string>
+    <string key="place.6">اقوام متحدہ</string>
+    <string key="place.7">بروکلین پل</string>
+    <string key="place.8">وال اسٹریٹ</string>
+    <string key="place.9">مجسمہ آزادی</string>
+  </city>
+</language>
