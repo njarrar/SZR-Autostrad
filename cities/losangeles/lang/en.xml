@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- losangeles: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Smog</string>
+    <string key="card.tag">61 KM LOOP</string>
+    <string key="card.name">LA Freeway Loop</string>
+    <string key="card.text">Downtown, Hollywood and its sign, Beverly Hills, the Santa Monica Pier, LAX and SoFi Stadium. Wide freeways and fast traffic.</string>
+    <string key="card.alt">A black SUV on the freeway into downtown Los Angeles, its towers ahead</string>
+    <string key="text.radio0">Sunset Boulevard FM</string>
+    <string key="text.radio1">West Coast Beats</string>
+    <string key="text.radio2">Hollywood Swing</string>
+    <string key="page.title">LA Freeway Loop</string>
+    <string key="page.name">LA Freeway Loop</string>
+    <string key="page.eyebrow">Los Angeles · USA</string>
+    <string key="page.alt">Driving through Los Angeles</string>
+    <string key="page.blurb">From Disney Hall downtown up to Hollywood, the Chinese Theatre and the sign on the hill, west through Beverly Hills to the Santa Monica Pier, down the coast to LAX and SoFi Stadium, then back past the Coliseum to the US Bank Tower.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Los Angeles. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between LA landmarks, from Hollywood to the beach to the stadium, and reach the end.</string>
+    <string key="page.T_R3S">Cameras flash above 110 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.bumpSign">SPEED BUMPS</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.rateTop">Awesome! Driving master!</string>
+    <string key="text.rateBad">Dude, you need more practice</string>
+    <string key="text.bumpHit">Bump! Easy, dude</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.loadCity">Building Los Angeles...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">Taco! One bump forgiven</string>
+    <string key="text.walkLemon">Smoothie! Walking faster</string>
+    <string key="text.walkCoffee">Iced coffee! Everyone makes way</string>
+    <string key="text.kidsBus">Bus</string>
+    <string key="tour.7.body">The white dot is you and the orange dots are landmarks. Your destination shows bigger.</string>
+    <string key="text.mabrook">Congrats! +100</string>
+    <string key="car.0.name">Cadillac Escalade</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">Strong and shrugs off crashes</string>
+    <string key="car.0.cons">Heavy and slow to turn</string>
+    <string key="car.1.name">Toyota Camry</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Even all round, and picks up fares</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Shuttle van</string>
+    <string key="car.2.sub">Minibus</string>
+    <string key="car.2.pros">10 seats for bigger fare bonuses</string>
+    <string key="car.2.cons">Tall and slow to weave</string>
+    <string key="car.3.name">Ford F-150</string>
+    <string key="car.3.sub">Pickup</string>
+    <string key="car.3.pros">Tough and laughs at potholes</string>
+    <string key="car.3.cons">Slow and loose in curves</string>
+    <string key="car.4.name">Chevrolet Corvette</string>
+    <string key="car.4.sub">Sports car</string>
+    <string key="car.4.pros">Fast, and grips in every corner</string>
+    <string key="car.4.cons">Thirsty, and every crash costs more</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+    <string key="place.0">Walt Disney Concert Hall</string>
+    <string key="place.1">Capitol Records</string>
+    <string key="place.2">Chinese Theatre</string>
+    <string key="place.3">Hollywood Sign</string>
+    <string key="place.4">Beverly Hills</string>
+    <string key="place.5">Santa Monica Pier</string>
+    <string key="place.6">LAX</string>
+    <string key="place.7">SoFi Stadium</string>
+    <string key="place.8">LA Coliseum</string>
+    <string key="place.9">US Bank Tower</string>
+  </city>
+</language>

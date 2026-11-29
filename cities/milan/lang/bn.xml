@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- milan: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">কুয়াশা</string>
+    <string key="card.tag">22 কিমির চক্কর</string>
+    <string key="card.name">মিলান চক্কর</string>
+    <string key="card.text">দুয়োমো, লা স্কালা, দুর্গ, নাভিলি খাল, সান সিরো আর পোর্তা নুয়োভার গাছওয়ালা টাওয়ার। সবখানে ট্রাম আর ফিয়াট।</string>
+    <string key="card.alt">মিলানের সাদা দুয়োমোর সামনে লাল ফেরারি</string>
+    <string key="text.radio0">রেডিও পিয়াৎসা</string>
+    <string key="text.radio1">মিলানো ডিস্কো</string>
+    <string key="text.radio2">অপেরা FM</string>
+    <string key="page.title">মিলান চক্কর</string>
+    <string key="page.name">মিলান চক্কর</string>
+    <string key="page.eyebrow">মিলান · ইতালি</string>
+    <string key="page.alt">মিলানে গাড়ি চালানো</string>
+    <string key="page.blurb">দুয়োমো থেকে লা স্কালার পাশ দিয়ে স্ফোর্তসা দুর্গ আর আর্কো দেল্লা পাচে, সিটিলাইফ আর সান সিরোর দিকে, নাভিলি খাল আর ফোন্দাৎসিওনে প্রাদা, তারপর সেন্ট্রাল স্টেশন হয়ে পোর্তা নুয়োভার গাছওয়ালা টাওয়ার।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি মিলানের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">মিলানের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, দুয়োমো থেকে সান সিরো বা খাল পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">80 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign">সামনে ব্রেকার</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রিকভারি ডাকুন</string>
+    <string key="text.rateTop">ব্রাভিসিমো! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">হায়, আরও অনুশীলন দরকার</string>
+    <string key="text.bumpHit">ব্রেকার! আস্তে</string>
+    <string key="text.bumpOk">ব্রেকারের ওপর দিয়ে আরামে গেলেন</string>
+    <string key="text.loadCity">মিলান তৈরি হচ্ছে...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">পানেত্তোনে! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">জেলাতো! দ্রুত হাঁটুন</string>
+    <string key="text.walkCoffee">এসপ্রেসো! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">বাস</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর কমলা বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Fiat Panda</string>
+    <string key="car.0.sub">ছোট গাড়ি</string>
+    <string key="car.0.pros">হালকা আর চটপটে, যানজটের ফাঁক গলে যায়</string>
+    <string key="car.0.cons">ছোট ইঞ্জিন, খোলা রাস্তায় ধীর</string>
+    <string key="car.1.name">Toyota Prius</string>
+    <string key="car.1.sub">ট্যাক্সি</string>
+    <string key="car.1.pros">ভারসাম্যপূর্ণ, যাত্রীও তোলে</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">ATM minibus</string>
+    <string key="car.2.sub">মিনিবাস</string>
+    <string key="car.2.pros">১৪টা সিট, বড় ভাড়ার বোনাস</string>
+    <string key="car.2.cons">উঁচু আর ফাঁক গলতে ধীর</string>
+    <string key="car.3.name">Alfa Romeo Giulia</string>
+    <string key="car.3.sub">স্পোর্টস সেডান</string>
+    <string key="car.3.pros">দ্রুত আর গতিতে স্থির</string>
+    <string key="car.3.cons">জোরে চালালে তেল বেশি খায়</string>
+    <string key="car.4.name">Ferrari Roma</string>
+    <string key="car.4.sub">স্পোর্টস কার</string>
+    <string key="car.4.pros">দ্রুত, প্রতিটা বাঁকে ভালো গ্রিপ</string>
+    <string key="car.4.cons">তেল বেশি খায়, প্রতিটা ধাক্কায় খরচ বেশি</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">দুয়োমো</string>
+    <string key="place.1">লা স্কালা</string>
+    <string key="place.2">স্ফোর্তসা দুর্গ</string>
+    <string key="place.3">আর্কো দেল্লা পাচে</string>
+    <string key="place.4">সিটিলাইফ</string>
+    <string key="place.5">সান সিরো</string>
+    <string key="place.6">নাভিলি</string>
+    <string key="place.7">ফোন্দাৎসিওনে প্রাদা</string>
+    <string key="place.8">সেন্ট্রাল স্টেশন</string>
+    <string key="place.9">পোর্তা নুয়োভা</string>
+  </city>
+</language>

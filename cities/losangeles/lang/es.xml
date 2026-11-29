@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- losangeles: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Esmog</string>
+    <string key="card.tag">VUELTA DE 61 KM</string>
+    <string key="card.name">Vuelta por Los Ángeles</string>
+    <string key="card.text">El centro, Hollywood y su letrero, Beverly Hills, el muelle de Santa Mónica, LAX y el SoFi Stadium. Autopistas anchas y tráfico rápido.</string>
+    <string key="card.alt">Una camioneta negra en la autopista hacia el centro de Los Ángeles, con las torres al frente</string>
+    <string key="text.radio0">Sunset Boulevard FM</string>
+    <string key="text.radio1">Ritmos de la Costa Oeste</string>
+    <string key="text.radio2">Swing de Hollywood</string>
+    <string key="page.title">Vuelta por Los Ángeles</string>
+    <string key="page.name">Vuelta por Los Ángeles</string>
+    <string key="page.eyebrow">Los Ángeles · EE. UU.</string>
+    <string key="page.alt">Manejando por Los Ángeles</string>
+    <string key="page.blurb">Del Disney Hall en el centro hasta Hollywood, el Teatro Chino y el letrero en la colina, al oeste por Beverly Hills hasta el muelle de Santa Mónica, por la costa hasta LAX y el SoFi Stadium, y de vuelta por el Coliseo hasta la US Bank Tower.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Los Ángeles. El claxon hace que el carro de adelante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Los Ángeles, de Hollywood a la playa o al estadio, y llega al final.</string>
+    <string key="page.T_R3S">Los radares saltan por encima de 110 km/h. Los topes y los choques dañan el carro.</string>
+    <string key="text.bumpSign">TOPES</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Increíble! ¡Un crack al volante!</string>
+    <string key="text.rateBad">Uy, te hace falta práctica</string>
+    <string key="text.bumpHit">¡Tope! Despacio</string>
+    <string key="text.bumpOk">Pasaste el tope suave</string>
+    <string key="text.loadCity">Armando Los Ángeles...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">¡Taco! Te perdonan un choque</string>
+    <string key="text.walkLemon">¡Licuado! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Café helado! Todos te abren paso</string>
+    <string key="text.kidsBus">Autobús</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos naranjas son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="car.0.name">Cadillac Escalade</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.0.cons">Pesado y lento al doblar</string>
+    <string key="car.1.name">Toyota Camry</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Parejo en todo, y recoge pasajeros</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Van de traslado</string>
+    <string key="car.2.sub">Microbús</string>
+    <string key="car.2.pros">10 asientos para pasajes más grandes</string>
+    <string key="car.2.cons">Alto y lento para colarse</string>
+    <string key="car.3.name">Ford F-150</string>
+    <string key="car.3.sub">Camioneta</string>
+    <string key="car.3.pros">Dura y se ríe de los baches</string>
+    <string key="car.3.cons">Lenta y suelta en las curvas</string>
+    <string key="car.4.name">Chevrolet Corvette</string>
+    <string key="car.4.sub">Deportivo</string>
+    <string key="car.4.pros">Rápido, y agarra en cada curva</string>
+    <string key="car.4.cons">Gasta mucho, y cada choque cuesta más</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Walt Disney Concert Hall</string>
+    <string key="place.1">Capitol Records</string>
+    <string key="place.2">Teatro Chino</string>
+    <string key="place.3">Letrero de Hollywood</string>
+    <string key="place.4">Beverly Hills</string>
+    <string key="place.5">Muelle de Santa Mónica</string>
+    <string key="place.6">LAX</string>
+    <string key="place.7">SoFi Stadium</string>
+    <string key="place.8">Coliseo de LA</string>
+    <string key="place.9">US Bank Tower</string>
+  </city>
+</language>

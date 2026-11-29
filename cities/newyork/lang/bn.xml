@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- newyork: names, places, cars, tour and card text. A key here wins over the same key in lang/bn.xml. -->
+<language code="bn" name="বাংলা" dir="ltr">
+  <city>
+    <string key="page.T_WXON">বৃষ্টি</string>
+    <string key="card.tag">21 কিমির চক্কর</string>
+    <string key="card.name">নিউ ইয়র্ক চক্কর</string>
+    <string key="card.text">ওয়ান ওয়ার্ল্ড ট্রেড, টাইমস স্কয়ার, সেন্ট্রাল পার্ক, এম্পায়ার স্টেট আর ক্রাইসলার, জাতিসংঘ, ব্রুকলিন ব্রিজ আর স্ট্যাচু অফ লিবার্টি। সবখানে হলুদ ক্যাব।</string>
+    <string key="card.alt">ম্যানহাটনের রাস্তায় হলুদ ক্যাব, টাইমস স্কয়ারের উজ্জ্বল পর্দার পাশে</string>
+    <string key="text.radio0">ব্রডওয়ে FM</string>
+    <string key="text.radio1">ব্রংক্স বিটস</string>
+    <string key="text.radio2">হারলেম জ্যাজ</string>
+    <string key="page.title">নিউ ইয়র্ক চক্কর</string>
+    <string key="page.name">নিউ ইয়র্ক চক্কর</string>
+    <string key="page.eyebrow">নিউ ইয়র্ক · আমেরিকা</string>
+    <string key="page.alt">নিউ ইয়র্কে গাড়ি চালানো</string>
+    <string key="page.blurb">ওয়ান ওয়ার্ল্ড ট্রেড থেকে ওয়েস্ট সাইড ধরে হাডসন ইয়ার্ডস আর সেন্ট্রাল পার্ক, টাইমস স্কয়ার হয়ে এম্পায়ার স্টেট আর ক্রাইসলারের পাশ দিয়ে জাতিসংঘ, তারপর ইস্ট রিভার ধরে ব্রুকলিন ব্রিজ, ওয়াল স্ট্রিট আর স্ট্যাচু অফ লিবার্টির দৃশ্য।</string>
+    <string key="page.T_MAPNOTE">রাস্তা মোটামুটি নিউ ইয়র্কের আসল জায়গা মেনে চলে। হর্ন দিলে সামনের গাড়ি সরে যায়।</string>
+    <string key="page.T_R1S">নিউ ইয়র্কের দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, টাইমস স্কয়ার থেকে সেন্ট্রাল পার্ক বা ওয়াল স্ট্রিট পর্যন্ত, আর শেষে পৌঁছান।</string>
+    <string key="page.T_R3S">80 কিমি/ঘ-এর বেশি হলে ক্যামেরা ফ্ল্যাশ করে। স্পিড ব্রেকার আর ধাক্কায় গাড়ির ক্ষতি হয়।</string>
+    <string key="text.bumpSign">সামনে ব্রেকার</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">রিকভারি ডাকুন</string>
+    <string key="text.rateTop">দারুণ! ড্রাইভিংয়ের ওস্তাদ!</string>
+    <string key="text.rateBad">হায়, আরও অনুশীলন দরকার</string>
+    <string key="text.bumpHit">গর্ত! আস্তে</string>
+    <string key="text.bumpOk">ব্রেকারের ওপর দিয়ে আরামে গেলেন</string>
+    <string key="text.loadCity">নিউ ইয়র্ক তৈরি হচ্ছে...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">পিৎজার টুকরো! একটা ধাক্কা মাফ</string>
+    <string key="text.walkLemon">প্রেটজেল! দ্রুত হাঁটুন</string>
+    <string key="text.walkCoffee">বেগেল আর কফি! সবাই পথ ছেড়ে দেয়</string>
+    <string key="text.kidsBus">বাস</string>
+    <string key="tour.7.body">সাদা বিন্দুটা আপনি আর কমলা বিন্দুগুলো দর্শনীয় জায়গা। আপনার গন্তব্য বড় দেখায়।</string>
+    <string key="car.0.name">Toyota Camry</string>
+    <string key="car.0.sub">ট্যাক্সি</string>
+    <string key="car.0.pros">ভারসাম্যপূর্ণ, যাত্রীও তোলে</string>
+    <string key="car.0.cons"></string>
+    <string key="car.1.name">Lincoln Navigator</string>
+    <string key="car.1.sub">SUV</string>
+    <string key="car.1.pros">শক্তিশালী, ধাক্কা গায়ে লাগে না</string>
+    <string key="car.1.cons">ভারী আর ধীরে ঘোরে</string>
+    <string key="car.2.name">Ford Transit</string>
+    <string key="car.2.sub">মিনিবাস</string>
+    <string key="car.2.pros">১০টা সিট, বড় ভাড়ার বোনাস</string>
+    <string key="car.2.cons">উঁচু আর ফাঁক গলতে ধীর</string>
+    <string key="car.3.name">Ford Crown Victoria</string>
+    <string key="car.3.sub">সেডান</string>
+    <string key="car.3.pros">সিগনাল থেকে দ্রুত ছোটে, সহজে ফাঁক গলে</string>
+    <string key="car.3.cons">ধাক্কায় দুর্বল</string>
+    <string key="car.4.name">Ram 1500</string>
+    <string key="car.4.sub">পিকআপ</string>
+    <string key="car.4.pros">মজবুত, গর্তের পরোয়া করে না</string>
+    <string key="car.4.cons">ধীর আর বাঁকে ঢিলা</string>
+    <string key="car.5.name">ফর্মুলা 1 গাড়ি</string>
+    <string key="car.5.sub">রেস কার</string>
+    <string key="car.5.pros">খেলার সবচেয়ে দ্রুত গাড়ি, রাস্তায় আঠার মতো লেগে থাকে</string>
+    <string key="car.5.cons">ভঙ্গুর, প্রতিটা ধাক্কায় কষ্ট পায়</string>
+    <string key="place.0">ওয়ান ওয়ার্ল্ড ট্রেড সেন্টার</string>
+    <string key="place.1">হাডসন ইয়ার্ডস</string>
+    <string key="place.2">সেন্ট্রাল পার্ক</string>
+    <string key="place.3">টাইমস স্কয়ার</string>
+    <string key="place.4">এম্পায়ার স্টেট বিল্ডিং</string>
+    <string key="place.5">ক্রাইসলার বিল্ডিং</string>
+    <string key="place.6">জাতিসংঘ</string>
+    <string key="place.7">ব্রুকলিন ব্রিজ</string>
+    <string key="place.8">ওয়াল স্ট্রিট</string>
+    <string key="place.9">স্ট্যাচু অফ লিবার্টি</string>
+  </city>
+</language>

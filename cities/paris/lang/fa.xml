@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- paris: names, places, cars, tour and card text. A key here wins over the same key in lang/fa.xml. -->
+<language code="fa" name="فارسی" dir="rtl">
+  <city>
+    <string key="page.T_WXON">نم‌نم باران</string>
+    <string key="card.tag">دور ۲۹ کیلومتری</string>
+    <string key="card.name">دور پاریس</string>
+    <string key="card.text">لوور، شانزه‌لیزه، طاق پیروزی، لا دفانس، برج ایفل، نوتردام و ساکره‌کور. حواست به تاکسی‌های دور میدان اتوال باشد.</string>
+    <string key="card.alt">یک تاکسی تیره‌رنگ پاریسی در جاده کنار پایه‌های برج ایفل</string>
+    <string key="text.radio0">رادیو موزت</string>
+    <string key="text.radio1">پاریس هاوس FM</string>
+    <string key="text.radio2">جاز ساحل چپ</string>
+    <string key="page.title">دور پاریس</string>
+    <string key="page.name">دور پاریس</string>
+    <string key="page.eyebrow">پاریس · فرانسه</string>
+    <string key="page.alt">رانندگی در پاریس</string>
+    <string key="page.blurb">از لوور بالای شانزه‌لیزه و دور طاق پیروزی، تا برج‌های لا دفانس، برگشت از کنار برج ایفل، انولید و نوتردام، بعد بالا به مونمارتر و پایین تا اپرا.</string>
+    <string key="page.T_MAPNOTE">جاده تقریباً از جاهای واقعی پاریس پیروی می‌کند. بوق ماشین جلویی را کنار می‌برد.</string>
+    <string key="page.T_R1S">یک مسیر بین جاهای دیدنی پاریس انتخاب کن، از لوور تا برج ایفل یا ساکره‌کور، و به پایان برسان.</string>
+    <string key="page.T_R3S">دوربین‌ها بالای ۸۰ کیلومتر بر ساعت عکس می‌گیرند. سرعت‌گیرها و تصادف‌ها به ماشین آسیب می‌زنند.</string>
+    <string key="text.bumpSign">سرعت‌گیر در پیش</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">به امداد زنگ بزن</string>
+    <string key="text.rateTop">مانیفیک! استاد رانندگی!</string>
+    <string key="text.rateBad">بد نبود، ولی تمرین بیشتری لازم داری</string>
+    <string key="text.bumpHit">سرعت‌گیر! آرام</string>
+    <string key="text.bumpOk">نرم از سرعت‌گیر رد شدی</string>
+    <string key="text.loadCity">در حال ساختن پاریس...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">کروسان! یک برخورد بخشیده شد</string>
+    <string key="text.walkLemon">لیموناد! تندتر راه می‌روی</string>
+    <string key="text.walkCoffee">قهوه! همه راه باز می‌کنند</string>
+    <string key="text.kidsBus">اتوبوس</string>
+    <string key="tour.7.body">نقطه سفید تویی و نقطه‌های آبی جاهای دیدنی. مقصدت بزرگ‌تر دیده می‌شود.</string>
+    <string key="car.0.name">Peugeot 208</string>
+    <string key="car.0.sub">ماشین کوچک</string>
+    <string key="car.0.pros">سبک و چابک، از لای ترافیک رد می‌شود</string>
+    <string key="car.0.cons">موتور کوچک، در جاده باز کند</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">تاکسی</string>
+    <string key="car.1.pros">متعادل و مسافر سوار می‌کند</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Renault Trafic</string>
+    <string key="car.2.sub">مینی‌بوس</string>
+    <string key="car.2.pros">۸ صندلی برای کرایه بیشتر</string>
+    <string key="car.2.cons">بلند و کند برای لایی کشیدن</string>
+    <string key="car.3.name">Peugeot 3008</string>
+    <string key="car.3.sub">شاسی‌بلند</string>
+    <string key="car.3.pros">قوی و بی‌اعتنا به تصادف</string>
+    <string key="car.3.cons">سنگین و کند در پیچیدن</string>
+    <string key="car.4.name">Alpine A110</string>
+    <string key="car.4.sub">ماشین اسپرت</string>
+    <string key="car.4.pros">تند، و در هر پیچی چسبنده</string>
+    <string key="car.4.cons">پرمصرف، و هر تصادف گران‌تر</string>
+    <string key="car.5.name">ماشین فرمول ۱</string>
+    <string key="car.5.sub">ماشین مسابقه</string>
+    <string key="car.5.pros">تندترین ماشین بازی، مثل چسب به جاده می‌چسبد</string>
+    <string key="car.5.cons">شکننده، هر تصادفی آسیب می‌زند</string>
+    <string key="place.0">لوور</string>
+    <string key="place.1">طاق پیروزی</string>
+    <string key="place.2">لا دفانس</string>
+    <string key="place.3">برج ایفل</string>
+    <string key="place.4">انولید</string>
+    <string key="place.5">برج مونپارناس</string>
+    <string key="place.6">نوتردام</string>
+    <string key="place.7">باستیل</string>
+    <string key="place.8">ساکره‌کور</string>
+    <string key="place.9">اپرای گارنیه</string>
+  </city>
+</language>

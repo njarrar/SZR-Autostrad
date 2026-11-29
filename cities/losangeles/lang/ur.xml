@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- losangeles: names, places, cars, tour and card text. A key here wins over the same key in lang/ur.xml. -->
+<language code="ur" name="اردو" dir="rtl">
+  <city>
+    <string key="page.T_WXON">سموگ</string>
+    <string key="card.tag">61 کلو میٹر کا چکر</string>
+    <string key="card.name">لاس اینجلس چکر</string>
+    <string key="card.text">ڈاؤن ٹاؤن، ہالی وڈ اور اس کا بورڈ، بیورلی ہلز، سانتا مونیکا پیئر، LAX اور سوفائی اسٹیڈیم۔ چوڑی شاہراہیں اور تیز ٹریفک۔</string>
+    <string key="card.alt">ڈاؤن ٹاؤن لاس اینجلس جاتی شاہراہ پر کالی SUV، سامنے ٹاور</string>
+    <string key="text.radio0">سن سیٹ بلیوارڈ FM</string>
+    <string key="text.radio1">ویسٹ کوسٹ بیٹس</string>
+    <string key="text.radio2">ہالی وڈ سوئنگ</string>
+    <string key="page.title">لاس اینجلس چکر</string>
+    <string key="page.name">لاس اینجلس چکر</string>
+    <string key="page.eyebrow">لاس اینجلس · امریکا</string>
+    <string key="page.alt">لاس اینجلس میں ڈرائیونگ</string>
+    <string key="page.blurb">ڈاؤن ٹاؤن کے ڈزنی ہال سے ہالی وڈ، چائنیز تھیٹر اور پہاڑی والے بورڈ تک، مغرب میں بیورلی ہلز سے سانتا مونیکا پیئر، ساحل کے ساتھ LAX اور سوفائی اسٹیڈیم، پھر کولوزیم کے پاس سے یو ایس بینک ٹاور واپس۔</string>
+    <string key="page.T_MAPNOTE">سڑک تقریباً لاس اینجلس کی اصلی جگہوں کے مطابق ہے۔ ہارن سے آگے والی گاڑی ہٹ جاتی ہے۔</string>
+    <string key="page.T_R1S">لاس اینجلس کے مقامات کے درمیان سفر چنیں، ہالی وڈ سے ساحل یا اسٹیڈیم تک، اور آخر تک پہنچیں۔</string>
+    <string key="page.T_R3S">110 کلو میٹر فی گھنٹہ سے اوپر کیمرا فلیش کرتا ہے۔ اسپیڈ بریکر اور ٹکریں گاڑی کو نقصان پہنچاتی ہیں۔</string>
+    <string key="text.bumpSign">آگے بریکر</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">ریکوری بلاؤ</string>
+    <string key="text.rateTop">زبردست! ڈرائیونگ کے استاد!</string>
+    <string key="text.rateBad">اوہو، اور مشق چاہیے</string>
+    <string key="text.bumpHit">بریکر! آہستہ</string>
+    <string key="text.bumpOk">بریکر سے آرام سے گزرے</string>
+    <string key="text.loadCity">لاس اینجلس بن رہا ہے...</string>
+    <string key="text.currency">$</string>
+    <string key="text.walkFalafel">ٹاکو! ایک ٹکر معاف</string>
+    <string key="text.walkLemon">اسموتھی! تیز چلیں</string>
+    <string key="text.walkCoffee">آئسڈ کافی! سب راستہ دیتے ہیں</string>
+    <string key="text.kidsBus">بس</string>
+    <string key="tour.7.body">سفید نقطہ آپ ہیں اور نارنجی نقطے مشہور مقامات ہیں۔ آپ کی منزل بڑی دکھتی ہے۔</string>
+    <string key="car.0.name">Cadillac Escalade</string>
+    <string key="car.0.sub">SUV</string>
+    <string key="car.0.pros">مضبوط، ٹکر کا اثر نہیں</string>
+    <string key="car.0.cons">بھاری اور آہستہ مڑتی ہے</string>
+    <string key="car.1.name">Toyota Camry</string>
+    <string key="car.1.sub">ٹیکسی</string>
+    <string key="car.1.pros">متوازن، اور سواریاں اٹھاتی ہے</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Shuttle van</string>
+    <string key="car.2.sub">منی بس</string>
+    <string key="car.2.pros">۱۰ سیٹیں، بڑا کرایہ بونس</string>
+    <string key="car.2.cons">اونچی اور آہستہ نکلتی ہے</string>
+    <string key="car.3.name">Ford F-150</string>
+    <string key="car.3.sub">پک اپ</string>
+    <string key="car.3.pros">مضبوط، گڑھوں کی پروا نہیں</string>
+    <string key="car.3.cons">سست اور موڑوں پر ڈھیلی</string>
+    <string key="car.4.name">Chevrolet Corvette</string>
+    <string key="car.4.sub">اسپورٹس کار</string>
+    <string key="car.4.pros">تیز، اور ہر موڑ پر پکی گرفت</string>
+    <string key="car.4.cons">پیٹرول زیادہ پیتی ہے، اور ہر ٹکر مہنگی</string>
+    <string key="car.5.name">فارمولا 1 کار</string>
+    <string key="car.5.sub">ریس کار</string>
+    <string key="car.5.pros">کھیل کی سب سے تیز گاڑی، سڑک سے چپکی رہتی ہے</string>
+    <string key="car.5.cons">نازک، ہر ٹکر بھاری پڑتی ہے</string>
+    <string key="place.0">والٹ ڈزنی کنسرٹ ہال</string>
+    <string key="place.1">کیپیٹل ریکارڈز</string>
+    <string key="place.2">چائنیز تھیٹر</string>
+    <string key="place.3">ہالی وڈ بورڈ</string>
+    <string key="place.4">بیورلی ہلز</string>
+    <string key="place.5">سانتا مونیکا پیئر</string>
+    <string key="place.6">LAX ہوائی اڈہ</string>
+    <string key="place.7">سوفائی اسٹیڈیم</string>
+    <string key="place.8">ایل اے کولوزیم</string>
+    <string key="place.9">یو ایس بینک ٹاور</string>
+  </city>
+</language>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- paris: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Drizzle</string>
+    <string key="card.tag">29 KM LOOP</string>
+    <string key="card.name">Paris Loop</string>
+    <string key="card.text">The Louvre, the Champs-Élysées, the Arc de Triomphe, La Défense, the Eiffel Tower, Notre-Dame and Sacré-Cœur. Mind the taxis round the Étoile.</string>
+    <string key="card.alt">A dark Paris taxi on the road past the legs of the Eiffel Tower</string>
+    <string key="text.radio0">Radio Musette</string>
+    <string key="text.radio1">Paris House FM</string>
+    <string key="text.radio2">Rive Gauche Jazz</string>
+    <string key="page.title">Paris Loop</string>
+    <string key="page.name">Paris Loop</string>
+    <string key="page.eyebrow">Paris · France</string>
+    <string key="page.alt">Driving through Paris</string>
+    <string key="page.blurb">From the Louvre up the Champs-Élysées and round the Arc de Triomphe, out to the towers of La Défense, back past the Eiffel Tower, the Invalides and Notre-Dame, then up to Montmartre and down to the Opéra.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Paris. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Paris landmarks, from the Louvre to the Eiffel Tower to Sacré-Cœur, and reach the end.</string>
+    <string key="page.T_R3S">Cameras flash above 80 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.bumpSign">SPEED BUMPS</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the breakdown truck</string>
+    <string key="text.rateTop">Magnifique! Driving master!</string>
+    <string key="text.rateBad">Bof, you need more practice</string>
+    <string key="text.bumpHit">Bump! Doucement</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.loadCity">Building Paris...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">Croissant! One bump forgiven</string>
+    <string key="text.walkLemon">Citron pressé! Walking faster</string>
+    <string key="text.walkCoffee">Café crème! Everyone makes way</string>
+    <string key="text.kidsBus">Bus</string>
+    <string key="tour.7.body">The white dot is you and the blue dots are landmarks. Your destination shows bigger.</string>
+    <string key="text.mabrook">Félicitations! +100</string>
+    <string key="car.0.name">Peugeot 208</string>
+    <string key="car.0.sub">Small car</string>
+    <string key="car.0.pros">Light and nimble, slips through traffic</string>
+    <string key="car.0.cons">Small engine, slow on the open road</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Even all round, and picks up fares</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Renault Trafic</string>
+    <string key="car.2.sub">Minibus</string>
+    <string key="car.2.pros">8 seats for bigger fare bonuses</string>
+    <string key="car.2.cons">Tall and slow to weave</string>
+    <string key="car.3.name">Peugeot 3008</string>
+    <string key="car.3.sub">SUV</string>
+    <string key="car.3.pros">Strong and shrugs off crashes</string>
+    <string key="car.3.cons">Heavy and slow to turn</string>
+    <string key="car.4.name">Alpine A110</string>
+    <string key="car.4.sub">Sports car</string>
+    <string key="car.4.pros">Fast, and grips in every corner</string>
+    <string key="car.4.cons">Thirsty, and every crash costs more</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+    <string key="place.0">Louvre</string>
+    <string key="place.1">Arc de Triomphe</string>
+    <string key="place.2">La Défense</string>
+    <string key="place.3">Eiffel Tower</string>
+    <string key="place.4">Les Invalides</string>
+    <string key="place.5">Montparnasse Tower</string>
+    <string key="place.6">Notre-Dame</string>
+    <string key="place.7">Bastille</string>
+    <string key="place.8">Sacré-Cœur</string>
+    <string key="place.9">Opéra Garnier</string>
+  </city>
+</language>

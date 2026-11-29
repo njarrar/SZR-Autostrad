@@ -3,4 +3,4 @@
 # the build, so neither store tells players about a change their build does not have yet.
 
 ## 2.37
-Cinco ciudades nuevas: Karachi, Daca, La Habana, Teherán y Bombay. El juego ahora también habla español, urdu, bengalí, persa e hindi: toca el botón de idioma arriba en el menú para elegir.
+Diez ciudades nuevas: París, Madrid, Milán, Los Ángeles, Nueva York, Karachi, Daca, La Habana, Teherán y Bombay. El juego ahora también habla español, urdu, bengalí, persa e hindi: toca el botón de idioma arriba en el menú para elegir.

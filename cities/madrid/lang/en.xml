@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- madrid: names, places, cars, tour and card text. A key here wins over the same key in lang/en.xml. -->
+<language code="en" name="English" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Heat haze</string>
+    <string key="card.tag">24 KM LOOP</string>
+    <string key="card.name">Madrid Loop</string>
+    <string key="card.text">The Royal Palace, Puerta del Sol, Cibeles, the Retiro, Atocha, the Bernabéu and the four towers. Watch out for the white taxis.</string>
+    <string key="card.alt">A white Madrid taxi with its red stripe at Cibeles, the palace behind it</string>
+    <string key="text.radio0">Rumba Radio</string>
+    <string key="text.radio1">Los 40 Gran Vía</string>
+    <string key="text.radio2">Cante Jondo FM</string>
+    <string key="page.title">Madrid Loop</string>
+    <string key="page.name">Madrid Loop</string>
+    <string key="page.eyebrow">Madrid · Spain</string>
+    <string key="page.alt">Driving through Madrid</string>
+    <string key="page.blurb">From the Royal Palace through Puerta del Sol to Cibeles and the Puerta de Alcalá, past the Retiro to Atocha, out on the M-30 to the four towers, then down the Castellana past the Bernabéu and back to Plaza de España.</string>
+    <string key="page.T_MAPNOTE">The road roughly follows real places in Madrid. The horn makes the car ahead move over.</string>
+    <string key="page.T_R1S">Pick a trip between Madrid landmarks, from the Royal Palace to the Retiro to the Bernabéu, and reach the end.</string>
+    <string key="page.T_R3S">Cameras flash above 80 km/h. Speed bumps and crashes damage the car.</string>
+    <string key="text.bumpSign">SPEED BUMPS</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Call the tow truck</string>
+    <string key="text.rateTop">¡Olé! Driving master!</string>
+    <string key="text.rateBad">Vaya, you need more practice</string>
+    <string key="text.bumpHit">Bump! Despacito</string>
+    <string key="text.bumpOk">Smooth over the bump</string>
+    <string key="text.loadCity">Building Madrid...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">Churros! One bump forgiven</string>
+    <string key="text.walkLemon">Horchata! Walking faster</string>
+    <string key="text.walkCoffee">Café con leche! Everyone makes way</string>
+    <string key="text.kidsBus">Bus</string>
+    <string key="tour.7.body">The white dot is you and the orange dots are landmarks. Your destination shows bigger.</string>
+    <string key="text.mabrook">¡Enhorabuena! +100</string>
+    <string key="car.0.name">SEAT Ibiza</string>
+    <string key="car.0.sub">Small car</string>
+    <string key="car.0.pros">Light and nimble, slips through traffic</string>
+    <string key="car.0.cons">Small engine, slow on the open road</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Even all round, and picks up fares</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">EMT minibus</string>
+    <string key="car.2.sub">Minibus</string>
+    <string key="car.2.pros">14 seats for bigger fare bonuses</string>
+    <string key="car.2.cons">Tall and slow to weave</string>
+    <string key="car.3.name">SEAT Ateca</string>
+    <string key="car.3.sub">SUV</string>
+    <string key="car.3.pros">Strong and shrugs off crashes</string>
+    <string key="car.3.cons">Heavy and slow to turn</string>
+    <string key="car.4.name">Cupra León</string>
+    <string key="car.4.sub">Sports saloon</string>
+    <string key="car.4.pros">Quick and steady at speed</string>
+    <string key="car.4.cons">Thirsty when you push it</string>
+    <string key="car.5.name">Formula 1 car</string>
+    <string key="car.5.sub">Race car</string>
+    <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>
+    <string key="car.5.cons">Fragile, so every crash hurts</string>
+    <string key="place.0">Royal Palace</string>
+    <string key="place.1">Puerta del Sol</string>
+    <string key="place.2">Cibeles</string>
+    <string key="place.3">Puerta de Alcalá</string>
+    <string key="place.4">El Retiro</string>
+    <string key="place.5">Atocha</string>
+    <string key="place.6">Cuatro Torres</string>
+    <string key="place.7">Plaza de Castilla</string>
+    <string key="place.8">Santiago Bernabéu</string>
+    <string key="place.9">Plaza de España</string>
+  </city>
+</language>

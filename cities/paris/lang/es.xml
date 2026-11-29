@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- paris: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Llovizna</string>
+    <string key="card.tag">VUELTA DE 29 KM</string>
+    <string key="card.name">Vuelta por París</string>
+    <string key="card.text">El Louvre, los Campos Elíseos, el Arco del Triunfo, La Défense, la Torre Eiffel, Notre-Dame y el Sacré-Cœur. Cuidado con los taxis en la Étoile.</string>
+    <string key="card.alt">Un taxi oscuro de París en la carretera junto a las patas de la Torre Eiffel</string>
+    <string key="text.radio0">Radio Musette</string>
+    <string key="text.radio1">Paris House FM</string>
+    <string key="text.radio2">Jazz de la Rive Gauche</string>
+    <string key="page.title">Vuelta por París</string>
+    <string key="page.name">Vuelta por París</string>
+    <string key="page.eyebrow">París · Francia</string>
+    <string key="page.alt">Manejando por París</string>
+    <string key="page.blurb">Del Louvre subiendo los Campos Elíseos y alrededor del Arco del Triunfo, hasta las torres de La Défense, de vuelta por la Torre Eiffel, los Inválidos y Notre-Dame, y luego arriba a Montmartre y abajo a la Ópera.</string>
+    <string key="page.T_MAPNOTE">La vía sigue más o menos lugares reales de París. El claxon hace que el carro de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de París, del Louvre a la Torre Eiffel o al Sacré-Cœur, y llega al final.</string>
+    <string key="page.T_R3S">Las cámaras saltan por encima de 80 km/h. Los reductores y los choques dañan el carro.</string>
+    <string key="text.bumpSign">REDUCTORES</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.rateTop">¡Magnifique! ¡Maestro del volante!</string>
+    <string key="text.rateBad">Bof, te hace falta práctica</string>
+    <string key="text.bumpHit">¡Reductor! Doucement</string>
+    <string key="text.bumpOk">Pasaste suave el reductor</string>
+    <string key="text.loadCity">Armando París...</string>
+    <string key="text.currency">€</string>
+    <string key="text.walkFalafel">¡Cruasán! Te perdonan un choque</string>
+    <string key="text.walkLemon">¡Limonada! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Café con leche! Todos te abren paso</string>
+    <string key="text.kidsBus">Bus</string>
+    <string key="tour.7.body">El punto blanco eres tú y los puntos azules son lugares famosos. Tu destino se ve más grande.</string>
+    <string key="text.mabrook">¡Félicitations! +100</string>
+    <string key="car.0.name">Peugeot 208</string>
+    <string key="car.0.sub">Utilitario</string>
+    <string key="car.0.pros">Ligero y ágil, se cuela entre el tráfico</string>
+    <string key="car.0.cons">Motor pequeño, lento en la carretera abierta</string>
+    <string key="car.1.name">Toyota Corolla</string>
+    <string key="car.1.sub">Taxi</string>
+    <string key="car.1.pros">Parejo en todo, y recoge pasajeros</string>
+    <string key="car.1.cons"></string>
+    <string key="car.2.name">Renault Trafic</string>
+    <string key="car.2.sub">Microbús</string>
+    <string key="car.2.pros">8 asientos para pasajes más grandes</string>
+    <string key="car.2.cons">Alto y lento para colarse</string>
+    <string key="car.3.name">Peugeot 3008</string>
+    <string key="car.3.sub">Todoterreno</string>
+    <string key="car.3.pros">Fuerte, los choques no le hacen nada</string>
+    <string key="car.3.cons">Pesado y lento al doblar</string>
+    <string key="car.4.name">Alpine A110</string>
+    <string key="car.4.sub">Deportivo</string>
+    <string key="car.4.pros">Rápido, y agarra en cada curva</string>
+    <string key="car.4.cons">Gasta mucho, y cada choque cuesta más</string>
+    <string key="car.5.name">Carro de Fórmula 1</string>
+    <string key="car.5.sub">Carro de carreras</string>
+    <string key="car.5.pros">El carro más rápido del juego, y se pega a la vía</string>
+    <string key="car.5.cons">Frágil, cada choque le duele</string>
+    <string key="place.0">Louvre</string>
+    <string key="place.1">Arco del Triunfo</string>
+    <string key="place.2">La Défense</string>
+    <string key="place.3">Torre Eiffel</string>
+    <string key="place.4">Los Inválidos</string>
+    <string key="place.5">Torre Montparnasse</string>
+    <string key="place.6">Notre-Dame</string>
+    <string key="place.7">Bastilla</string>
+    <string key="place.8">Sacré-Cœur</string>
+    <string key="place.9">Ópera Garnier</string>
+  </city>
+</language>
