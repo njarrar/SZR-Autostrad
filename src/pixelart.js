@@ -62,6 +62,14 @@ const POSTCARD = (() => {
       glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
       sand: ['#d8c49a', '#b8a47a'], basalt: ['#d8b87e', '#b8985e'], redDome: '#b0402e', wood: '#5a4632', red: '#c8102e',
       sea: ['#2f6a80', '#3f7a8a'], foam: '#d8f0f4', yellow: '#f2c400', saffron: '#ff9933', awn: ['#c8102e', '#f2c400', '#1f6b3a', '#1f4e9c', '#ff9933']
+    },
+    dhaka: {
+      sky: ['#6b8aaa', '#8aa2bc', '#aebccc', '#d4d0c4', '#e6d6b8'], sun: '#fff0c8', cloud: '#f2efe8',
+      far: ['#b0a898', '#9a9282'], ground: ['#b0a88e', '#9c947a'], road: '#4e4f54', line: '#f2f2ee',
+      stone: ['#f4f2ea', '#e2d8c4', '#c8c0b0', '#968a74'], shade: '#5a5048', dark: '#2e2a26', win: '#3e4f60',
+      glass: ['#8fa9bf', '#a9bccb', '#6f8fa8', '#c8d4dc'], green: ['#5f8a3a', '#3f6a2a'], white: '#ffffff', black: '#161616',
+      brick: ['#b05a3c', '#8a4430'], pink: ['#e0a0b0', '#c8889a'], wood: '#5a4632', red: '#f42a41', bottle: '#006a4e',
+      water: ['#3f7a8a', '#5aa0b0'], foam: '#d8f0f4', cng: '#1f8a3a', awn: ['#c8102e', '#f2c400', '#1f8a3a', '#1f4e9c']
     }
   };
   // locked cards: higher-contrast dusk slate sky + dark silhouette + crisp corner padlock badge
@@ -815,6 +823,80 @@ const POSTCARD = (() => {
         const P = K.P; K.sky(P.sky); K.sun(14, 10, 4); K.ground();
         for (const [x, y, w, c] of [[26, 4, 12, 0], [44, 12, 10, 1], [60, 20, 10, 2], [12, 22, 9, 1], [76, 26, 9, 0]]) { K.rect(P.glass[c], x, y, w, GY - y); K.wins(P.glass[3], x + 1, y + 2, w - 2, GY - y - 3, 2, 3); K.rect(P.stone[1], x + 2, y - 2, w - 4, 2); }
         K.rect(P.stone[2], 0, 44, W, 6); K.road();
+      }
+    ],
+    dhaka: [
+      // 0 Sangsad Bhaban: Kahn's concrete parliament with its round and triangle holes, over the lake
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(76, 9, 16);
+        if (!K.lock) { K.rect(P.water[0], 0, 42, W, 8); K.rect(P.water[1], 0, 45, W, 1); }
+        K.ground(P.green[0], P.green[1], 50);
+        for (const [x, w, h, tri] of [[8, 22, 26, 1], [30, 16, 34, 0], [46, 18, 30, 1], [64, 24, 26, 0]]) {
+          K.rect(P.stone[2], x, 42 - h, w, h); K.rect(P.stone[3], x + w - 2, 42 - h, 2, h);
+          const cx = x + w / 2, cy = 42 - h * 0.55; if (tri) K.poly(P.dark, [cx - 4, cy + 3, cx + 4, cy + 3, cx, cy - 4]); else K.oval(P.dark, cx, cy, 3.5, 3.5);
+        }
+      },
+      // 1 Shaheed Minar: white columns, the middle one bent forward, before a red sun
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.skyline(GY, 37, 6); K.ground();
+        K.oval(P.red, 48, 26, 11, 11); K.rect(P.stone[2], 16, 44, 64, 6); K.rect(P.stone[1], 22, 41, 52, 3);
+        const col = (x, top, w) => { K.rect(P.white, x, top, 1, 41 - top); K.rect(P.white, x + w, top, 1, 41 - top); for (let y = top + 4; y < 40; y += 5) K.rect(P.white, x, y, w + 1, 1); };
+        col(44, 16, 8); K.line(P.white, 44, 16, 42, 10); K.line(P.white, 52, 16, 50, 10); K.rect(P.white, 42, 10, 9, 1);
+        col(34, 22, 5); col(57, 22, 5); col(26, 28, 4); col(66, 28, 4);
+      },
+      // 2 Curzon Hall: the red brick hall with Mughal arches and little domed kiosks
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(80, 9, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.brick[0], 12, 30, 72, 20); for (const y of [38, 30]) K.rect(P.stone[1], 12, y, 72, 1);
+        for (let x = 15; x < 82; x += 5) { K.rect(P.dark, x, 42, 2, 6); K.px(P.dark, x + 0.5, 41); K.rect(P.dark, x, 33, 2, 4); }
+        K.rect(P.brick[0], 40, 22, 16, 28); K.rect(P.dark, 45, 38, 6, 12); K.oval(P.dark, 48, 38, 3, 3, 'top'); K.oval(P.stone[1], 48, 22, 5, 6, 'top');
+        for (const x of [14, 36, 58, 80]) { K.rect(P.stone[1], x, 26, 1, 4); K.rect(P.stone[1], x + 2, 26, 1, 4); K.oval(P.stone[1], x + 1.5, 26, 2.5, 3, 'top'); }
+      },
+      // 3 Hatirjheel: the lake with its curved white bridges
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.skyline(GY - 12, 59, 12);
+        K.ground(P.water[0], P.water[1], 36); if (!K.lock) { K.rect(P.water[1], 0, 42, W, 1); K.rect(P.water[1], 0, 48, W, 1); }
+        for (const [x, w] of [[6, 40], [52, 40]]) { for (let k = 0; k <= w; k++) { const f = k / w, y = 36 - Math.sin(f * Math.PI) * 8; K.rect(P.white, x + k, y, 1, 2); } }
+        for (const x of [44, 48]) K.rect(P.foam, x, 30, 1, 6);
+      },
+      // 4 Gulshan: glass towers by the lake
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(70, 8, 18);
+        for (const [x, y, w, c] of [[30, 6, 12, 0], [46, 14, 10, 1], [62, 20, 10, 2], [14, 22, 10, 3], [78, 28, 9, 0]]) { K.rect(P.glass[c], x, y, w, 42 - y); K.wins(P.stone[0], x + 1, y + 2, w - 2, 40 - y - 3, 2, 3); }
+        K.ground(P.water[0], P.water[1], 42); if (!K.lock) K.rect(P.green[0], 0, 42, W, 2);
+      },
+      // 5 Baitul Mukarram: the plain white cube of the national mosque
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(80, 10, 4); K.skyline(GY, 47, 8); K.ground();
+        K.rect(P.white, 32, 14, 32, 30); K.rect(P.stone[2], 31, 13, 34, 2); K.rect(P.stone[1], 58, 15, 6, 29);
+        for (let y = 18; y < 40; y += 6) for (let x = 35; x < 58; x += 5) K.rect(P.shade, x, y, 2, 3);
+        K.rect(P.stone[1], 16, 44, 64, 6); for (let x = 19; x < 78; x += 5) K.rect(P.shade, x, 46, 2, 4);
+      },
+      // 6 Ahsan Manzil: the Pink Palace on the river, its tall dome over a wide stair
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(20, 9, 16);
+        K.ground(P.water[0], P.water[1], 46);
+        K.rect(P.pink[0], 10, 26, 76, 18); for (const y of [34, 26]) K.rect(P.stone[0], 10, y, 76, 1);
+        for (let x = 13; x < 84; x += 5) { K.rect(P.dark, x, 37, 2, 5); K.rect(P.dark, x, 29, 2, 4); }
+        K.rect(P.pink[0], 42, 18, 12, 8); K.oval(P.pink[1], 48, 18, 6, 10, 'top'); K.rect(P.stone[0], 47.5, 5, 1, 3);
+        K.poly(P.stone[1], [36, 46, 60, 46, 54, 40, 42, 40]);
+      },
+      // 7 Lalbagh Fort: the Mughal fort of red brick and the domed tomb of Pari Bibi
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.sun(16, 10, 4); K.ground(P.green[0], P.green[1]);
+        K.rect(P.stone[1], 36, 24, 24, 20); for (const x of [40, 52]) { K.rect(P.dark, x, 32, 4, 10); K.oval(P.dark, x + 2, 32, 2, 2, 'top'); }
+        K.oval('#b8a070', 48, 24, 7, 8, 'top'); for (const x of [37, 59]) K.oval(P.stone[1], x, 24, 2, 3, 'top');
+        K.rect(P.brick[0], 0, 42, W, 8); K.rect(P.brick[1], 0, 42, W, 1);
+        K.rect(P.brick[0], 74, 32, 14, 18); K.rect(P.dark, 79, 40, 4, 10); K.oval(P.dark, 81, 40, 2, 2, 'top');
+        for (const x of [72, 88]) { K.rect(P.brick[0], x, 28, 2, 22); K.oval(P.stone[1], x + 1, 28, 2, 3, 'top'); }
+      },
+      // 8 Shapla Chattar: the white water lily fountain in Motijheel
+      (K) => {
+        const P = K.P; K.sky(P.sky); K.cloud(74, 10, 16); K.skyline(GY, 89, 14); K.ground();
+        K.oval(P.green[0], 48, 50, 34, 4); K.rect(P.stone[2], 26, 44, 44, 4); K.rect(P.water[1], 28, 44, 40, 2);
+        K.rect(P.white, 47, 30, 2, 14);
+        for (const [x, y, w, h] of [[38, 18, 6, 12], [52, 18, 6, 12], [44, 14, 8, 14], [32, 24, 6, 8], [58, 24, 6, 8]]) K.oval(P.white, x + w / 2, y + h / 2, w / 2, h / 2);
+        K.oval('#f2d060', 48, 26, 2, 2); K.road();
       }
     ]
   };

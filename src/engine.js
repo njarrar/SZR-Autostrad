@@ -3805,6 +3805,127 @@ LB.worliTowers = (g) => {
   g.traverse((o) => { if (o.material) o.material.fog = false; });
 };
 
+// ---------- Dhaka ----------
+LB.sangsad = (g) => {
+  // the National Parliament: Louis Kahn's great concrete blocks with huge round and triangle holes, standing in a lake
+  const conc = lam(0xc8c0b0), dark = lam(0x2e2a26), water = lam(0x3f6a70, { emissive: 0x0a1c20 }), brick = lam(0xa8583c);
+  g.add(mesh(new THREE.BoxGeometry(240, 0.5, 150), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(200, 0.6, 50), water, 0, 0.4, 30));
+  const holes = (x, z, w, ry, kind) => {
+    const blk = new THREE.Group(); blk.position.set(x, 0, z); blk.rotation.y = ry; g.add(blk);
+    blk.add(mesh(new THREE.BoxGeometry(w, 34, 12), conc, 0, 17, 0));
+    for (let k = -1; k <= 1; k += 2) {
+      if (kind === 'round') { const c = mesh(CYL(5, 5, 12.4, 20), dark, k * w * 0.25, 18, 0); c.rotation.x = Math.PI / 2; blk.add(c); }
+      else { const tr = mesh(new THREE.CylinderGeometry(6, 6, 12.4, 3), dark, k * w * 0.25, 17, 0); tr.rotation.x = Math.PI / 2; blk.add(tr); }
+    }
+    for (let y = 6; y < 34; y += 9) blk.add(mesh(new THREE.BoxGeometry(w + 0.2, 0.5, 12.2), lam(0xe8e2d4), 0, y, 0));
+  };
+  holes(-34, 0, 30, 0, 'round'); holes(34, 0, 30, 0, 'tri'); holes(0, 4, 26, 0, 'tri');
+  holes(-50, -26, 26, Math.PI / 4, 'tri'); holes(50, -26, 26, -Math.PI / 4, 'round');
+  g.add(mesh(new THREE.CylinderGeometry(28, 28, 44, 8), conc, 0, 22, -26));
+  for (let k = 0; k < 8; k++) { const r = new THREE.Group(); r.position.set(0, 0, -26); r.rotation.y = k * Math.PI / 4; g.add(r); const c = mesh(CYL(3.5, 3.5, 4, 12), dark, 0, 30, 27); c.rotation.x = Math.PI / 2; r.add(c); }
+  for (const x of [-110, 110]) g.add(mesh(new THREE.BoxGeometry(18, 8, 30), brick, x, 4, -20));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.shaheedMinar = (g) => {
+  // the Shaheed Minar: white columns, the middle ones bent forward at the top, in front of a big red disc, on a raised platform
+  const white = lam(0xf4f4f0), red = lam(0xd42a3a), step = lam(0xd8d4cc);
+  g.add(mesh(new THREE.BoxGeometry(60, 1.6, 40), step, 0, 0.8, 0));
+  g.add(mesh(new THREE.BoxGeometry(46, 1.4, 26), step, 0, 2.3, -4));
+  const disc = mesh(CYL(9, 9, 0.6, 32), red, 0, 14, -10); disc.rotation.x = Math.PI / 2; g.add(disc);
+  const col = (x, h, w, bend) => {
+    for (const dx of [-w / 2, w / 2]) g.add(mesh(new THREE.BoxGeometry(0.8, h, 0.8), white, x + dx, 3 + h / 2, -6));
+    for (let y = 3 + h * 0.3; y < 3 + h; y += h * 0.22) g.add(mesh(new THREE.BoxGeometry(w, 0.5, 0.6), white, x, y, -6));
+    if (bend) { const top = new THREE.Group(); top.position.set(x, 3 + h, -6); top.rotation.x = 0.7; g.add(top);
+      for (const dx of [-w / 2, w / 2]) top.add(mesh(new THREE.BoxGeometry(0.8, 6, 0.8), white, dx, 3, 0)); top.add(mesh(new THREE.BoxGeometry(w + 0.8, 0.8, 0.8), white, 0, 6, 0)); }
+    else g.add(mesh(new THREE.BoxGeometry(w + 0.8, 0.8, 0.8), white, x, 3 + h, -6));
+  };
+  col(0, 18, 7, true); col(-8, 13, 4, false); col(8, 13, 4, false); col(-14, 10, 3, false); col(14, 10, 3, false);
+};
+LB.curzonHall = (g) => {
+  // Curzon Hall: the red brick university hall, Mughal arches and little domed kiosks over a European front
+  const brick = lam(0xb05a3c), trim = lam(0xf0e6d0), dark = lam(0x3a2a22);
+  g.add(mesh(new THREE.BoxGeometry(110, 0.5, 70), lam(0x6f9a3e), 0, 0.25, 0));
+  g.add(mesh(new THREE.BoxGeometry(70, 14, 18), brick, 0, 7, -10));
+  for (const y of [6.5, 14]) g.add(mesh(new THREE.BoxGeometry(70.4, 0.7, 18.4), trim, 0, y, -10));
+  for (let x = -32; x <= 32; x += 6) archSlot(g, dark, x, 1, -0.9, 2.6, 4);
+  for (let x = -32; x <= 32; x += 6) archSlot(g, dark, x, 8, -0.9, 2, 3);
+  g.add(mesh(new THREE.BoxGeometry(16, 20, 20), brick, 0, 10, -8)); archSlot(g, dark, 0, 1, 2.1, 6, 10);
+  g.add(domeMesh(5, trim, 0, 20, -8, 1.2));
+  for (const x of [-34, -8, 8, 34]) chhatri(g, trim, x, 14, -2, 2.2);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.hatirjheel = (g) => {
+  // Hatirjheel: the long lake through the city, with curved white bridges and a dancing fountain
+  const water = lam(0x3f7a8a, { emissive: 0x0d2630 }), white = lam(0xf2f2ee), bank = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(420, 0.5, 120), bank, 0, 0.25, -60));
+  g.add(mesh(new THREE.BoxGeometry(400, 0.6, 80), water, 0, 0.4, -60));
+  for (const [x, w] of [[-110, 90], [80, 110]]) {
+    for (let k = 0; k <= 12; k++) { const f = k / 12, a = (f - 0.5) * Math.PI; g.add(mesh(new THREE.BoxGeometry(w / 12 + 0.4, 1, 10), white, x - w / 2 + f * w, 1 + Math.cos(a) * 9, -60)); }
+    for (const s of [-1, 1]) { const arc = mesh(new THREE.TorusGeometry(w * 0.45, 0.6, 6, 24, Math.PI), white, x, 1, -60 + s * 5); g.add(arc); }
+  }
+  for (let k = 0; k < 7; k++) g.add(mesh(CYL(0.4, 0.8, 6 + (k % 3) * 4, 6), lam(0xd8f0f4, { emissive: 0x405860 }), -20 + k * 6, 3 + (k % 3) * 2, -60));
+  for (const x of [-190, -150, 150, 190]) palmTree(g, x, -10, 10);
+};
+LB.gulshan = (g) => {
+  // Gulshan: glass towers of the banks and new offices over Gulshan Lake
+  const cols = [0x8fa9bf, 0xe8e4dc, 0x6d8ba3, 0xf2f0ea];
+  [[0, -10, 26, 150], [40, -30, 22, 120], [-36, -26, 22, 100], [70, 0, 18, 80], [-66, 4, 18, 70]].forEach(([x, z, w, h], i) => {
+    const m = windowMaterial(C.look.windows, i % 2 === 0); m.color.set(cols[i % cols.length]);
+    g.add(mesh(new THREE.BoxGeometry(w, h, w * 0.85), m, x, h / 2, z));
+    g.add(mesh(new THREE.BoxGeometry(w + 1, 2, w * 0.85 + 1), lam(0xd8d4cc), x, h + 1, z));
+  });
+  g.add(mesh(new THREE.BoxGeometry(200, 0.6, 40), lam(0x3f6a70, { emissive: 0x0a1c20 }), 0, 0.4, -70));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.baitulMukarram = (g) => {
+  // Baitul Mukarram: the national mosque, a plain white cube like the Kaaba, with wide terraces in front
+  const white = lam(0xf4f2ea), shade = lam(0x5a6470), step = lam(0xd8d0c0);
+  g.add(mesh(new THREE.BoxGeometry(90, 2, 60), step, 0, 1, 0));
+  g.add(mesh(new THREE.BoxGeometry(38, 34, 38), white, 0, 19, -8));
+  for (let y = 8; y < 34; y += 8) for (let x = -14; x <= 14; x += 7) g.add(mesh(new THREE.BoxGeometry(3, 4.5, 0.3), shade, x, y, 11.2));
+  g.add(mesh(new THREE.BoxGeometry(39, 1.2, 39), lam(0xc8c0b0), 0, 36.5, -8));
+  g.add(mesh(new THREE.BoxGeometry(60, 10, 10), white, 0, 7, 18)); for (let x = -26; x <= 26; x += 6.5) archSlot(g, shade, x, 2, 23.1, 3, 5);
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.ahsanManzil = (g) => {
+  // Ahsan Manzil: the Pink Palace of the Nawabs on the river, its tall dome over a wide double stair
+  const pink = lam(0xe0a0b0), trim = lam(0xf4eee6), dark = lam(0x4a3438), dome = lam(0xd0909e), water = lam(0x5a7a70, { emissive: 0x101c18 });
+  g.add(mesh(new THREE.BoxGeometry(300, 0.6, 120), water, 0, 0.35, -110));
+  g.add(mesh(new THREE.BoxGeometry(84, 18, 22), pink, 0, 9, -12));
+  for (const y of [8.5, 17.5]) g.add(mesh(new THREE.BoxGeometry(84.4, 0.8, 22.4), trim, 0, y, -12));
+  for (let x = -38; x <= 38; x += 5) { archSlot(g, dark, x, 1.5, -0.9, 2.4, 5); archSlot(g, dark, x, 10, -0.9, 2.2, 5); }
+  g.add(mesh(new THREE.BoxGeometry(22, 4, 14), trim, 0, 2, 4));
+  g.add(mesh(CYL(7, 7, 8, 8), pink, 0, 22, -12)); g.add(domeMesh(7, dome, 0, 26, -12, 1.5));
+  g.add(mesh(CYL(0.5, 0.5, 4, 6), trim, 0, 38, -12));
+  g.traverse((o) => { if (o.material) o.material.fog = false; });
+};
+LB.lalbagh = (g) => {
+  // Lalbagh Fort: the unfinished Mughal fort of red brick, the tomb of Pari Bibi with its dome, a gate and a mosque
+  const brick = lam(0xa8503a), stone = lam(0xe8dcc0), dark = lam(0x3a2622), grass = lam(0x6f9a3e);
+  g.add(mesh(new THREE.BoxGeometry(160, 0.5, 120), grass, 0, 0.25, -30));
+  g.add(mesh(new THREE.BoxGeometry(160, 9, 2.5), brick, 0, 4.5, 30));
+  g.add(mesh(new THREE.BoxGeometry(18, 16, 6), brick, 0, 8, 30)); archSlot(g, dark, 0, 0, 33.1, 6, 8);
+  for (const x of [-9, 9]) { g.add(mesh(CYL(1.6, 1.6, 20, 8), brick, x, 10, 30)); chhatri(g, stone, x, 20, 30, 1.8); }
+  g.add(mesh(new THREE.BoxGeometry(22, 10, 22), stone, 0, 5, -30));
+  for (let k = 0; k < 4; k++) { const f = new THREE.Group(); f.position.set(0, 0, -30); f.rotation.y = k * Math.PI / 2; g.add(f); archSlot(f, dark, 0, 1, 11.1, 4, 6); }
+  g.add(mesh(CYL(6, 6, 3, 8), stone, 0, 11.5, -30)); g.add(domeMesh(6, lam(0xb8a070), 0, 13, -30, 1.2));
+  for (const [x, z] of [[-11, -19], [11, -19], [-11, -41], [11, -41]]) chhatri(g, stone, x, 10, z, 1.6);
+  g.add(mesh(new THREE.BoxGeometry(30, 8, 12), brick, 50, 4, -40)); for (const x of [40, 50, 60]) g.add(domeMesh(3.5, brick, x, 8, -40, 1.1));
+};
+LB.shapla = (g) => {
+  // Shapla Chattar: the great white water lily of Motijheel, a fountain in the middle of a roundabout
+  const white = lam(0xf6f4ee), water = lam(0x5aa0b0, { emissive: 0x10282e }), grass = lam(0x6f9a3e);
+  g.add(mesh(CYL(26, 26, 0.6, 32), grass, 0, 0.3, 0));
+  g.add(mesh(CYL(18, 18, 1.4, 32), lam(0xd8d0c0), 0, 0.7, 0)); g.add(mesh(CYL(16.5, 16.5, 1.5, 32), water, 0, 0.8, 0));
+  g.add(mesh(CYL(1.6, 2, 8, 10), white, 0, 4, 0));
+  for (let ring = 0; ring < 2; ring++) for (let k = 0; k < 10; k++) {
+    const a = (k + ring * 0.5) / 10 * Math.PI * 2, p = new THREE.Group(); p.position.set(0, 8 + ring * 1.2, 0); p.rotation.y = a; g.add(p);
+    const leaf = mesh(new THREE.SphereGeometry(1, 10, 8), white, 0, 2.6, 3.6 - ring); leaf.scale.set(1.6, 4.2, 0.5); leaf.rotation.x = 0.7 - ring * 0.35; p.add(leaf);
+  }
+  g.add(mesh(new THREE.SphereGeometry(1.6, 10, 8), lam(0xf2d060), 0, 10.5, 0));
+};
+
 function buildLandmarks() {
   for (const lm of LMS) {
     const g = new THREE.Group(); g.name = 'lm:' + lm.build;

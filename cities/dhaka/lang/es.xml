@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- dhaka: names, places, cars, tour and card text. A key here wins over the same key in lang/es.xml. -->
+<language code="es" name="Español" dir="ltr">
+  <city>
+    <string key="page.T_WXON">Lluvia del monzón</string>
+    <string key="card.tag">VUELTA DE 22 KM</string>
+    <string key="card.name">Vuelta por Daca</string>
+    <string key="card.text">El Parlamento sobre su lago, el Shaheed Minar, Curzon Hall, Hatirjheel, el Palacio Rosa y el fuerte de Lalbagh. Por la izquierda, y deja sitio a los CNG verdes.</string>
+    <string key="card.alt">Un CNG verde en el tráfico de Daca, con el Parlamento detrás</string>
+    <string key="text.radio0">Radio Baul</string>
+    <string key="text.radio1">Band FM</string>
+    <string key="text.radio2">Nazrul Geeti</string>
+    <string key="page.title">Vuelta por Daca</string>
+    <string key="page.name">Vuelta por Daca</string>
+    <string key="page.eyebrow">Daca · Bangladés</string>
+    <string key="page.alt">Conduciendo por Daca</string>
+    <string key="page.blurb">Desde el ladrillo rojo del fuerte de Lalbagh y el Palacio Rosa junto al río en el viejo Daca, junto al lirio blanco de Motijheel y el cubo de Baitul Mukarram, por el lago Hatirjheel hasta las torres de Gulshan, alrededor del Parlamento sobre su lago, y de vuelta por la universidad y el Shaheed Minar. En Bangladés se conduce por la izquierda.</string>
+    <string key="page.T_MAPNOTE">La carretera sigue más o menos lugares reales de Daca. En Bangladés se circula por la izquierda, así que el carril lento es el izquierdo. El claxon hace que el coche de delante se aparte.</string>
+    <string key="page.T_R1S">Elige un viaje entre lugares de Daca, del fuerte de Lalbagh a Hatirjheel o al Parlamento, y llega al final.</string>
+    <string key="text.bumpSign">BADENES</string>
+    <string key="text.rateTop">¡Josh! ¡Maestro al volante!</string>
+    <string key="text.rateBad">Bien, pero te falta práctica</string>
+    <string key="text.bumpHit">¡Badén! Despacito</string>
+    <string key="text.loadCity">Construyendo Daca...</string>
+    <string key="text.currency">takas</string>
+    <string key="text.walkFalafel">¡Fuchka! Te perdonamos un golpe</string>
+    <string key="text.walkLemon">¡Agua de coco! Caminas más rápido</string>
+    <string key="text.walkCoffee">¡Té con leche! Todos te abren paso</string>
+    <string key="text.kidsBus">Microbús</string>
+    <string key="text.kidsRickshaw">CNG</string>
+    <string key="car.0.name">Toyota Prado</string>
+    <string key="car.0.sub">Todoterreno</string>
+    <string key="car.0.pros">Fuerte, y el tráfico se aparta</string>
+    <string key="car.0.cons">Pesado y lento en las curvas</string>
+    <string key="car.1.name">Autorickshaw CNG</string>
+    <string key="car.1.sub">Tres ruedas verde</string>
+    <string key="car.1.pros">Se cuela por todas partes, gasta poco y lleva pasajeros; la jaula lo hace duro</string>
+    <string key="car.1.cons">Lento, y se ladea si giras fuerte</string>
+    <string key="car.2.name">Toyota Premio</string>
+    <string key="car.2.sub">Sedán</string>
+    <string key="car.2.pros">Rápido y suave en los pasos elevados</string>
+    <string key="car.2.cons"></string>
+    <string key="car.3.name">Toyota Axio</string>
+    <string key="car.3.sub">Coche pequeño</string>
+    <string key="car.3.pros">Pequeño y ágil, más puntos al pasar cerca</string>
+    <string key="car.3.cons">Poca potencia a alta velocidad</string>
+    <string key="car.4.name">Microbús pintado</string>
+    <string key="car.4.sub">Microbús</string>
+    <string key="car.4.pros">Muchas plazas para más tarifas, y arte en cada lado</string>
+    <string key="car.4.cons">Largo, alto y lento para zigzaguear</string>
+    <string key="place.0">Parlamento</string>
+    <string key="place.1">Shaheed Minar</string>
+    <string key="place.2">Curzon Hall</string>
+    <string key="place.3">Hatirjheel</string>
+    <string key="place.4">Gulshan</string>
+    <string key="place.5">Baitul Mukarram</string>
+    <string key="place.6">Ahsan Manzil</string>
+    <string key="place.7">Fuerte de Lalbagh</string>
+    <string key="place.8">Shapla Chattar</string>
+    <string key="text.mabrook">¡Felicidades! +100</string>
+    <string key="tour.7.body">El punto blanco eres tú y los verdes son lugares conocidos. Tu destino se ve más grande.</string>
+    <string key="page.T_R3S">Los radares disparan por encima de 90 km/h. Los badenes y los choques dañan el coche.</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">Llama a la grúa</string>
+    <string key="text.bumpOk">Badén pasado con suavidad</string>
+    <string key="text.fuelLow">¡Queda poca gasolina! Entra en la próxima gasolinera por el carril izquierdo</string>
+    <string key="car.5.name">Coche de Fórmula 1</string>
+    <string key="car.5.sub">Coche de carreras</string>
+    <string key="car.5.pros">El coche más rápido del juego, y se agarra como pegamento</string>
+    <string key="car.5.cons">Frágil: cada choque duele</string>
+  </city>
+</language>
