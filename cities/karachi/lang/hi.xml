@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karachi: names, places, cars, tour and card text. A key here wins over the same key in lang/hi.xml. -->
+<language code="hi" name="हिन्दी" dir="ltr">
+  <city>
+    <string key="page.T_WXON">धूल भरी हवा</string>
+    <string key="card.tag">27 किमी का चक्कर</string>
+    <string key="card.name">कराची का चक्कर</string>
+    <string key="card.text">मज़ार-ए-क़ायद, एम्प्रेस मार्केट, फ़्रियर हॉल, क्लिफ़्टन, सी व्यू के ऊँट और तूबा मस्जिद का बड़ा गुंबद। बाएँ चलें और रिक्शों को जगह दें।</string>
+    <string key="card.alt">शाहराह-ए-फ़ैसल पर रंगीन रिक्शा, पीछे सफ़ेद मज़ार-ए-क़ायद</string>
+    <string key="text.radio0">क़व्वाली एफ़एम</string>
+    <string key="text.radio1">रेडियो साहिल</string>
+    <string key="text.radio2">लियारी बीट्स</string>
+    <string key="page.title">कराची का चक्कर</string>
+    <string key="page.name">कराची का चक्कर</string>
+    <string key="page.eyebrow">Karachi · कराची</string>
+    <string key="page.alt">कराची की सड़कों पर ड्राइविंग</string>
+    <string key="page.blurb">एम्प्रेस मार्केट से मज़ार-ए-क़ायद के सफ़ेद मक़बरे के पास से, शाहराह-ए-फ़ैसल होते हुए डिफ़ेंस और तूबा के गुंबद तक, क्लिफ़्टन में समंदर किनारे जहाँ रेत पर ऊँट चलते हैं, और फ़्रियर हॉल व पुराने बंदरगाह से वापसी। पाकिस्तान में गाड़ियाँ बाईं ओर चलती हैं।</string>
+    <string key="page.T_MAPNOTE">सड़क मोटे तौर पर कराची की असली जगहों से गुज़रती है। पाकिस्तान में बाईं ओर चलते हैं, इसलिए धीमी लेन बाईं है। हॉर्न देने पर आगे वाली गाड़ी जगह देती है।</string>
+    <string key="page.T_R1S">कराची की मशहूर जगहों के बीच एक सफ़र चुनें, मज़ार-ए-क़ायद से सी व्यू या बंदरगाह तक, और मंज़िल तक पहुँचें।</string>
+    <string key="text.bumpSign">स्पीड ब्रेकर</string>
+    <string key="text.rateTop">क्या बात है! ड्राइविंग के उस्ताद!</string>
+    <string key="text.rateBad">ठीक है, पर और अभ्यास करो</string>
+    <string key="text.bumpHit">ब्रेकर! आराम से</string>
+    <string key="text.loadCity">कराची बन रहा है...</string>
+    <string key="text.currency">रुपये</string>
+    <string key="text.walkFalafel">बन कबाब! एक टक्कर माफ़</string>
+    <string key="text.walkLemon">गोला गंडा! अब तेज़ चलो</string>
+    <string key="text.walkCoffee">दूध पत्ती! सब रास्ता देते हैं</string>
+    <string key="text.kidsBus">मिनीबस</string>
+    <string key="text.kidsRickshaw">रिक्शा</string>
+    <string key="car.0.name">टोयोटा लैंड क्रूज़र</string>
+    <string key="car.0.sub">एसयूवी</string>
+    <string key="car.0.pros">मज़बूत, और ट्रैफ़िक रास्ता देता है</string>
+    <string key="car.0.cons">भारी और मोड़ने में सुस्त</string>
+    <string key="car.1.name">ऑटो रिक्शा</string>
+    <string key="car.1.sub">तीन पहिया</string>
+    <string key="car.1.pros">हर जगह से निकल जाता है, कम पेट्रोल पीता है और सवारी उठाता है</string>
+    <string key="car.1.cons">धीमा है, और तेज़ मोड़ पर झुक जाता है</string>
+    <string key="car.2.name">रंगीन मिनीबस</string>
+    <string key="car.2.sub">मिनीबस</string>
+    <string key="car.2.pros">अठारह सीटें यानी ज़्यादा किराया, और हर तरफ़ नक़्क़ाशी</string>
+    <string key="car.2.cons">लंबी, ऊँची और लेन बदलने में सुस्त</string>
+    <string key="car.3.name">सुज़ुकी मेहरान</string>
+    <string key="car.3.sub">छोटी कार</string>
+    <string key="car.3.pros">छोटी और फुर्तीली, पास से निकलने पर ज़्यादा अंक</string>
+    <string key="car.3.cons">तेज़ रफ़्तार पर ज़्यादा दम नहीं</string>
+    <string key="car.4.name">होंडा सिविक</string>
+    <string key="car.4.sub">सेडान</string>
+    <string key="car.4.pros">लंबी सड़कों पर तेज़ और आरामदेह</string>
+    <string key="car.4.cons"></string>
+    <string key="place.0">मज़ार-ए-क़ायद</string>
+    <string key="place.1">एम्प्रेस मार्केट</string>
+    <string key="place.2">फ़्रियर हॉल</string>
+    <string key="place.3">मोहट्टा पैलेस</string>
+    <string key="place.4">तीन तलवार</string>
+    <string key="place.5">बहरिया आइकन टावर</string>
+    <string key="place.6">सी व्यू</string>
+    <string key="place.7">मस्जिद-ए-तूबा</string>
+    <string key="place.8">मेरीवेदर टावर</string>
+    <string key="text.mabrook">मुबारक हो! +100</string>
+    <string key="tour.7.body">सफ़ेद बिंदु आप हैं और हरे बिंदु मशहूर जगहें हैं। आपकी मंज़िल बड़ी दिखती है।</string>
+    <string key="page.T_R3S">90 किमी/घं से ऊपर कैमरा फ़ोटो खींचता है। स्पीड ब्रेकर और टक्कर से गाड़ी को नुक़सान होता है।</string>
+    <string key="text.tollName"></string>
+    <string key="text.tollPrice"></string>
+    <string key="text.wreckedSub">क्रेन बुलाओ</string>
+    <string key="text.bumpOk">ब्रेकर आराम से पार</string>
+    <string key="text.fuelLow">पेट्रोल ख़त्म होने वाला है! अगले पंप पर बाईं लेन से मुड़ें</string>
+    <string key="car.5.name">फ़ॉर्मूला 1 कार</string>
+    <string key="car.5.sub">रेस कार</string>
+    <string key="car.5.pros">गेम की सबसे तेज़ कार, सड़क को गोंद की तरह पकड़ती है</string>
+    <string key="car.5.cons">नाज़ुक है, हर टक्कर भारी पड़ती है</string>
+  </city>
+</language>
