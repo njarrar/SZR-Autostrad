@@ -99,7 +99,7 @@ await step('age rating 4+', async () => {
   const decl = (await get(`/v1/appInfos/${info.id}/ageRatingDeclaration`)).data;
   const attributes = {};
   for (const [k, v] of Object.entries(decl.attributes)) {
-    if (typeof v === 'boolean' || /^(gambling|unrestrictedWebAccess|lootBox|messagingAndChat|userGeneratedContent|advertising|parentalControls|ageAssurance|healthOrWellnessTopics|seventeenPlus|socialMedia|socialMediaAgeRestricted)$/.test(k)) attributes[k] = false;
+    if (typeof v === 'boolean' || /^(gambling|unrestrictedWebAccess|lootBox|messagingAndChat|userGeneratedContent|advertising|parentalControls|ageAssurance|healthOrWellnessTopics|seventeenPlus|socialMedia|socialMediaAgeRestricted|datingAndRelationships|sharedLocation)$/.test(k)) attributes[k] = false;
     else if (k === 'kidsAgeBand' || k === 'gracRatingClassificationNumber' || k === 'ageRatingOverride' || k === 'ageRatingOverrideV2' || k === 'koreaAgeRatingOverride' || k === 'developerAgeRatingInfoUrl') continue;
     else attributes[k] = 'NONE';
   }
