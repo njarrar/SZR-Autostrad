@@ -34,8 +34,8 @@ const REVIEW_NOTES = [
   '- Pixel look: Settings > Display > Look.',
   '- Radio: the radio button at the top while driving.',
   '- Taxi, matatu, Coaster bus, Formula 1 car: the car list on the menu.',
-  '- Other cities: the back arrow at the top of the menu, or All cities on the pause screen.',
-  '- English and Arabic: the language button on the city list.',
+  '- 15 cities: the back arrow at the top of the menu, or All cities on the pause screen, opens the city list. It has a search box and region buttons.',
+  '- Languages (English, Arabic, Urdu, Bengali, Spanish, Persian, Hindi): the language button at the top of the menu or the welcome screen opens the list. First launch uses the phone language when it is one of these, else English.',
   '- With a hardware keyboard: arrows or WASD drive, Space horn, N nitro, C camera, R radio, V pixel look, P pause. Each one also has a button on screen or in Settings.',
 ].join('\n');
 
