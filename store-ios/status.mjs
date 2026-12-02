@@ -29,3 +29,4 @@ for (const s of subs) {
 for (const v of vers) console.log('version id', v.id, v.attributes.versionString);
 const builds = (await get(`/v1/builds?filter[app]=${app.id}&sort=-uploadedDate&limit=5`)).data;
 for (const b of builds) console.log('build', b.attributes.version, b.attributes.processingState, 'uploaded', b.attributes.uploadedDate, 'expired', b.attributes.expired);
+// checked 2026-12-02
