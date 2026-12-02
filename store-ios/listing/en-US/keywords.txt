@@ -1,1 +1,1 @@
-Amman,Jordan,Riyadh,Saudi,Nairobi,matatu,Johannesburg,Arabic,kids,pixel,taxi,UAE,Haitham,ring road
+Riyadh,New York,Havana,Mumbai,Karachi,Tehran,Dhaka,Madrid,Milan,Los Angeles,Nairobi,kids,taxi
