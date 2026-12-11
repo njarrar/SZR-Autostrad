@@ -2,6 +2,9 @@
 # Each store gets the entries newer than the version its players have now, up to the version in
 # the build, so neither store tells players about a change their build does not have yet.
 
+## 2.38
+A new way to drive: every landmark on your trip is now a photo stop. Slow down as you pass it and your passenger takes its photo, which goes in your postcard album. Watch the new comfort meter: hard braking, speeding and close passes upset your passenger, and a calm ride earns more points and stars.
+
 ## 2.37
 Ten new cities: Paris, Madrid, Milan, Los Angeles, New York, Karachi, Dhaka, Havana, Tehran and Mumbai. The game now also speaks Urdu, Bengali, Spanish, Persian and Hindi: tap the language button at the top of the menu to pick one.
 

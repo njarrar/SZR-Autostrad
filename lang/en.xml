@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">New trip</string>
     <string key="page.T_HOWTO">How to play</string>
     <string key="page.T_R1">Finish your trip</string>
-    <string key="page.T_R2">Pass cars for points</string>
-    <string key="page.T_R2S">Pass a car close and faster than it to earn points. Passes in a row multiply them.</string>
+    <string key="page.T_R2">Snap the landmarks</string>
+    <string key="page.T_R2S">Slow down past each landmark so your passenger can take its photo. Keep the ride calm for more points.</string>
     <string key="page.T_R3">Watch for fines</string>
     <string key="page.T_WTOUR">Guided tour</string>
     <string key="page.T_WSKIP">I can drive, let me play</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">Where to</string>
     <string key="tour.5.body">This shows where you're going and how far is left. In free drive it shows how far you've gone.</string>
     <string key="tour.6.title">Points and fines</string>
-    <string key="tour.6.body">Points grow with distance and close passes. Cameras and crashes cost fines instead. If damage fills up, the car breaks down.</string>
+    <string key="tour.6.body">Points come from landmark photos and a calm ride. Cameras and crashes cost fines. If damage fills up, the car breaks down.</string>
     <string key="tour.7.title">Map</string>
-    <string key="tour.8.title">Close passes</string>
-    <string key="tour.8.body">Pass cars close while going faster than them to earn points. Several in a row multiply the points.</string>
+    <string key="tour.8.title">Photo stops</string>
+    <string key="tour.8.body">Slow down as you pass a landmark and your passenger takes its photo. Hard braking, speeding and close passes upset them.</string>
     <string key="tour.9.title">Pause</string>
     <string key="tour.9.keys"><![CDATA[Pause the game here and change the camera and sound. <kbd>C</kbd> changes the camera and <kbd>P</kbd> pauses.]]></string>
     <string key="tour.9.touch">Pause the game here and change the camera, horn side and sound.</string>
@@ -306,11 +306,19 @@
     <string key="text.kidsBig">Big car</string>
     <string key="text.kidsPickup">Pickup</string>
     <string key="text.kidsSmall">Little car</string>
+    <string key="page.T_COMFORT">Comfort</string>
+    <string key="text.rPhotos">Photos</string>
+    <string key="text.rComfort">Comfort</string>
+    <string key="text.photoTaken">Photo taken</string>
+    <string key="text.photoBlur">Too fast! The photo of {place} is blurry</string>
+    <string key="text.photoAhead">Photo stop: {place}. Slow to {kmh}</string>
+    <string key="text.tooClose">Too close!</string>
+    <string key="text.rCalm">Calm ride</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">Drive real roads in cities around the world</string>
-    <string key="intro">3D driving games on real roads. Pick a city, pick a trip between its landmarks, and pass cars without crashing or getting caught by a speed camera.</string>
+    <string key="intro">3D driving games on real roads. Pick a city, pick a trip between its landmarks, and drive calmly so your passenger can photograph each one.</string>
     <string key="introWeb">Plays in the browser on a computer or a phone.</string>
     <string key="introShort">3D driving games on real roads. Pick a city and go.</string>
     <string key="play">Play</string>
@@ -326,8 +334,8 @@
     <string key="last">Play again</string>
     <string key="how1t">Driving</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> gas, <kbd>↓</kbd> brake, <kbd>←</kbd> <kbd>→</kbd> change lane, <kbd>Space</kbd> horn, <kbd>N</kbd> nitro. On a phone, use the buttons on screen.]]></string>
-    <string key="how2t">Points</string>
-    <string key="how2">Every kilometer earns points. Close, fast passes earn more, and passes in a row multiply them.</string>
+    <string key="how2t">Photos</string>
+    <string key="how2">Slow down past a landmark to take its photo. Each photo earns points and a postcard. A calm ride earns more.</string>
     <string key="how3t">Fines</string>
     <string key="how3">Speed cameras, crashes, scraping the barrier and speed bumps cost fines and damage the car.</string>
     <string key="how4t">First time?</string>

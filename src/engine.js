@@ -5107,8 +5107,8 @@ function roadEvent(dt, hornTap, hornHeld) {
   if (!ev.kind) {
     if (game.tour || player.v < 12) return '';
     game.evT -= dt; if (game.evT > 0) return '';
-    game.evT = mr(45, 80);
-    evStart(mpick(['amb', 'wed', 'tail'].filter((k) => k !== ev.last)));
+    game.evT = mr(70, 120);
+    evStart('amb');
   }
   ev.t += dt;
   let txt = '', beam = '';
@@ -5349,7 +5349,7 @@ function saveAlbum() { store.set('album', album); }
 
 // kids mode keeps its own car, so the grown-up's pick stays as it was
 const curCar = () => game.kids ? settings.kidsCar : settings.car;
-const game = { mode: 'menu', time: 0, dist: 0, startT: 0, tripLen: 0, dest: null, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 10000, nextShop: 25000, crashCool: 0, shake: 0, lastS: 0, paused: false, free: false, lap: false, count: 0, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: 40, hornWas: false, pax: 0, fares: 0, fuel: 100, fuelWarned: false };
+const game = { mode: 'menu', time: 0, dist: 0, startT: 0, tripLen: 0, dest: null, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 10000, nextShop: 25000, crashCool: 0, shake: 0, lastS: 0, paused: false, free: false, lap: false, count: 0, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: 40, hornWas: false, pax: 0, fares: 0, fuel: 100, fuelWarned: false, photos: 0, blurs: 0, photoPts: 0, photoTotal: 0, comfort: 100, comfortCool: 0 };
 
 // ---------- input ----------
 const keys = {};
@@ -5693,15 +5693,15 @@ function updateFxCanvas(dt) {
 const hud = {
   speed: $('#hSpeed'), limit: $('#hLimit'), time: $('#hTime'), score: $('#hScore'), viol: $('#hViol'), dmg: $('#hDmgBar'),
   next: $('#hNext'), remain: $('#hRemain'), toast: $('#toast'), warn: $('#warn'), weave: $('#hWeave'), gear: $('#hGear'), rpm: $('#hRpm'), nitro: $('#hNitro'), nitroBtn: $('#btnNitro'), beam: $('#beam'),
-  pax: $('#hPax'), fuel: $('#hFuelBar'), chipPax: $('#chipPax'), chipFuel: $('#chipFuel'), walkFill: $('#walkFill'), walkPct: $('#walkPct')
+  pax: $('#hPax'), fuel: $('#hFuelBar'), chipPax: $('#chipPax'), chipFuel: $('#chipFuel'), walkFill: $('#walkFill'), walkPct: $('#walkPct'), comfort: $('#hComfort')
 };
 let toastTimer = 0;
 // a pixel postcard of the landmark slides down from the top for a few seconds
 let postcardTimer = 0;
-function showPostcard(lm) {
+function showPostcard(lm, photo) {
   const box = $('#postcard'); if (!box) { toast(`${T.cardUnlocked} ${lm.name}`, 'good'); return; }
   box.querySelector('img').src = POSTCARD.url(C.id, lm.idx);
-  box.querySelector('small').textContent = T.cardUnlocked.replace(/[:：]\s*$/, '');
+  box.querySelector('small').textContent = photo ? T.photoTaken : T.cardUnlocked.replace(/[:：]\s*$/, '');
   box.querySelector('b').textContent = lm.name;
   box.classList.add('show'); clearTimeout(postcardTimer);
   postcardTimer = setTimeout(() => box.classList.remove('show'), 4000);
@@ -5769,7 +5769,10 @@ function startTrip(opts) {
   trafficLevel = opts.traffic != null ? opts.traffic : settings.traffic;
   player.t = tOfS(tr.from.s) + 30; player.d = laneD(Math.min(1, LANES - 1)); player.v = 0; player.cruise = 40 / 3.6; player.lat = 0; player.steer = 0; player.laneT = Math.min(1, LANES - 1); player.dmg = 0;
   const initPax = player.paxCap > 0 ? Math.min(2, player.paxCap) : 0;
-  Object.assign(game, { mode: 'drive', time: 0, dist: 0, startT: player.t, tripLen: tr.free ? 0 : tr.len - 30, dest: tr.free ? null : tr.to, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 5000, nextShop: 25000, crashCool: 0, scrapeCool: 0, shake: 0, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: mr(25, 45), paused: false, free: !!tr.free, lap: !!tr.lap, trip: tr, tour: !!opts.tour, lastOpts: opts.tour ? { free: true } : opts, pax: initPax, fares: 0, fuel: 100, fuelWarned: false, warnTxt: '' });
+  Object.assign(game, { mode: 'drive', time: 0, dist: 0, startT: player.t, tripLen: tr.free ? 0 : tr.len - 30, dest: tr.free ? null : tr.to, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 5000, nextShop: 25000, crashCool: 0, scrapeCool: 0, shake: 0, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: mr(25, 45), paused: false, free: !!tr.free, lap: !!tr.lap, trip: tr, tour: !!opts.tour, lastOpts: opts.tour ? { free: true } : opts, pax: initPax, fares: 0, fuel: 100, fuelWarned: false, warnTxt: '', photos: 0, blurs: 0, photoPts: 0, photoTotal: 0, comfort: 100, comfortCool: 0 });
+  // the landmarks this trip passes, the destination included: each one is a photo stop
+  game.photoSet = tr.free ? null : new Set(LMS.filter((lm) => aheadDist(sOfT(player.t), lm.s) <= game.tripLen + 5).map((lm) => lm.idx));
+  game.photoTotal = game.photoSet ? game.photoSet.size : 0;
   game.lastS = sOfT(player.t);
   for (const ev of events) {
     ev.lastT = null; ev.doneT = ev.skipT = null;
@@ -5899,13 +5902,16 @@ function finishTrip(reason) {
   const baseScore = computeScore();
   const cleanMul = reason === 'arrive' ? (viol === 0 ? 1.25 : viol === 1 ? 1.1 : 1) : 1;
   const cleanBonus = Math.round(baseScore * (cleanMul - 1));
-  const score = baseScore + cleanBonus;
+  // a calm ride pays on arrival: 5 points for each point of comfort left
+  const calmBonus = reason === 'arrive' ? Math.round(game.comfort) * 5 : 0;
+  const score = baseScore + cleanBonus + calmBonus;
   const tripIdx = game.free ? tripList().length - 1 : settings.trip;
   const key = 'best:' + settings.dir + ':' + tripIdx;
   const best = store.get(key, 0);
   if ((reason === 'arrive' || game.free) && score > best) store.set(key, score);
+  const comfortOk = Math.round(game.comfort), allPhotos = game.photos >= game.photoTotal, halfPhotos = game.photos * 2 >= game.photoTotal;
+  const stars = viol === 0 && allPhotos && comfortOk >= 70 ? 3 : comfortOk >= 40 && halfPhotos ? 2 : 1;
   if (reason === 'arrive' && !game.free) {
-    const stars = viol === 0 && game.weaves >= 3 ? 3 : viol <= 2 ? 2 : 1;
     const sKey = 'stars:' + settings.dir + ':' + tripIdx;
     if (stars > store.get(sKey, 0)) store.set(sKey, stars);
   }
@@ -5913,16 +5919,17 @@ function finishTrip(reason) {
   $('#rSub').textContent = reason === 'arrive' ? (game.dest ? game.dest.name : '') : T.wreckedSub;
   const rows = [
     [T.rTime, fmtTime(game.time)], [T.rDist, (game.dist / 1000).toFixed(1) + ' ' + T.km], [T.rAvg, fmt(game.time > 0 ? game.dist / game.time * 3.6 : 0) + ' ' + T.kmh],
-    [T.rWeave, fmt(game.weaves)], [T.rRadar, fmt(game.radar)], [T.rCrash, fmt(game.crashes)], [T.rFines, fmt(game.fines) + ' ' + C.currency]
+    [T.rPhotos, game.free ? fmt(game.photos) : ISO(fmt(game.photos) + '/' + fmt(game.photoTotal))], [T.rComfort, Math.round(game.comfort) + '%'], [T.rRadar, fmt(game.radar)], [T.rCrash, fmt(game.crashes)], [T.rFines, fmt(game.fines) + ' ' + C.currency]
   ];
   if (game.fares > 0) rows.push([T.rFares || T.rExtra, ISO('+' + fmt(game.fares * (C.fareMul || 1))) + ' ' + C.currency]);
   if (game.extraPts || cleanBonus) rows.push([T.rExtra, ISO('+' + fmt(game.extraPts + cleanBonus))]);
+  if (calmBonus) rows.push([T.rCalm, ISO('+' + fmt(calmBonus))]);
   if (C.tollsAt) rows.push([T.tollName, fmt(game.tolls) + ' ' + C.currency]);
   $('#rStats').innerHTML = rows.map(([k, v]) => `<div class="stat"><span>${k}</span><b dir="auto">${v}</b></div>`).join('');
   $('#rScore').textContent = fmt(score);
   $('#rBest').textContent = (reason === 'arrive' || game.free) ? (score > best ? T.newBest : T.best + ' ' + fmt(best)) : '';
-  const starsTxt = reason === 'arrive' ? (viol === 0 && game.weaves >= 3 ? '★★★ · ' : viol <= 2 ? '★★☆ · ' : '★☆☆ · ') : '';
-  $('#rRate').textContent = starsTxt + (reason !== 'arrive' ? T.rateBad : viol === 0 && game.weaves >= 3 ? T.rateTop : viol <= 2 ? T.rateMid : T.rateBad);
+  const starsTxt = reason === 'arrive' ? ['', '★☆☆ · ', '★★☆ · ', '★★★ · '][stars] : '';
+  $('#rRate').textContent = starsTxt + (reason !== 'arrive' ? T.rateBad : stars === 3 ? T.rateTop : stars === 2 ? T.rateMid : T.rateBad);
   showScreen('#result');
 }
 function finishWalk(reason) {
@@ -5943,15 +5950,33 @@ function radarFine(over) {
   let f = tiers[0][1]; for (const [k, v] of tiers) if (over > k) f = v;
   return f;
 }
-function computeScore() { if (game.walk) return walkScore(); return Math.max(0, Math.round(game.dist / 10 + game.weavePts + game.extraPts + game.bonus + game.fares * 8)); }
+function computeScore() { if (game.walk) return walkScore(); return Math.max(0, Math.round(game.dist / 10 + game.photoPts + game.extraPts + game.bonus + game.fares * 8)); }
+// ---------- photo stops and the comfort meter ----------
+// the slowest a car must go past a landmark for a sharp photo, and how far ahead the hint shows
+const PHOTO_KMH = Math.max(30, Math.round(C.limit * 0.5 / 5) * 5), PHOTO_ZONE = 320;
+function comfortHit(n, msg) {
+  game.comfort = Math.max(0, game.comfort - n); game.comfortCool = 2.5;
+  if (msg) { hud.weave.textContent = msg + '  -' + n; hud.weave.classList.remove('pop'); void hud.weave.offsetWidth; hud.weave.classList.add('pop'); }
+}
+// braking, speeding and nitro shake the passenger; calm driving wins their comfort back slowly
+function comfortStep(dt, brakeAmt) {
+  const over = player.v * 3.6 > C.limit + C.tolerance;
+  let drop = 0;
+  if (brakeAmt > 0 && player.v > 8) drop += 3 * brakeAmt;
+  if (over) drop += 4;
+  if (game.boost > 0) drop += 8;
+  if (drop > 0) { game.comfort = Math.max(0, game.comfort - drop * dt); game.comfortCool = Math.max(game.comfortCool, 1); }
+  else if (game.comfortCool > 0) game.comfortCool -= dt;
+  else game.comfort = Math.min(100, game.comfort + dt * 1.5);
+}
 // cameras and crashes cost fines and damage, not points, so the score never drops back to 0
-function tourEndShown() { return !$('#tourEnd').hidden; }
+function tourEndShown() { return !$('#guideEnd').hidden; }
 function togglePause() {
   if (game.mode !== 'drive' || tourEndShown()) return;
   game.paused = !game.paused; game.nitroReq = false; radioMenuOpen(false);
   SND.radio.pause(game.paused); if (game.paused) { SND.siren(null); hud.beam.dataset.c = ''; if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {} }
   showScreen(game.paused ? '#pause' : null);
-  if (tour) $('#tour').hidden = game.paused;
+  if (tour) $('#guide').hidden = game.paused;
 }
 function toMenu() {
   if (game.mode === 'drive' && game.free && !game.tour && !game.kids && !game.walk) {
@@ -5961,7 +5986,7 @@ function toMenu() {
   clearTimeout(postcardTimer); const pc = $('#postcard'); if (pc) pc.classList.remove('show');
   const kConf = $('#kConf'); if (kConf) kConf.innerHTML = '';
   if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {}
-  const wasKids = game.kids; game.kids = false; kidsClear(); $('#kidsUI').hidden = true; if (wasKids) { buildPlayer(); applyTime(); } clearFx(); evEnd(); resetStops(); walkClear(); game.walk = null; if (haitham) haitham.g.visible = false; if (player.group) player.group.visible = true; $('#hud').classList.remove('walk'); $('#touch').classList.remove('walk'); SND.radio.stop(); radioMenuOpen(false); $('#count').hidden = true; if (tour) { tour = null; $('#tour').hidden = true; } resetInputs(); renderTrips(); renderBooklet(); game.mode = 'menu'; game.paused = false; $('#hud').hidden = true; $('#touch').hidden = true; if (settings.kids) kidsHome(0); else showScreen('#menu'); placeMenuCar();
+  const wasKids = game.kids; game.kids = false; kidsClear(); $('#kidsUI').hidden = true; if (wasKids) { buildPlayer(); applyTime(); } clearFx(); evEnd(); resetStops(); walkClear(); game.walk = null; if (haitham) haitham.g.visible = false; if (player.group) player.group.visible = true; $('#hud').classList.remove('walk'); $('#touch').classList.remove('walk'); SND.radio.stop(); radioMenuOpen(false); $('#count').hidden = true; if (tour) { tour = null; $('#guide').hidden = true; } resetInputs(); renderTrips(); renderBooklet(); game.mode = 'menu'; game.paused = false; $('#hud').hidden = true; $('#touch').hidden = true; if (settings.kids) kidsHome(0); else showScreen('#menu'); placeMenuCar();
 }
 function zeroChip(el, on) { if (el._zero !== on) { el._zero = on; el.parentNode.classList.toggle('zero', on); } }
 let lastFocus = null;
@@ -6130,6 +6155,7 @@ function step(dt) {
           player.dmg += (sideSwipe ? (4 + relV * 0.24) : (6 + relV * 0.42)) * player.tough;
         }
         game.shake = sideSwipe ? 0.35 : 0.6; game.combo = 0; game.comboT = 0;
+        if (!game.tour && !game.kids) comfortHit(sideSwipe ? 12 : 20);
         player.cruise = Math.min(player.cruise, player.v * 0.85);
         if (Math.abs(dd) > 0.8) player.laneT = clamp(Math.round((player.d - MED - SH) / LW - 0.5 - Math.sign(dd) * 0.5), 0, LANES - 1);
         if (game.kids) { kidsOops(); continue; }
@@ -6143,14 +6169,10 @@ function step(dt) {
     if (!c.passed && dt2 < -lenSum) {
       c.passed = true;
       if (Math.abs(dd) < 6.5 && player.v > c.v + 3) SND.passBy((Math.sign(dd) || 1) * HAND, sizeOf(c.kind), 1 - Math.abs(dd) / 7.5);
-      if (Math.abs(dd) < 3.8 && player.v > c.v + 3 && player.v > 15 && !game.kids) {
-        game.weaves++; game.combo = game.comboT > 0 ? Math.min(10, game.combo + 1) : 1; game.comboT = 3;
-        const roleMul = player.role === 'weave' ? 1.2 : player.role === 'vip' ? 1.15 : 1;
-        const pts = Math.round(40 * game.combo * roleMul); game.weavePts += pts;
-        hud.weave.textContent = T.weave + (game.combo > 1 ? ' x' + game.combo : '') + '  +' + pts; hud.weave.classList.remove('pop'); void hud.weave.offsetWidth; hud.weave.classList.add('pop');
-        spawnFxText(P.x, P.y + 2.0, P.z, '+' + pts, '#38d996');
-        SND.combo(game.combo); vibrate(game.combo >= 3 ? [20, 30, 20] : 12); game.nitro = Math.min(1, game.nitro + (player.role === 'weave' ? 0.12 : 0.1));
-        if (Math.random() < 0.3) SND.otherHorn(dd * HAND, 8, C.horn);
+      // a close pass at speed scares the passenger: no points for it, the comfort meter drops
+      if (Math.abs(dd) < 3.8 && player.v > c.v + 3 && player.v > 15 && !game.kids && !game.tour) {
+        game.weaves++;
+        comfortHit(6, T.tooClose);
       }
     } else if (c.passed && dt2 > lenSum) { c.passed = false; if (Math.abs(dd) < 6.5 && c.v > player.v + 3) SND.passBy((Math.sign(dd) || 1) * HAND, sizeOf(c.kind), 1 - Math.abs(dd) / 7.5); }
   }
@@ -6168,12 +6190,12 @@ function step(dt) {
   const evTxt = game.kids ? '' : roadEvent(dt, hornTap, horn);
   // events & landmark postcards
   const sNow = sOfT(player.t), sPrev = sOfT(prevT); const moved = player.t - prevT;
-  let warnTxt = '';
+  let warnTxt = '', radarWarn = false;
   // kids skip cameras, bumps, tolls, stops and fuel: nothing to pay or fail
   if (!game.kids) for (const ev of events) {
     const ahead = aheadDist(sNow, ev.s), prevAhead = aheadDist(sPrev, ev.s);
     if (ev.type === 'radar' && ahead < 350) {
-      warnTxt = T.radarAhead + ' ' + Math.round(ahead) + ' ' + T.meters;
+      warnTxt = T.radarAhead + ' ' + Math.round(ahead) + ' ' + T.meters; radarWarn = true;
       if (!game.tour && ahead < 260 && game.time > (game.radarBeepT || 0)) {
         const fast = player.v * 3.6 > C.limit + C.tolerance;
         game.radarBeepT = game.time + (fast ? 0.55 : 1.1);
@@ -6188,7 +6210,7 @@ function step(dt) {
       if (ev.type === 'radar') {
         if (kmh > C.limit + C.tolerance && !game.tour) {
           const fine = radarFine(kmh - C.limit);
-          game.radar++; game.fines += fine; game.combo = 0; game.comboT = 0; game.nitro = Math.max(0, game.nitro - 0.25);
+          game.radar++; game.fines += fine; game.combo = 0; game.comboT = 0; game.nitro = Math.max(0, game.nitro - 0.25); comfortHit(5);
           toast(T.flash + ' ' + Math.round(kmh) + ' ' + T.kmh + ' · ' + fine + ' ' + C.currency, 'bad'); flash(); SND.cue('flash'); vibrate([60, 40, 60]);
         } else {
           if (!game.tour) { game.extraPts += 75; game.nitro = Math.min(1, game.nitro + 0.1); spawnFxText(P.x, P.y + 2.2, P.z, '+75', '#38d996'); }
@@ -6196,7 +6218,7 @@ function step(dt) {
         }
       } else if (ev.type === 'bump') {
         player.heaveV += clamp(kmh / 55, 0.35, 1.4);
-        if (kmh > 35) { if (!game.tour) player.dmg += (kmh - 35) * 0.22 * player.tough; game.shake = 0.5; game.bumps++; toast(T.bumpHit, 'bad'); SND.bump((kmh - 35) / 15); vibrate(80); } else toast(T.bumpOk, 'good');
+        if (kmh > 35) { if (!game.tour) { player.dmg += (kmh - 35) * 0.22 * player.tough; comfortHit(10); } game.shake = 0.5; game.bumps++; toast(T.bumpHit, 'bad'); SND.bump((kmh - 35) / 15); vibrate(80); } else toast(T.bumpOk, 'good');
       } else if (ev.type === 'toll') {
         if (!game.tour) { game.tolls += C.tollFee; toast(T.tollName + ' · ' + C.tollFee + ' ' + C.currency); SND.cue('toll'); }
       } else if (ev.type === 'paxStop' && player.paxCap > 0) {
@@ -6215,16 +6237,23 @@ function step(dt) {
       }
     }
   }
-  // Unlock Landmark Postcards when driving past landmarks
-  if (moved > 0 && !game.tour) {
+  // photo stops: slow down past a landmark and the passenger takes its photo, which is also its postcard
+  if (!game.tour && !game.kids) {
     for (const lm of LMS) {
-      if (!album[lm.idx] && aheadDist(sPrev, lm.s) <= moved) {
-        album[lm.idx] = 1; saveAlbum();
-        showPostcard(lm);
-        spawnFxText(P.x, P.y + 2.6, P.z, `★ ${lm.name}`, '#fbbf24');
-        SND.cue('bonus');
-      }
+      if (game.photoSet && !game.photoSet.has(lm.idx)) continue;
+      const ahead = aheadDist(sNow, lm.s);
+      if (moved > 0 && aheadDist(sPrev, lm.s) <= moved) {
+        const kmh = player.v * 3.6;
+        if (kmh <= PHOTO_KMH + 2) {
+          game.photos++; const pts = 300 + Math.round(game.comfort * 2); game.photoPts += pts;
+          if (!album[lm.idx]) { album[lm.idx] = 1; saveAlbum(); }
+          showPostcard(lm, true); flash();
+          spawnFxText(P.x, P.y + 2.6, P.z, '+' + pts, '#fbbf24');
+          SND.cue('bonus'); vibrate([15, 30, 15]);
+        } else { game.blurs++; toast(T.photoBlur.replace('{place}', lm.name), 'bad'); SND.cue('bad'); }
+      } else if (ahead < PHOTO_ZONE && !radarWarn) warnTxt = T.photoAhead.replace('{place}', lm.name).replace('{kmh}', PHOTO_KMH) + ' · ' + Math.round(ahead) + ' ' + T.meters;
     }
+    comfortStep(dt, brakeAmt);
   }
   if (!warnTxt) warnTxt = evTxt;
   game.warnTxt = warnTxt;
@@ -6271,6 +6300,7 @@ function drawHud() {
   setText(hud.time, fmtTime(game.time)); setText(hud.score, fmt(pts)); setText(hud.viol, viol);
   // points and fines show once there is something to show
   zeroChip(hud.score, !pts); zeroChip(hud.viol, !viol);
+  if (hud.comfort) { const cf = Math.round(game.comfort); setText(hud.comfort, cf + '%'); setClass(hud.comfort.parentNode, 'low', cf < 40); }
   if (hud.pax && player.paxCap > 0) setText(hud.pax, `${game.pax}/${player.paxCap}`);
   if (hud.fuel) setStyle(hud.fuel, 'width', Math.round(game.fuel) + '%');
   setStyle(hud.dmg, 'width', Math.round(player.dmg) + '%');
@@ -6565,7 +6595,7 @@ function syncSettingsUI() {
   segmented('#segMusic', 'music', () => { SND.apply(settings); if (game.mode === 'drive') radioStart(); });
   segmented('#segVib', 'vib', () => { SND.apply(settings); vibrate([20, 40, 20]); });
   segmented('#segAutoQ', 'autoQ', applyQuality);
-  $('#vibRow').hidden = !SND.canVibrate;
+  $('#buzzRow').hidden = !SND.canVibrate;
   for (const [id, key] of [['#rSteer', 'steerFeel'], ['#rBrake', 'brakeFeel'], ['#rEngine', 'volEngine'], ['#rFx', 'volFx'], ['#rHorn', 'volHorn'], ['#rMusic', 'volMusic']]) {
     const el = $(id); el.value = settings[key];
     el.oninput = () => { settings[key] = +el.value; saveSettings(); SND.apply(settings); };
@@ -6991,7 +7021,7 @@ function startTour() {
   showScreen(null);
   startTrip({ free: true, traffic: 0, tour: true });
   tour = { i: -1, max: 0 };
-  $('#tour').hidden = false;
+  $('#guide').hidden = false;
   nextTourStep();
 }
 function nextTourStep() { showTourStep(tour.i + 1); }
@@ -7003,15 +7033,15 @@ function showTourStep(i) {
   tour.max = Math.max(tour.max, i);
   const st = TT.steps[tour.i];
   tour.done = false; tour.v0 = player.v; tour.d0 = player.d; tour.t0 = performance.now();
-  $('#tourStep').textContent = (tour.i + 1) + ' / ' + TT.steps.length;
-  $('#tourTitle').textContent = st.title;
-  $('#tourBody').innerHTML = tourBody(st);
-  $('#tourDots').innerHTML = TT.steps.map((_, idx) => `<button type="button" data-i="${idx}" aria-label="${idx + 1} / ${TT.steps.length}" ${idx > tour.max ? 'disabled' : ''} class="${idx < tour.i ? 'past' : idx === tour.i ? 'now' : ''}${idx <= tour.max && idx !== tour.i ? ' seen' : ''}"></button>`).join('');
-  $('#tourBack').hidden = tour.i === 0;
-  $('#tourNext').hidden = !!st.wait && tour.i >= tour.max;
-  $('#tourTry').hidden = !st.wait;
-  $('#tourTry').textContent = TT.tryIt;
-  $('#tourTry').classList.remove('ok');
+  $('#guideStep').textContent = (tour.i + 1) + ' / ' + TT.steps.length;
+  $('#guideTitle').textContent = st.title;
+  $('#guideBody').innerHTML = tourBody(st);
+  $('#guideDots').innerHTML = TT.steps.map((_, idx) => `<button type="button" data-i="${idx}" aria-label="${idx + 1} / ${TT.steps.length}" ${idx > tour.max ? 'disabled' : ''} class="${idx < tour.i ? 'past' : idx === tour.i ? 'now' : ''}${idx <= tour.max && idx !== tour.i ? ' seen' : ''}"></button>`).join('');
+  $('#guideBack').hidden = tour.i === 0;
+  $('#guideNext').hidden = !!st.wait && tour.i >= tour.max;
+  $('#guideTry').hidden = !st.wait;
+  $('#guideTry').textContent = TT.tryIt;
+  $('#guideTry').classList.remove('ok');
   placeTour();
 }
 function tourTarget() {
@@ -7029,7 +7059,7 @@ function tourTarget() {
 }
 function placeTour() {
   if (!tour) return;
-  const hole = $('#tourHole'), card = $('#tourCard');
+  const hole = $('#guideHole'), card = $('#guideCard');
   const el = tourTarget();
   const vw = innerWidth, vh = innerHeight;
   if (el) {
@@ -7059,24 +7089,24 @@ function tourCheck(inp) {
   if (st.wait === 'brake') ok = inp.brake && (player.v < tour.v0 - 3 || player.v < 1);
   if (st.wait === 'horn') ok = inp.horn;
   if (ok) {
-    tour.done = true; $('#tourTry').textContent = TT.nice; $('#tourTry').classList.add('ok'); SND.cue('ok');
+    tour.done = true; $('#guideTry').textContent = TT.nice; $('#guideTry').classList.add('ok'); SND.cue('ok');
     const cur = tour, ci = tour.i; setTimeout(() => { if (tour === cur && tour.i === ci) nextTourStep(); }, 900);
   }
 }
 function endTour() {
-  tour = null; $('#tour').hidden = true; store.set('toured', 1);
-  game.paused = true; SND.radio.pause(true); resetInputs(); $('#touch').hidden = true; showScreen('#tourEnd');
+  tour = null; $('#guide').hidden = true; store.set('toured', 1);
+  game.paused = true; SND.radio.pause(true); resetInputs(); $('#touch').hidden = true; showScreen('#guideEnd');
 }
 function skipTour() {
-  tour = null; $('#tour').hidden = true; store.set('toured', 1); game.tour = false; toMenu();
+  tour = null; $('#guide').hidden = true; store.set('toured', 1); game.tour = false; toMenu();
 }
-$('#tourNext').onclick = nextTourStep;
-$('#tourBack').onclick = () => showTourStep(tour.i - 1);
-$('#tourDots').onclick = (e) => { const d = e.target.closest('button.seen'); if (d) showTourStep(+d.dataset.i); };
+$('#guideNext').onclick = nextTourStep;
+$('#guideBack').onclick = () => showTourStep(tour.i - 1);
+$('#guideDots').onclick = (e) => { const d = e.target.closest('button.seen'); if (d) showTourStep(+d.dataset.i); };
 {
   // swipe toward the start of the line to go forward through seen steps, the other way to go back (mirrored in Arabic)
   let sw = null;
-  const card = $('#tourCard');
+  const card = $('#guideCard');
   card.addEventListener('pointerdown', (e) => { if (!e.target.closest('button')) sw = { x: e.clientX, y: e.clientY }; });
   // hold on to the finger once it really moves, so a swipe that ends off the card still counts and taps stay taps
   card.addEventListener('pointermove', (e) => { if (sw && !sw.cap && Math.abs(e.clientX - sw.x) > 12) { sw.cap = true; try { card.setPointerCapture(e.pointerId); } catch (err) { /* old browsers */ } } });
@@ -7089,13 +7119,13 @@ $('#tourDots').onclick = (e) => { const d = e.target.closest('button.seen'); if 
   });
   card.addEventListener('pointercancel', () => { sw = null; });
 }
-$('#tourSkip').onclick = skipTour;
+$('#guideSkip').onclick = skipTour;
 $('#btnTour').onclick = startTour;
 $('#wTour').onclick = () => { store.set('welcomed', 1); startTour(); };
 $('#wSkip').onclick = () => { store.set('welcomed', 1); showScreen('#menu'); };
 $('#teDrive').onclick = () => {
   showScreen(null); game.paused = false; game.tour = false; $('#touch').hidden = !isTouch(); game.lastOpts = { free: true };
-  Object.assign(game, { time: 0, dist: 0, startT: player.t, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 5000, nextShop: 25000, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: mr(25, 45), pax: player.paxCap > 0 ? Math.min(2, player.paxCap) : 0, fares: 0, fuel: 100, fuelWarned: false, warnTxt: '' });
+  Object.assign(game, { time: 0, dist: 0, startT: player.t, weaves: 0, combo: 0, comboT: 0, weavePts: 0, radar: 0, crashes: 0, fines: 0, tolls: 0, bumps: 0, bonus: 0, nextBonus: 5000, nextShop: 25000, nitro: 0, boost: 0, boostCap: 1, boostK: 1, extraPts: 0, nitroReq: false, evT: mr(25, 45), pax: player.paxCap > 0 ? Math.min(2, player.paxCap) : 0, fares: 0, fuel: 100, fuelWarned: false, warnTxt: '', photos: 0, blurs: 0, photoPts: 0, photoTotal: 0, comfort: 100, comfortCool: 0 });
   player.dmg = 0; radioStart();
 };
 $('#teMenu').onclick = () => { game.tour = false; toMenu(); };
@@ -7111,8 +7141,8 @@ function goBack() {
   else if (open('#welcome')) $('#wSkip').click();
   else if (open('#kidsDone')) toMenu();
   else if (open('#kids')) { if (kids.step > 0) kidsHome(0); /* lock step 0 against accidental Back exit */ }
-  else if (open('#tourEnd')) $('#teMenu').click();
-  else if (open('#tour')) skipTour();
+  else if (open('#guideEnd')) $('#teMenu').click();
+  else if (open('#guide')) skipTour();
   else if (game.mode === 'drive') togglePause();
   else if (open('#result')) $('#btnMenu').click();
   else if (open('#garage')) $('#garage').hidden = true;

@@ -1,1 +1,1 @@
-Riyadh,New York,Havana,Mumbai,Karachi,Tehran,Dhaka,Madrid,Milan,Los Angeles,Nairobi,kids,taxi
+Riyadh,Amman,Nairobi,Havana,Mumbai,Karachi,Tehran,Dhaka,postcard,sightseeing,landmarks,kids,pixel

@@ -22,12 +22,13 @@ const URLS = {
   privacy: 'https://njarrar.github.io/SZR-Autostrad/privacy.html',
 };
 const REVIEW_NOTES = [
-  'About the Guideline 5.6 rejection: Autostrad has no hidden features, and nothing in it changes after review. The whole game ships inside the app: no code is downloaded, there are no remote settings, server switches or date-based features. We think some features were hard to find, so this build lists each one below. In 2.31 we also removed web-only switches and test code from the app, added a support page, and Kids Mode no longer stays on after a relaunch.',
+  'About the Guideline 4.3(a) rejection of 2.37: Autostrad is the only app on our account, and we wrote it ourselves with no template or game kit. The only outside code is three.js, a free 3D library, and Capacitor, a free app shell. In 2.38 we changed how the game plays so it no longer resembles other city driving games: the goal is now a calm sightseeing trip. Every landmark is a photo stop (slow down and your passenger takes its photo, which becomes a postcard), and a comfort meter replaces points for passing cars close. Close passes, the wedding convoy and the tailgater events are gone. We also renamed the app and rewrote the store page around this.',
   '',
   'No account or sign-in. Free, no purchases, no ads. The app makes no network calls, has no remote settings and collects no data. Every feature is in the build you are reviewing and works from the first launch.',
   '',
   'Where each feature is:',
   '- Drive: pick a city, pick a trip and a car, tap Let\'s go. A short guided tour runs the first time.',
+  '- Photo stops and comfort: a yellow hint shows before each landmark with the speed to slow to. The comfort meter is the smiley in the stats row.',
   '- Haitham Mode (walk the sidewalk): the button next to Let\'s go.',
   '- Kids Mode (ages 4 to 7): Switch to Kids Mode, the row under the cars. To leave, hold the lock in the top corner for 3 seconds (a grown-up gate). Each new launch starts on the normal menu.',
   '- Garage, Landmark Album, Settings, How to play: tap More options on the menu.',

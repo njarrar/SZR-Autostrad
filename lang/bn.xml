@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">নতুন যাত্রা</string>
     <string key="page.T_HOWTO">কীভাবে খেলবেন</string>
     <string key="page.T_R1">যাত্রা শেষ করুন</string>
-    <string key="page.T_R2">গাড়ি পেরিয়ে পয়েন্ট নিন</string>
-    <string key="page.T_R2S">কোনো গাড়ির খুব কাছ দিয়ে আর তার চেয়ে জোরে পেরোলে পয়েন্ট মেলে। পরপর কয়েকবার করলে পয়েন্ট কয়েক গুণ হয়।</string>
+    <string key="page.T_R2">দর্শনীয় জায়গার ছবি তুলুন</string>
+    <string key="page.T_R2S">প্রতিটি দর্শনীয় জায়গার পাশে গতি কমান, যাত্রী ছবি তুলবে। শান্তভাবে চালালে বেশি পয়েন্ট।</string>
     <string key="page.T_R3">জরিমানা থেকে সাবধান</string>
     <string key="page.T_WTOUR">শেখানোর সফর</string>
     <string key="page.T_WSKIP">আমি চালাতে পারি, খেলতে দিন</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">কোথায় যাচ্ছেন</string>
     <string key="tour.5.body">এখানে দেখায় কোথায় যাচ্ছেন আর কতটা বাকি। খোলা ড্রাইভে দেখায় কতটা চলেছেন।</string>
     <string key="tour.6.title">পয়েন্ট আর জরিমানা</string>
-    <string key="tour.6.body">দূরত্ব আর কাছ দিয়ে ওভারটেকে পয়েন্ট বাড়ে। ক্যামেরা আর ধাক্কায় জরিমানা হয়। ক্ষতি ভরে গেলে গাড়ি বিকল হয়।</string>
+    <string key="tour.6.body">দর্শনীয় জায়গার ছবি আর শান্ত যাত্রায় পয়েন্ট মেলে। ক্যামেরা আর ধাক্কায় জরিমানা হয়। ক্ষতি ভরে গেলে গাড়ি বিকল হয়।</string>
     <string key="tour.7.title">মানচিত্র</string>
-    <string key="tour.8.title">কাছ দিয়ে ওভারটেক</string>
-    <string key="tour.8.body">গাড়ির কাছ দিয়ে আর তাদের চেয়ে জোরে পেরোলে পয়েন্ট মেলে। পরপর কয়েকটা করলে পয়েন্ট কয়েক গুণ হয়।</string>
+    <string key="tour.8.title">ছবির জায়গা</string>
+    <string key="tour.8.body">দর্শনীয় জায়গা পেরোনোর সময় গতি কমান, যাত্রী তার ছবি তুলবে। জোরে ব্রেক, বেশি গতি আর কাছ দিয়ে ওভারটেক তাকে বিরক্ত করে।</string>
     <string key="tour.9.title">থামান</string>
     <string key="tour.9.keys"><![CDATA[এখানে খেলা থামান আর ক্যামেরা ও শব্দ বদলান। <kbd>C</kbd> ক্যামেরা বদলায় আর <kbd>P</kbd> থামায়।]]></string>
     <string key="tour.9.touch">এখানে খেলা থামান আর ক্যামেরা, হর্নের দিক ও শব্দ বদলান।</string>
@@ -304,11 +304,19 @@
     <string key="text.kidsBig">বড় গাড়ি</string>
     <string key="text.kidsPickup">পিকআপ</string>
     <string key="text.kidsSmall">ছোট্ট গাড়ি</string>
+    <string key="page.T_COMFORT">আরাম</string>
+    <string key="text.rPhotos">ছবি</string>
+    <string key="text.rComfort">আরাম</string>
+    <string key="text.photoTaken">ছবি তোলা হলো</string>
+    <string key="text.photoBlur">খুব জোরে! {place}-এর ছবি ঝাপসা হলো</string>
+    <string key="text.photoAhead">ছবির জায়গা: {place}। গতি {kmh}-এ নামান</string>
+    <string key="text.tooClose">খুব কাছে!</string>
+    <string key="text.rCalm">শান্ত যাত্রা</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">সারা দুনিয়ার শহরের আসল রাস্তায় গাড়ি চালান</string>
-    <string key="intro">আসল রাস্তায় 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর ধাক্কা না খেয়ে আর স্পিড ক্যামেরায় ধরা না পড়ে গাড়ি পেরিয়ে যান।</string>
+    <string key="intro">আসল রাস্তায় 3D ড্রাইভিং খেলা। একটা শহর বাছুন, তার দর্শনীয় জায়গার মধ্যে একটা যাত্রা বাছুন, আর শান্তভাবে চালান যাতে যাত্রী প্রতিটার ছবি তুলতে পারে।</string>
     <string key="introWeb">কম্পিউটার বা ফোনের ব্রাউজারে খেলুন।</string>
     <string key="introShort">আসল রাস্তায় 3D ড্রাইভিং খেলা। শহর বাছুন আর বেরিয়ে পড়ুন।</string>
     <string key="play">খেলুন</string>
@@ -324,8 +332,8 @@
     <string key="last">আবার খেলুন</string>
     <string key="how1t">চালানো</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> গতি, <kbd>↓</kbd> ব্রেক, <kbd>←</kbd> <kbd>→</kbd> লেন বদল, <kbd>Space</kbd> হর্ন, <kbd>N</kbd> নাইট্রো। ফোনে স্ক্রিনের বোতাম ব্যবহার করুন।]]></string>
-    <string key="how2t">পয়েন্ট</string>
-    <string key="how2">প্রতি কিলোমিটারে পয়েন্ট মেলে। কাছ দিয়ে জোরে ওভারটেকে বেশি, আর পরপর করলে কয়েক গুণ।</string>
+    <string key="how2t">ছবি</string>
+    <string key="how2">দর্শনীয় জায়গার পাশে গতি কমালে তার ছবি ওঠে। প্রতিটি ছবিতে পয়েন্ট আর একটা পোস্টকার্ড, শান্ত যাত্রায় আরও বেশি।</string>
     <string key="how3t">জরিমানা</string>
     <string key="how3">স্পিড ক্যামেরা, ধাক্কা, রেলিংয়ে ঘষা আর স্পিড ব্রেকারে জরিমানা হয় আর গাড়ির ক্ষতি হয়।</string>
     <string key="how4t">প্রথমবার?</string>

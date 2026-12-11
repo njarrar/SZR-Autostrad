@@ -2,5 +2,8 @@
 # Each store gets the entries newer than the version its players have now, up to the version in
 # the build, so neither store tells players about a change their build does not have yet.
 
+## 2.38
+Una nueva forma de manejar: cada lugar famoso de tu viaje es ahora una parada de foto. Baja la velocidad al pasar y tu pasajero le toma una foto, que va a tu álbum de postales. Atento al nuevo medidor de comodidad: frenar fuerte, correr y pasar muy cerca molestan a tu pasajero, y un viaje tranquilo da más puntos y estrellas.
+
 ## 2.37
 Diez ciudades nuevas: París, Madrid, Milán, Los Ángeles, Nueva York, Karachi, Daca, La Habana, Teherán y Bombay. El juego ahora también habla español, urdu, bengalí, persa e hindi: toca el botón de idioma arriba en el menú para elegir.

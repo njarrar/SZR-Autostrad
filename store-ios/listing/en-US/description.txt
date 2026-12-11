@@ -1,38 +1,36 @@
-Drive real roads in 15 cities around the world, in 3D.
+A calm road trip past the landmarks of 15 real cities. Your passenger wants a photo of each one, so slow down, drive smoothly and fill your postcard album.
+
+PHOTO STOPS
+• Every landmark on your trip is a photo stop. A hint tells you how slow to go.
+• Pass it slowly and your passenger takes a sharp photo. Rush past and it comes out blurry.
+• Every photo becomes a pixel postcard in your Landmark Album.
+
+A PASSENGER WHO FEELS EVERY MOVE
+• The comfort meter drops when you brake hard, speed, scrape past cars or hit a bump too fast.
+• Drive calmly and it climbs back.
+• Stars and points come from your photos and a comfortable ride, not from racing.
 
 15 CITIES, REAL ROADS
-• Middle East: Amman over its hills, Dubai at sunset down Sheikh Zayed Road, Riyadh from Masmak Fort to old Diriyah, and Tehran under the Azadi Tower.
+• Middle East: Amman over its hills, Dubai down Sheikh Zayed Road, Riyadh from Masmak Fort to old Diriyah, and Tehran under the Azadi Tower.
 • Africa: Nairobi in a matatu and Johannesburg in a minibus taxi, both on the left.
-• Asia: Karachi, Mumbai and Dhaka, on the left, among rickshaws, autos and green CNGs.
-• Europe: Paris from the Louvre to the Eiffel Tower, Madrid from the Royal Palace to the Bernabéu, and Milan past the Duomo and the Navigli.
-• Americas: Havana along the Malecón in a 1950s car, New York among yellow cabs, and the wide freeways of Los Angeles.
-
-Each city has its own look, its own cars, its own radio and its own way of driving.
-
-DRIVE LIKE A LOCAL
-• Pick a trip between landmarks and get there without crashing.
-• Weave past traffic for points, and chain close passes for more.
-• Watch for speed cameras, speed bumps and tolls. Fines are tiered, like the real ones.
-• Drive a taxi, a matatu or the Coaster bus and pick people up at the stops, or take the Formula 1 car for the fastest run.
-• Fill up at fuel stations, fire the nitro and honk the horn.
-• An ambulance, a wedding convoy or a tailgater can turn up on the road.
+• Asia: Karachi, Mumbai and Dhaka, on the left.
+• Europe: Paris from the Louvre to the Eiffel Tower, Madrid from the Royal Palace to the Bernabéu, and Milan past the Duomo.
+• Americas: Havana along the Malecón in a 1950s car, New York, and Los Angeles.
+Each city has its own cars, road signs, speed cameras with local fines, and radio.
 
 KIDS MODE
-A gentle way to play for ages 4 to 7, one tap from the menu.
+A gentle way to play for ages 4 to 7.
 • Pick a car and a place from big pictures. A voice reads each question.
 • The car drives itself. Steer with two big arrows, a big steering wheel or a joystick.
-• Catch stars and balloons on the way.
 • Bumps only go BOING. No fines, no damage, no game over.
-• Every trip ends with stars, confetti and a sticker for the album.
+• Every trip ends with a sticker for the album.
 • A grown-up holds the lock for three seconds to leave.
 
 AND MORE
-• Haitham Mode: leave the car and walk the sidewalk to the corner shop, dodging people, carts and banana peels.
-• Collect a pixel postcard for every landmark you pass.
-• Car radio with stations for each city.
-• A pixel look that turns the whole city into retro pixel art.
-• Garage: change your car's colour, plate, sticker and charm.
-• Time of day and weather.
+• Haitham Mode: leave the car and walk the sidewalk to the corner shop.
+• Drive a taxi or a bus and pick people up at the stops.
+• A pixel look that redraws the whole city as retro pixel art.
+• Garage, time of day and weather.
 • Plays in English, Arabic, Urdu, Bengali, Spanish, Persian and Hindi, with each Arab city in its own dialect.
 • Plays sideways or upright, on phones and tablets.
 

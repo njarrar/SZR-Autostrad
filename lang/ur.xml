@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">نیا سفر</string>
     <string key="page.T_HOWTO">کیسے کھیلیں</string>
     <string key="page.T_R1">اپنا سفر پورا کریں</string>
-    <string key="page.T_R2">گاڑیوں سے آگے نکلیں، پوائنٹس پائیں</string>
-    <string key="page.T_R2S">کسی گاڑی کے قریب سے اور اس سے تیز نکلیں تو پوائنٹس ملتے ہیں۔ لگاتار کئی بار کریں تو پوائنٹس کئی گنا ہو جاتے ہیں۔</string>
+    <string key="page.T_R2">مشہور مقامات کی تصویر لیں</string>
+    <string key="page.T_R2S">ہر مقام کے پاس رفتار کم کریں تاکہ مسافر تصویر لے سکے۔ سفر پرسکون رکھیں تو زیادہ پوائنٹس۔</string>
     <string key="page.T_R3">چالان سے بچیں</string>
     <string key="page.T_WTOUR">سکھانے والا ٹور</string>
     <string key="page.T_WSKIP">مجھے چلانا آتا ہے، کھیلنے دیں</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">کہاں جانا ہے</string>
     <string key="tour.5.body">یہاں دکھتا ہے کہ آپ کہاں جا رہے ہیں اور کتنا باقی ہے۔ آزاد ڈرائیو میں دکھتا ہے کہ کتنا چل چکے۔</string>
     <string key="tour.6.title">پوائنٹس اور چالان</string>
-    <string key="tour.6.body">فاصلے اور قریبی اوورٹیک سے پوائنٹس بڑھتے ہیں۔ کیمروں اور ٹکروں سے چالان ہوتا ہے۔ نقصان بھر جائے تو گاڑی خراب ہو جاتی ہے۔</string>
+    <string key="tour.6.body">پوائنٹس مقامات کی تصاویر اور پرسکون سفر سے ملتے ہیں۔ کیمروں اور ٹکروں سے چالان ہوتا ہے۔ نقصان بھر جائے تو گاڑی خراب ہو جاتی ہے۔</string>
     <string key="tour.7.title">نقشہ</string>
-    <string key="tour.8.title">قریبی اوورٹیک</string>
-    <string key="tour.8.body">گاڑیوں کے قریب سے اور ان سے تیز نکلیں تو پوائنٹس ملتے ہیں۔ لگاتار کئی بار کریں تو پوائنٹس کئی گنا ہو جاتے ہیں۔</string>
+    <string key="tour.8.title">تصویر کے مقامات</string>
+    <string key="tour.8.body">کسی مقام کے پاس سے گزرتے ہوئے رفتار کم کریں، مسافر اس کی تصویر لے گا۔ زور کی بریک، تیز رفتاری اور قریبی اوورٹیک اسے پریشان کرتے ہیں۔</string>
     <string key="tour.9.title">روکیں</string>
     <string key="tour.9.keys"><![CDATA[یہاں کھیل روکیں اور کیمرا اور آواز بدلیں۔ <kbd>C</kbd> کیمرا بدلتا ہے اور <kbd>P</kbd> کھیل روکتا ہے۔]]></string>
     <string key="tour.9.touch">یہاں کھیل روکیں اور کیمرا، ہارن کی طرف اور آواز بدلیں۔</string>
@@ -304,11 +304,19 @@
     <string key="text.kidsBig">بڑی گاڑی</string>
     <string key="text.kidsPickup">پک اپ</string>
     <string key="text.kidsSmall">چھوٹی گاڑی</string>
+    <string key="page.T_COMFORT">آرام</string>
+    <string key="text.rPhotos">تصاویر</string>
+    <string key="text.rComfort">آرام</string>
+    <string key="text.photoTaken">تصویر کھنچ گئی</string>
+    <string key="text.photoBlur">بہت تیز! {place} کی تصویر دھندلی آئی</string>
+    <string key="text.photoAhead">تصویر کا مقام: {place}۔ رفتار {kmh} تک کم کریں</string>
+    <string key="text.tooClose">بہت قریب!</string>
+    <string key="text.rCalm">پرسکون سفر</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">دنیا بھر کے شہروں کی اصلی سڑکوں پر گاڑی چلائیں</string>
-    <string key="intro">اصلی سڑکوں پر 3D ڈرائیونگ کھیل۔ شہر چنیں، اس کے مشہور مقامات کے درمیان سفر چنیں، اور ٹکر اور اسپیڈ کیمرے سے بچ کر گاڑیوں سے آگے نکلیں۔</string>
+    <string key="intro">اصلی سڑکوں پر 3D ڈرائیونگ کھیل۔ شہر چنیں، اس کے مشہور مقامات کے درمیان سفر چنیں، اور آرام سے چلائیں تاکہ مسافر ہر مقام کی تصویر لے سکے۔</string>
     <string key="introWeb">کمپیوٹر یا فون کے براؤزر میں کھیلیں۔</string>
     <string key="introShort">اصلی سڑکوں پر 3D ڈرائیونگ کھیل۔ شہر چنیں اور چل پڑیں۔</string>
     <string key="play">کھیلیں</string>
@@ -324,8 +332,8 @@
     <string key="last">پھر سے کھیلیں</string>
     <string key="how1t">چلانا</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> ریس، <kbd>↓</kbd> بریک، <kbd>←</kbd> <kbd>→</kbd> لین بدلیں، <kbd>Space</kbd> ہارن، <kbd>N</kbd> نائٹرو۔ فون پر اسکرین کے بٹن استعمال کریں۔]]></string>
-    <string key="how2t">پوائنٹس</string>
-    <string key="how2">ہر کلو میٹر پر پوائنٹس ملتے ہیں۔ قریبی اور تیز اوورٹیک سے زیادہ، اور لگاتار کرنے سے کئی گنا۔</string>
+    <string key="how2t">تصاویر</string>
+    <string key="how2">کسی مقام کے پاس رفتار کم کریں تو اس کی تصویر بنتی ہے۔ ہر تصویر پر پوائنٹس اور ایک پوسٹ کارڈ، اور پرسکون سفر پر زیادہ۔</string>
     <string key="how3t">چالان</string>
     <string key="how3">اسپیڈ کیمرے، ٹکریں، ریلنگ سے رگڑ اور اسپیڈ بریکر سے چالان ہوتا ہے اور گاڑی کو نقصان ہوتا ہے۔</string>
     <string key="how4t">پہلی بار؟</string>

@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">Otro viaje</string>
     <string key="page.T_HOWTO">Cómo se juega</string>
     <string key="page.T_R1">Termina tu viaje</string>
-    <string key="page.T_R2">Adelanta carros y gana puntos</string>
-    <string key="page.T_R2S">Pasa cerca de un carro y más rápido que él para ganar puntos. Varios seguidos los multiplican.</string>
+    <string key="page.T_R2">Fotografía los lugares</string>
+    <string key="page.T_R2S">Baja la velocidad en cada lugar famoso para que tu pasajero le tome una foto. Un viaje tranquilo da más puntos.</string>
     <string key="page.T_R3">Cuidado con las multas</string>
     <string key="page.T_WTOUR">Recorrido guiado</string>
     <string key="page.T_WSKIP">Ya sé manejar, déjame jugar</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">Adónde vas</string>
     <string key="tour.5.body">Aquí ves adónde vas y cuánto falta. En manejo libre ves cuánto has recorrido.</string>
     <string key="tour.6.title">Puntos y multas</string>
-    <string key="tour.6.body">Los puntos suben con la distancia y los pases cerrados. Las cámaras y los choques te cuestan multas. Si el daño se llena, el carro se rompe.</string>
+    <string key="tour.6.body">Los puntos vienen de las fotos de los lugares y de un viaje tranquilo. Las cámaras y los choques te cuestan multas. Si el daño se llena, el carro se rompe.</string>
     <string key="tour.7.title">Mapa</string>
-    <string key="tour.8.title">Pases cerrados</string>
-    <string key="tour.8.body">Pasa cerca de los carros y más rápido que ellos para ganar puntos. Varios seguidos multiplican los puntos.</string>
+    <string key="tour.8.title">Paradas de foto</string>
+    <string key="tour.8.body">Baja la velocidad al pasar por un lugar famoso y tu pasajero le toma una foto. Frenar fuerte, correr y pasar muy cerca lo molestan.</string>
     <string key="tour.9.title">Pausa</string>
     <string key="tour.9.keys"><![CDATA[Aquí pausas el juego y cambias la cámara y el sonido. <kbd>C</kbd> cambia la cámara y <kbd>P</kbd> pausa.]]></string>
     <string key="tour.9.touch">Aquí pausas el juego y cambias la cámara, el lado del claxon y el sonido.</string>
@@ -304,11 +304,19 @@
     <string key="text.kidsBig">Carro grande</string>
     <string key="text.kidsPickup">Camioneta</string>
     <string key="text.kidsSmall">Carrito</string>
+    <string key="page.T_COMFORT">Comodidad</string>
+    <string key="text.rPhotos">Fotos</string>
+    <string key="text.rComfort">Comodidad</string>
+    <string key="text.photoTaken">Foto tomada</string>
+    <string key="text.photoBlur">¡Muy rápido! La foto de {place} salió movida</string>
+    <string key="text.photoAhead">Parada de foto: {place}. Baja a {kmh}</string>
+    <string key="text.tooClose">¡Muy cerca!</string>
+    <string key="text.rCalm">Viaje tranquilo</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">Maneja por calles reales de ciudades de todo el mundo</string>
-    <string key="intro">Juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y adelanta carros sin chocar ni dejar que te agarre una cámara.</string>
+    <string key="intro">Juegos de manejo en 3D sobre calles reales. Elige una ciudad, elige un viaje entre sus lugares famosos y maneja con calma para que tu pasajero fotografíe cada uno.</string>
     <string key="introWeb">Se juega en el navegador, en una computadora o un teléfono.</string>
     <string key="introShort">Juegos de manejo en 3D sobre calles reales. Elige una ciudad y dale.</string>
     <string key="play">Jugar</string>
@@ -324,8 +332,8 @@
     <string key="last">Juega otra vez</string>
     <string key="how1t">Manejar</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> acelerar, <kbd>↓</kbd> frenar, <kbd>←</kbd> <kbd>→</kbd> cambiar de carril, <kbd>Space</kbd> claxon, <kbd>N</kbd> nitro. En el teléfono usa los botones de la pantalla.]]></string>
-    <string key="how2t">Puntos</string>
-    <string key="how2">Cada kilómetro da puntos. Los pases cerrados y rápidos dan más, y varios seguidos los multiplican.</string>
+    <string key="how2t">Fotos</string>
+    <string key="how2">Baja la velocidad junto a un lugar famoso para tomarle una foto. Cada foto da puntos y una postal, y un viaje tranquilo da más.</string>
     <string key="how3t">Multas</string>
     <string key="how3">Las cámaras, los choques, rozar la baranda y los reductores te cuestan multas y dañan el carro.</string>
     <string key="how4t">¿Primera vez?</string>
