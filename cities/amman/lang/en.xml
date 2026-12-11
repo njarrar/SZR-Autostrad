@@ -14,7 +14,7 @@
     <string key="page.name">Amman Loop</string>
     <string key="page.eyebrow">Amman · عمّان</string>
     <string key="page.alt">Driving through Amman</string>
-    <string key="page.blurb">From Abdali to the Citadel and Jabal Amman, up and down the hills. Watch for cameras and speed bumps, and weave through traffic without a crash.</string>
+    <string key="page.blurb">From Abdali to the Citadel and Jabal Amman, up and down the hills. Watch for cameras and speed bumps, and slow down at each landmark for its photo.</string>
     <string key="page.T_MAPNOTE">The road roughly follows real places in Amman. The horn makes the car ahead move over.</string>
     <string key="page.T_R1S">Pick a trip between Amman landmarks, from Abdali to the Citadel to Mecca Mall, and reach the end.</string>
     <string key="page.T_R3S">Cameras flash above 90 km/h. Speed bumps and crashes damage the car.</string>
@@ -31,7 +31,7 @@
     <string key="tour.7.body">The red dot is you and the green dots are landmarks. Your destination shows bigger.</string>
     <string key="car.0.name">Hyundai Elantra</string>
     <string key="car.0.sub">Yellow taxi</string>
-    <string key="car.0.pros">Even all round and easy to weave</string>
+    <string key="car.0.pros">Even all round and easy to steer</string>
     <string key="car.0.cons"></string>
     <string key="car.1.name">Toyota Prius</string>
     <string key="car.1.sub">Hybrid</string>
@@ -44,7 +44,7 @@
     <string key="car.3.name">Toyota Coaster</string>
     <string key="car.3.sub">Service bus</string>
     <string key="car.3.pros">Carries many passengers for big fare bonuses</string>
-    <string key="car.3.cons">Wide and heavy to weave</string>
+    <string key="car.3.cons">Wide and heavy to steer</string>
     <string key="car.4.name">Lana BMW</string>
     <string key="car.4.sub">BMW 3 Series</string>
     <string key="car.4.pros">Fast, quick to pick up and sure in curves</string>

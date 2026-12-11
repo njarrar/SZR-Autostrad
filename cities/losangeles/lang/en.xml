@@ -45,7 +45,7 @@
     <string key="car.2.name">Shuttle van</string>
     <string key="car.2.sub">Minibus</string>
     <string key="car.2.pros">10 seats for bigger fare bonuses</string>
-    <string key="car.2.cons">Tall and slow to weave</string>
+    <string key="car.2.cons">Tall and slow to change lanes</string>
     <string key="car.3.name">Ford F-150</string>
     <string key="car.3.sub">Pickup</string>
     <string key="car.3.pros">Tough and laughs at potholes</string>

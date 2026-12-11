@@ -42,7 +42,7 @@ The games come in English, Arabic, Urdu, Bengali, Spanish, Persian and Hindi. Th
 | ![A matatu in Upper Hill, Nairobi](docs/screenshots/nairobi-drive.png) | ![A minibus taxi heading into the Johannesburg city centre](docs/screenshots/johannesburg-drive.png) |
 | ![Acacias along Nairobi National Park](docs/screenshots/nairobi-park.png) | ![The painted Orlando Towers over the houses of Soweto](docs/screenshots/johannesburg-soweto.png) |
 
-**Version 2.37** (November 2026). See [What's new](#whats-new) for the changes.
+**Version 2.38** (December 2026). See [What's new](#whats-new) for the changes.
 
 On a phone it plays upright or sideways, with a touch stick and a horn button:
 
@@ -160,7 +160,7 @@ Every sound is made live in the browser. There are no sound files.
 | Mtaani FM: gengetone with a synth lead | Kasi Kwaito: slow kwaito with a synth lead |
 | Pwani Taarab: coast taarab with a qanun | Soweto Jive: township jive on guitar |
 
-Each trip starts with a 3, 2, 1 countdown. On phones that support it, you feel a buzz on crashes, close passes, camera flashes and lane changes.
+Each trip starts with a 3, 2, 1 countdown. On phones that support it, you feel a buzz on crashes, photos, camera flashes and lane changes.
 
 ## How to play
 
@@ -179,10 +179,10 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
-| Hyundai Elantra (yellow taxi) | 175 km/h | Even all round, easy to weave | Nothing stands out |
+| Hyundai Elantra (yellow taxi) | 175 km/h | Even all round, easy to steer | Nothing stands out |
 | Toyota Prius | 165 km/h | Best grip in curves | Slowest pick up, takes the most damage |
 | Toyota Hilux | 160 km/h | Takes the least damage | Slow and heavy in curves |
-| Toyota Coaster (service bus) | 150 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Toyota Coaster (service bus) | 150 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Lana BMW (BMW 3 Series) | 215 km/h | Fast, quick to pick up and sure in curves | Low and soft, so bumps and crashes hurt |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
@@ -193,7 +193,7 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Nissan Patrol | 210 km/h | Tough, shrugs off crashes | Heavy and hard to turn |
 | Lamborghini Huracán | 300 km/h | Fastest and best grip | One crash hurts a lot |
 | Toyota Camry (taxi) | 190 km/h | Even all round, carries 4 passengers | Nothing stands out |
-| Toyota Coaster (minibus) | 165 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Toyota Coaster (minibus) | 165 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
 **Riyadh**
@@ -203,8 +203,8 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Toyota Land Cruiser | 205 km/h | Tough, shrugs off crashes | Heavy and slow to turn |
 | Toyota Hilux | 175 km/h | Takes the least damage | Slow and loose in curves |
 | Toyota Camry (white taxi) | 185 km/h | Even all round, carries 4 passengers | Nothing stands out |
-| Hyundai Accent | 170 km/h | Light, good grip, easy to weave | Slow to pick up |
-| Toyota Coaster (minibus) | 155 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Hyundai Accent | 170 km/h | Light, good grip, easy to steer | Slow to pick up |
+| Toyota Coaster (minibus) | 155 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
 **Nairobi**
@@ -212,7 +212,7 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
 | Toyota Land Cruiser Prado | 195 km/h | Strong, shrugs off crashes | Heavy and slow to turn |
-| Matatu (Toyota HiAce) | 160 km/h | Carries up to 14 passengers, loudest art in town | Tall and slow to weave |
+| Matatu (Toyota HiAce) | 160 km/h | Carries up to 14 passengers, loudest art in town | Tall and slow to change lanes |
 | Toyota Axio (taxi) | 175 km/h | Even all round, carries 4 passengers | Nothing stands out |
 | Subaru WRX | 225 km/h | Quick and grippy | Hard to hold at the limit |
 | Toyota Hilux | 170 km/h | Takes the least damage | Slow and loose in curves |
@@ -223,9 +223,9 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
 | BMW 325is "Gusheshe" | 230 km/h | Fast and sharp | Light, so crashes hurt |
-| Toyota Quantum (minibus taxi) | 160 km/h | Carries up to 14 passengers | Tall and slow to weave |
+| Toyota Quantum (minibus taxi) | 160 km/h | Carries up to 14 passengers | Tall and slow to change lanes |
 | Toyota Hilux (bakkie) | 175 km/h | Takes the least damage | Slow and loose in curves |
-| VW Polo Vivo | 175 km/h | Light, nimble, easy to weave | Slow to pick up |
+| VW Polo Vivo | 175 km/h | Light, nimble, easy to steer | Slow to pick up |
 | Toyota Fortuner | 190 km/h | Strong, shrugs off crashes | Heavy and slow to turn |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
@@ -289,29 +289,36 @@ Open **Garage** under **More options** in the menu to change the paint, the plat
 
 ### Landmark album
 
-Drive past a landmark to collect its postcard. Each postcard is a small pixel picture of the landmark, and it slides in at the top of the screen as you pass. Open **Landmark Album** under **More options** in the menu to see the ones you have. The ones you haven't found yet show as dark shapes, so you can guess what is still out there.
+Slow down past a landmark and your passenger takes its photo, which becomes its postcard (see Photo stops below). Each postcard is a small pixel picture of the landmark, and it slides in at the top of the screen with a camera flash. Open **Landmark Album** under **More options** in the menu to see the ones you have. The ones you haven't found yet show as dark shapes, so you can guess what is still out there.
 
 ![The landmark album](docs/screenshots/amman-album.png)
+
+### Photo stops
+
+Every landmark on your trip is a photo stop. A yellow hint shows about 300 m before it, with the speed you need: half the city's limit, rounded to 5 km/h (40 in Amman, 50 in Dubai). Pass the landmark at that speed or slower and your passenger takes a sharp photo for 300 points plus up to 200 more for a comfortable ride. Go faster and the photo comes out blurry. The trip's result shows how many photos you took out of the stops on the way.
+
+### Comfort
+
+Your passenger feels every move. The comfort meter (the smiley in the stats row) starts at 100% and drops when you brake, go over the limit, fire the nitro, scrape past a car close and fast, hit a speed bump too fast, get flashed by a camera or crash. Drive calmly for a few seconds and it climbs back. On arrival each point of comfort pays 5 points.
+
+Stars: three for every photo, no fines and at least 70% comfort; two for at least half the photos and 40% comfort; one otherwise.
 
 ### Points
 
 - You earn points for every kilometer you drive.
-- Pass a car close and faster than it to earn bonus points. Passes in a row multiply the bonus.
-- Every 10 km gives 500 bonus points.
+- Each sharp landmark photo pays 300 points, plus more the calmer the ride.
+- Comfort left at the end pays 5 points per percent.
+- Every 5 km gives 250 bonus points.
 - Road events pay extra points (see below).
 - Passenger fares pay extra points.
 
 ### Nitro
 
-Fill the nitro gauge under your speed by passing cars close or by driving right behind a car. Once it is a quarter full, press `N` (or the N₂O button) for a burst of speed. Fire it while the gauge sits in the gold part for a **perfect nitro**: a stronger push and 150 points. After the burst the car eases back to the speed you had.
+Fill the nitro gauge under your speed by driving right behind a car or passing a camera under the limit. Nitro costs comfort while it burns. Once it is a quarter full, press `N` (or the N₂O button) for a burst of speed. Fire it while the gauge sits in the gold part for a **perfect nitro**: a stronger push and 150 points. After the burst the car eases back to the speed you had.
 
 ### Road events
 
-About once a minute something happens on the road:
-
-- **Ambulance.** You hear a siren and see red and blue light behind you. Move out of its lane before it reaches you for 250 points. Block it and you get nothing.
-- **Wedding convoy.** Three white cars with flowers drive slowly in the next lane and honk in rhythm. Pull up next to each one and honk for 100 points ("Mabrook!").
-- **Tailgater.** A dark car sits right behind you and flashes its lights. Move over and let it pass for 120 points.
+Every minute or two an ambulance comes up behind you: you hear a siren and see red and blue light. Move out of its lane before it reaches you for 250 points. Block it and you get nothing.
 
 ### Watch out for
 
@@ -342,6 +349,13 @@ If damage reaches 100% the car breaks down and the trip ends. In free drive, the
 - On a slow phone, set graphics to **Fast** in Settings > Display. It turns off shadows and draws fewer pixels.
 
 ## What's new
+
+### 2.38 (December 2026)
+
+- **Photo stops.** Every landmark on a trip is now a photo stop. Slow down past it and your passenger takes its photo, which is also its postcard. Too fast and the photo blurs.
+- **Comfort meter.** Braking, speeding, nitro, close passes, bumps and crashes upset your passenger. Calm driving wins comfort back, and comfort left on arrival pays points.
+- **No more points for close passes.** Points and stars now come from photos and a calm ride.
+- **Fewer road events.** The wedding convoy and the tailgater are gone. The ambulance stays.
 
 ### 2.37 (November 2026)
 

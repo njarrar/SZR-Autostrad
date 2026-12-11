@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">नया सफ़र</string>
     <string key="page.T_HOWTO">कैसे खेलें</string>
     <string key="page.T_R1">अपना सफ़र पूरा करें</string>
-    <string key="page.T_R2">गाड़ियों से आगे निकलें, अंक पाएँ</string>
-    <string key="page.T_R2S">किसी गाड़ी के पास से और उससे तेज़ निकलें तो अंक मिलते हैं। लगातार कई बार करें तो अंक कई गुना हो जाते हैं।</string>
+    <string key="page.T_R2">मशहूर जगहों की फ़ोटो लें</string>
+    <string key="page.T_R2S">हर मशहूर जगह के पास रफ़्तार कम करें ताकि सवारी फ़ोटो ले सके। आराम से चलाएँ तो ज़्यादा अंक।</string>
     <string key="page.T_R3">चालान से बचें</string>
     <string key="page.T_WTOUR">सिखाने वाला टूर</string>
     <string key="page.T_WSKIP">मुझे चलाना आता है, खेलने दो</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">कहाँ जाना है</string>
     <string key="tour.5.body">यहाँ दिखता है कि आप कहाँ जा रहे हैं और कितना बाक़ी है। खुली ड्राइव में दिखता है कि कितना चल चुके।</string>
     <string key="tour.6.title">अंक और चालान</string>
-    <string key="tour.6.body">दूरी और क़रीबी ओवरटेक से अंक बढ़ते हैं। कैमरे और टक्करों से चालान लगता है। नुकसान भर जाए तो गाड़ी ख़राब हो जाती है।</string>
+    <string key="tour.6.body">अंक मशहूर जगहों की फ़ोटो और आरामदेह सफ़र से मिलते हैं। कैमरे और टक्करों से चालान लगता है। नुकसान भर जाए तो गाड़ी ख़राब हो जाती है।</string>
     <string key="tour.7.title">नक़्शा</string>
-    <string key="tour.8.title">क़रीबी ओवरटेक</string>
-    <string key="tour.8.body">गाड़ियों के पास से और उनसे तेज़ निकलें तो अंक मिलते हैं। लगातार कई बार करें तो अंक कई गुना हो जाते हैं।</string>
+    <string key="tour.8.title">फ़ोटो की जगहें</string>
+    <string key="tour.8.body">किसी मशहूर जगह के पास से गुज़रते हुए रफ़्तार कम करें, सवारी उसकी फ़ोटो लेगी। ज़ोर का ब्रेक, तेज़ रफ़्तार और क़रीबी ओवरटेक उसे परेशान करते हैं।</string>
     <string key="tour.9.title">रोकें</string>
     <string key="tour.9.keys"><![CDATA[यहाँ खेल रोकें और कैमरा और आवाज़ बदलें। <kbd>C</kbd> कैमरा बदलता है और <kbd>P</kbd> खेल रोकता है।]]></string>
     <string key="tour.9.touch">यहाँ खेल रोकें और कैमरा, हॉर्न की तरफ़ और आवाज़ बदलें।</string>
@@ -304,11 +304,19 @@
     <string key="text.kidsBig">बड़ी गाड़ी</string>
     <string key="text.kidsPickup">पिकअप</string>
     <string key="text.kidsSmall">छोटी गाड़ी</string>
+    <string key="page.T_COMFORT">आराम</string>
+    <string key="text.rPhotos">फ़ोटो</string>
+    <string key="text.rComfort">आराम</string>
+    <string key="text.photoTaken">फ़ोटो खिंच गई</string>
+    <string key="text.photoBlur">बहुत तेज़! {place} की फ़ोटो धुंधली आई</string>
+    <string key="text.photoAhead">फ़ोटो की जगह: {place}। रफ़्तार {kmh} तक कम करें</string>
+    <string key="text.tooClose">बहुत पास!</string>
+    <string key="text.rCalm">आरामदेह सफ़र</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">दुनिया भर के शहरों की असली सड़कों पर गाड़ी चलाएँ</string>
-    <string key="intro">असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और बिना टक्कर और बिना स्पीड कैमरे में पकड़े गाड़ियों से आगे निकलें।</string>
+    <string key="intro">असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें, उसकी मशहूर जगहों के बीच सफ़र चुनें, और आराम से चलाएँ ताकि सवारी हर जगह की फ़ोटो ले सके।</string>
     <string key="introWeb">कंप्यूटर या फ़ोन के ब्राउज़र में खेलें।</string>
     <string key="introShort">असली सड़कों पर 3D ड्राइविंग खेल। शहर चुनें और चल पड़ें।</string>
     <string key="play">खेलें</string>
@@ -324,8 +332,8 @@
     <string key="last">फिर से खेलें</string>
     <string key="how1t">चलाना</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> रेस, <kbd>↓</kbd> ब्रेक, <kbd>←</kbd> <kbd>→</kbd> लेन बदलें, <kbd>Space</kbd> हॉर्न, <kbd>N</kbd> नाइट्रो। फ़ोन पर स्क्रीन के बटन इस्तेमाल करें।]]></string>
-    <string key="how2t">अंक</string>
-    <string key="how2">हर किलोमीटर पर अंक मिलते हैं। क़रीबी और तेज़ ओवरटेक से ज़्यादा, और लगातार करने से कई गुना।</string>
+    <string key="how2t">फ़ोटो</string>
+    <string key="how2">किसी मशहूर जगह के पास रफ़्तार कम करें तो उसकी फ़ोटो बनती है। हर फ़ोटो पर अंक और एक पोस्टकार्ड, और आरामदेह सफ़र पर ज़्यादा।</string>
     <string key="how3t">चालान</string>
     <string key="how3">स्पीड कैमरे, टक्करें, रेलिंग से रगड़ और स्पीड ब्रेकर से चालान लगता है और गाड़ी को नुकसान होता है।</string>
     <string key="how4t">पहली बार?</string>

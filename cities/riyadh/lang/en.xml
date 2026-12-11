@@ -43,12 +43,12 @@
     <string key="car.2.cons"></string>
     <string key="car.3.name">Hyundai Accent</string>
     <string key="car.3.sub">Small sedan</string>
-    <string key="car.3.pros">Light and easy to weave</string>
+    <string key="car.3.pros">Light and easy to steer</string>
     <string key="car.3.cons">Slow to pick up</string>
     <string key="car.4.name">Toyota Coaster</string>
     <string key="car.4.sub">Minibus</string>
     <string key="car.4.pros">Carries many passengers for big fare bonuses</string>
-    <string key="car.4.cons">Wide and heavy to weave</string>
+    <string key="car.4.cons">Wide and heavy to steer</string>
     <string key="car.5.name">Formula 1 car</string>
     <string key="car.5.sub">Race car</string>
     <string key="car.5.pros">The fastest car in the game, and it grips like glue</string>

@@ -20,7 +20,7 @@
     <string key="page.name">لفّة عمّان</string>
     <string key="page.eyebrow">Amman · عمّان</string>
     <string key="page.alt">سواقة في شوارع عمّان</string>
-    <string key="page.blurb">من العبدلي للقلعة لجبل عمّان، بين الطلعات والنزلات. انتبه عالرادار والمطبات، وحشّر بين السيارات بس بدون ما تضرب.</string>
+    <string key="page.blurb">من العبدلي للقلعة لجبل عمّان، بين الطلعات والنزلات. انتبه عالرادار والمطبات، وخفف عند كل معلم ليتصوّر.</string>
     <string key="page.T_NEXT">رايحين على</string>
     <string key="page.T_KMH">كم/س</string>
     <string key="page.T_TIME">الوقت</string>
@@ -66,8 +66,6 @@
     <string key="page.T_HOWTO">كيف ألعب؟</string>
     <string key="page.T_R1">وصّل مشوارك</string>
     <string key="page.T_R1S">اختار مشوار بين معالم عمّان، من العبدلي للقلعة لمكة مول، ووصل لآخره.</string>
-    <string key="page.T_R2">حشّر وجمّع نقاط</string>
-    <string key="page.T_R2S">كل ما تتجاوز سيارة من قريب وبسرعة بتاخذ نقاط، وإذا ورا بعض بتتضاعف.</string>
     <string key="page.T_R3">انتبه للمخالفات</string>
     <string key="page.T_R3S">الرادار بصوّر فوق 90 كم/س، والمطبات والحوادث بتخرّب السيارة.</string>
     <string key="page.T_WTOUR">جولة تعليمية</string>
@@ -144,11 +142,8 @@
     <string key="tour.5.title">وين رايحين</string>
     <string key="tour.5.body">هون اسم وجهتك وقديش ضايل للوصول. بالسواقة الحرة بتشوف قديش سقت.</string>
     <string key="tour.6.title">النقاط والمخالفات</string>
-    <string key="tour.6.body">النقاط بتزيد مع المسافة والتحشيرات، والرادار والحوادث عليهم مخالفات. إذا الضرر وصل للآخر السيارة بتخرب.</string>
     <string key="tour.7.title">الخريطة</string>
     <string key="tour.7.body">النقطة الحمرا إنت، والنقاط الخضرا المعالم. وجهتك بتبيّن أكبر.</string>
-    <string key="tour.8.title">التحشيرة</string>
-    <string key="tour.8.body">مرّ جنب السيارات من قريب وإنت أسرع منها لتاخذ نقاط. كذا وحدة ورا بعض بتضاعف النقاط.</string>
     <string key="tour.9.title">الاستراحة</string>
     <string key="tour.9.keys"><![CDATA[من هون بتوقّف اللعبة وبتغيّر الكاميرا والصوت. <kbd>C</kbd> بتغيّر الكاميرا و<kbd>P</kbd> بتوقّف.]]></string>
     <string key="tour.9.touch">من هون بتوقّف اللعبة وبتغيّر الكاميرا ومكان الزامور والصوت.</string>

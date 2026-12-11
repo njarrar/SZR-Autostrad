@@ -51,8 +51,8 @@
     <string key="page.T_NEWTRIP">مسیر تازه</string>
     <string key="page.T_HOWTO">راهنمای بازی</string>
     <string key="page.T_R1">مسیرت را تمام کن</string>
-    <string key="page.T_R2">از ماشین‌ها سبقت بگیر و امتیاز ببر</string>
-    <string key="page.T_R2S">از کنار یک ماشین نزدیک و تندتر از آن رد شو تا امتیاز بگیری. چند سبقت پشت سر هم امتیاز را چند برابر می‌کند.</string>
+    <string key="page.T_R2">از جاهای دیدنی عکس بگیر</string>
+    <string key="page.T_R2S">کنار هر جای دیدنی آهسته کن تا مسافرت از آن عکس بگیرد. سفر آرام امتیاز بیشتری دارد.</string>
     <string key="page.T_R3">مراقب جریمه باش</string>
     <string key="page.T_WTOUR">آموزش قدم به قدم</string>
     <string key="page.T_WSKIP">رانندگی بلدم، بگذار بازی کنم</string>
@@ -117,10 +117,10 @@
     <string key="tour.5.title">مقصد</string>
     <string key="tour.5.body">اینجا می‌بینی کجا می‌روی و چقدر مانده. در رانندگی آزاد می‌بینی چقدر رفته‌ای.</string>
     <string key="tour.6.title">امتیاز و جریمه</string>
-    <string key="tour.6.body">امتیاز با مسافت و سبقت‌های نزدیک بالا می‌رود. دوربین‌ها و تصادف‌ها جریمه دارند. اگر خسارت پر شود، ماشین خراب می‌شود.</string>
+    <string key="tour.6.body">امتیاز از عکس جاهای دیدنی و رانندگی آرام می‌آید. دوربین‌ها و تصادف‌ها جریمه دارند. اگر خسارت پر شود، ماشین خراب می‌شود.</string>
     <string key="tour.7.title">نقشه</string>
-    <string key="tour.8.title">سبقت نزدیک</string>
-    <string key="tour.8.body">از کنار ماشین‌ها نزدیک و تندتر از آنها رد شو تا امتیاز بگیری. چند تا پشت سر هم امتیاز را چند برابر می‌کند.</string>
+    <string key="tour.8.title">ایستگاه‌های عکس</string>
+    <string key="tour.8.body">وقتی از کنار یک جای دیدنی رد می‌شوی آهسته کن تا مسافر از آن عکس بگیرد. ترمز تند، سرعت زیاد و سبقت نزدیک او را ناراحت می‌کند.</string>
     <string key="tour.9.title">توقف</string>
     <string key="tour.9.keys"><![CDATA[اینجا بازی را نگه دار و دوربین و صدا را عوض کن. <kbd>C</kbd> دوربین را عوض می‌کند و <kbd>P</kbd> بازی را نگه می‌دارد.]]></string>
     <string key="tour.9.touch">اینجا بازی را نگه دار و دوربین، سمت بوق و صدا را عوض کن.</string>
@@ -304,11 +304,19 @@
     <string key="text.kidsBig">ماشین بزرگ</string>
     <string key="text.kidsPickup">وانت</string>
     <string key="text.kidsSmall">ماشین کوچولو</string>
+    <string key="page.T_COMFORT">آرامش</string>
+    <string key="text.rPhotos">عکس‌ها</string>
+    <string key="text.rComfort">آرامش</string>
+    <string key="text.photoTaken">عکس گرفته شد</string>
+    <string key="text.photoBlur">خیلی تند! عکس {place} تار شد</string>
+    <string key="text.photoAhead">ایستگاه عکس: {place}. سرعت را به {kmh} برسان</string>
+    <string key="text.tooClose">خیلی نزدیک!</string>
+    <string key="text.rCalm">سفر آرام</string>
   </common>
   <landing>
     <string key="title">SZR Autostrad</string>
     <string key="h1">در جاده‌های واقعی شهرهای سراسر دنیا رانندگی کن</string>
-    <string key="intro">بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و بدون تصادف و بدون گیر افتادن جلوی دوربین سرعت از ماشین‌ها سبقت بگیر.</string>
+    <string key="intro">بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن، یک مسیر بین جاهای دیدنی‌اش، و آرام برو تا مسافرت از هر کدام عکس بگیرد.</string>
     <string key="introWeb">در مرورگر کامپیوتر یا گوشی بازی کن.</string>
     <string key="introShort">بازی‌های رانندگی سه‌بعدی در جاده‌های واقعی. یک شهر انتخاب کن و برو.</string>
     <string key="play">بازی</string>
@@ -324,8 +332,8 @@
     <string key="last">دوباره بازی کن</string>
     <string key="how1t">رانندگی</string>
     <string key="how1"><![CDATA[<kbd>↑</kbd> گاز، <kbd>↓</kbd> ترمز، <kbd>←</kbd> <kbd>→</kbd> عوض کردن خط، <kbd>Space</kbd> بوق، <kbd>N</kbd> نیترو. روی گوشی از دکمه‌های صفحه استفاده کن.]]></string>
-    <string key="how2t">امتیاز</string>
-    <string key="how2">هر کیلومتر امتیاز دارد. سبقت‌های نزدیک و تند بیشتر می‌دهند و پشت سر هم چند برابر می‌شوند.</string>
+    <string key="how2t">عکس‌ها</string>
+    <string key="how2">کنار یک جای دیدنی آهسته کن تا از آن عکس گرفته شود. هر عکس امتیاز و یک کارت پستال دارد و سفر آرام بیشتر.</string>
     <string key="how3t">جریمه</string>
     <string key="how3">دوربین سرعت، تصادف، مالیدن به گاردریل و سرعت‌گیرها جریمه دارند و به ماشین آسیب می‌زنند.</string>
     <string key="how4t">بار اول؟</string>

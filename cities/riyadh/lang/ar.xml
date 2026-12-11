@@ -68,8 +68,6 @@
     <string key="page.T_HOWTO">كيف ألعب؟</string>
     <string key="page.T_R1">وصّل مشوارك</string>
     <string key="page.T_R1S">اختر مشوار بين معالم الرياض، من المصمك لبرج المملكة لين الدرعية، ووصّل للنهاية.</string>
-    <string key="page.T_R2">تجاوز واجمع نقاط</string>
-    <string key="page.T_R2S">كل تجاوز قريب وسريع يعطيك نقاط، والتجاوزات ورا بعض تتضاعف.</string>
     <string key="page.T_R3">انتبه للمخالفات</string>
     <string key="page.T_R3S">ساهر يصوّر فوق 120 كم/س، والحوادث تخرّب السيارة.</string>
     <string key="page.T_WTOUR">جولة تعليمية</string>
@@ -146,11 +144,8 @@
     <string key="tour.5.title">الوجهة</string>
     <string key="tour.5.body">هنا اسم وجهتك وكم باقي لين توصل. في السواقة الحرة تشوف كم سقت.</string>
     <string key="tour.6.title">النقاط والمخالفات</string>
-    <string key="tour.6.body">النقاط تزيد مع المسافة والتجاوزات، والرادار والحوادث عليهم مخالفات. إذا الضرر وصل للنهاية السيارة تخرب.</string>
     <string key="tour.7.title">الخريطة</string>
     <string key="tour.7.body">النقطة البيضا انت، والنقاط الخضرا المعالم. وجهتك تبان أكبر.</string>
-    <string key="tour.8.title">التجاوز</string>
-    <string key="tour.8.body">عدّ جنب السيارات من قريب وانت أسرع منها عشان تاخذ نقاط. كم تجاوز ورا بعض يضاعف النقاط.</string>
     <string key="tour.9.title">الاستراحة</string>
     <string key="tour.9.keys"><![CDATA[من هنا توقّف اللعبة وتغيّر الكاميرا والصوت. <kbd>C</kbd> تغيّر الكاميرا و<kbd>P</kbd> توقّف.]]></string>
     <string key="tour.9.touch">من هنا توقّف اللعبة وتغيّر الكاميرا ومكان البوري والصوت.</string>
