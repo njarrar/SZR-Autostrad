@@ -43,14 +43,14 @@
     <string key="car.1.name">Toyota Quantum</string>
     <string key="car.1.sub">Minibus taxi</string>
     <string key="car.1.pros">Fourteen seats for big fare bonuses</string>
-    <string key="car.1.cons">Tall and slow to weave</string>
+    <string key="car.1.cons">Tall and slow to change lanes</string>
     <string key="car.2.name">Toyota Hilux</string>
     <string key="car.2.sub">Bakkie</string>
     <string key="car.2.pros">Tough and cheap to run</string>
     <string key="car.2.cons">Slow and loose in curves</string>
     <string key="car.3.name">VW Polo Vivo</string>
     <string key="car.3.sub">Small hatch</string>
-    <string key="car.3.pros">Light, nimble and easy to weave</string>
+    <string key="car.3.pros">Light, nimble and easy to steer</string>
     <string key="car.3.cons">Slow to pick up</string>
     <string key="car.4.name">Toyota Fortuner</string>
     <string key="car.4.sub">SUV</string>

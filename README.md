@@ -179,10 +179,10 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
-| Hyundai Elantra (yellow taxi) | 175 km/h | Even all round, easy to weave | Nothing stands out |
+| Hyundai Elantra (yellow taxi) | 175 km/h | Even all round, easy to steer | Nothing stands out |
 | Toyota Prius | 165 km/h | Best grip in curves | Slowest pick up, takes the most damage |
 | Toyota Hilux | 160 km/h | Takes the least damage | Slow and heavy in curves |
-| Toyota Coaster (service bus) | 150 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Toyota Coaster (service bus) | 150 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Lana BMW (BMW 3 Series) | 215 km/h | Fast, quick to pick up and sure in curves | Low and soft, so bumps and crashes hurt |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
@@ -193,7 +193,7 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Nissan Patrol | 210 km/h | Tough, shrugs off crashes | Heavy and hard to turn |
 | Lamborghini Huracán | 300 km/h | Fastest and best grip | One crash hurts a lot |
 | Toyota Camry (taxi) | 190 km/h | Even all round, carries 4 passengers | Nothing stands out |
-| Toyota Coaster (minibus) | 165 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Toyota Coaster (minibus) | 165 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
 **Riyadh**
@@ -203,8 +203,8 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Toyota Land Cruiser | 205 km/h | Tough, shrugs off crashes | Heavy and slow to turn |
 | Toyota Hilux | 175 km/h | Takes the least damage | Slow and loose in curves |
 | Toyota Camry (white taxi) | 185 km/h | Even all round, carries 4 passengers | Nothing stands out |
-| Hyundai Accent | 170 km/h | Light, good grip, easy to weave | Slow to pick up |
-| Toyota Coaster (minibus) | 155 km/h | Carries up to 14 passengers | Wide and heavy to weave |
+| Hyundai Accent | 170 km/h | Light, good grip, easy to steer | Slow to pick up |
+| Toyota Coaster (minibus) | 155 km/h | Carries up to 14 passengers | Wide and heavy to steer |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
 **Nairobi**
@@ -212,7 +212,7 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
 | Toyota Land Cruiser Prado | 195 km/h | Strong, shrugs off crashes | Heavy and slow to turn |
-| Matatu (Toyota HiAce) | 160 km/h | Carries up to 14 passengers, loudest art in town | Tall and slow to weave |
+| Matatu (Toyota HiAce) | 160 km/h | Carries up to 14 passengers, loudest art in town | Tall and slow to change lanes |
 | Toyota Axio (taxi) | 175 km/h | Even all round, carries 4 passengers | Nothing stands out |
 | Subaru WRX | 225 km/h | Quick and grippy | Hard to hold at the limit |
 | Toyota Hilux | 170 km/h | Takes the least damage | Slow and loose in curves |
@@ -223,9 +223,9 @@ Each city has the cars you see on its roads every day. Each one has four bars on
 | Car | Top speed | Good at | Weak at |
 | --- | --- | --- | --- |
 | BMW 325is "Gusheshe" | 230 km/h | Fast and sharp | Light, so crashes hurt |
-| Toyota Quantum (minibus taxi) | 160 km/h | Carries up to 14 passengers | Tall and slow to weave |
+| Toyota Quantum (minibus taxi) | 160 km/h | Carries up to 14 passengers | Tall and slow to change lanes |
 | Toyota Hilux (bakkie) | 175 km/h | Takes the least damage | Slow and loose in curves |
-| VW Polo Vivo | 175 km/h | Light, nimble, easy to weave | Slow to pick up |
+| VW Polo Vivo | 175 km/h | Light, nimble, easy to steer | Slow to pick up |
 | Toyota Fortuner | 190 km/h | Strong, shrugs off crashes | Heavy and slow to turn |
 | Formula 1 car | 320 km/h | Fastest car in the game, grips like glue | Fragile, so every crash hurts |
 
